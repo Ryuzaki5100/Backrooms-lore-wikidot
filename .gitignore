@@ -7,3 +7,5 @@ data/*.log
 data/crawl.log
 exports/tmp/
 .DS_Store
+
+*.part
