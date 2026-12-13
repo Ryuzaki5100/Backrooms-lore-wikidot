@@ -1,0 +1,8 @@
+{
+  "attachmentFolderPath": "media",
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Hubs",
+  "showUnsupportedFiles": false,
+  "promptDelete": true
+}

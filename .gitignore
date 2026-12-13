@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/wiki.sqlite
+data/wiki.sqlite-*
+data/*.log
+data/crawl.log
+exports/tmp/
+.DS_Store

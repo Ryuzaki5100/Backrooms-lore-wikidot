@@ -1,0 +1,70 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 0.6,
+  "colorGroups": [
+    {
+      "query": "path:\"Levels\"",
+      "color": {
+        "a": 1,
+        "rgb": 15247943
+      }
+    },
+    {
+      "query": "path:\"Entities\"",
+      "color": {
+        "a": 1,
+        "rgb": 14039377
+      }
+    },
+    {
+      "query": "path:\"Objects\"",
+      "color": {
+        "a": 1,
+        "rgb": 15174947
+      }
+    },
+    {
+      "query": "path:\"Phenomena\"",
+      "color": {
+        "a": 1,
+        "rgb": 5025616
+      }
+    },
+    {
+      "query": "path:\"Tales\"",
+      "color": {
+        "a": 1,
+        "rgb": 10181048
+      }
+    },
+    {
+      "query": "path:\"Canons\"",
+      "color": {
+        "a": 1,
+        "rgb": 5745888
+      }
+    },
+    {
+      "query": "path:\"Hubs\"",
+      "color": {
+        "a": 1,
+        "rgb": 4297215
+      }
+    },
+    {
+      "query": "path:\"Meta\"",
+      "color": {
+        "a": 1,
+        "rgb": 8355711
+      }
+    }
+  ]
+}

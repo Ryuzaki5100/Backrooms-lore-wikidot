@@ -1,0 +1,221 @@
+/* Backrooms field-guide snippet
+   Warm fluorescent yellow, dark archive paper, typewriter headings. */
+
+.markdown-rendered {
+  --br-yellow: #e8c547;
+  --br-yellow-dim: #b99a2e;
+  --br-ink: #1a1710;
+  --br-paper: #14130f;
+  --br-line: #3a3426;
+  --br-muted: #a69f8a;
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  line-height: 1.72;
+}
+
+.theme-dark .markdown-rendered {
+  color: #ded8c6;
+}
+
+.theme-light .markdown-rendered {
+  --br-paper: #f4eeda;
+  --br-line: #d8cfb2;
+  --br-muted: #6b6250;
+  color: #262117;
+}
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  font-family: "Courier New", "IBM Plex Mono", monospace;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  color: var(--br-yellow);
+  border-bottom: 1px solid var(--br-line);
+  padding-bottom: 0.25em;
+}
+
+.theme-light .markdown-rendered h1,
+.theme-light .markdown-rendered h2,
+.theme-light .markdown-rendered h3,
+.theme-light .markdown-rendered h4,
+.theme-light .markdown-rendered h5,
+.theme-light .markdown-rendered h6 {
+  color: #7a5c00;
+}
+
+.markdown-rendered h1 {
+  font-size: 1.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.markdown-rendered h2 {
+  font-size: 1.35em;
+}
+
+.markdown-rendered a.internal-link,
+.markdown-rendered a.external-link {
+  color: var(--br-yellow);
+  text-decoration-color: var(--br-yellow-dim);
+  text-underline-offset: 2px;
+}
+
+.theme-light .markdown-rendered a.internal-link,
+.theme-light .markdown-rendered a.external-link {
+  color: #8a6500;
+}
+
+.markdown-rendered img {
+  border-radius: 3px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+  max-width: 100%;
+}
+
+.markdown-rendered figure {
+  margin: 1.4em 0;
+}
+
+.markdown-rendered figcaption,
+.markdown-rendered em {
+  color: var(--br-muted);
+}
+
+.markdown-rendered blockquote {
+  border-left: 3px solid var(--br-yellow-dim);
+  background: linear-gradient(90deg, rgba(232, 197, 71, 0.06), transparent 70%);
+  padding: 0.7em 1em;
+  font-style: italic;
+}
+
+.markdown-rendered hr {
+  border: 0;
+  border-top: 1px dashed var(--br-line);
+  margin: 2em 0;
+}
+
+.markdown-rendered table {
+  font-size: 0.92em;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.markdown-rendered th {
+  font-family: "Courier New", monospace;
+  text-transform: uppercase;
+  font-size: 0.78em;
+  letter-spacing: 0.06em;
+  color: var(--br-yellow);
+  border-bottom: 1px solid var(--br-line);
+}
+
+.markdown-rendered td,
+.markdown-rendered th {
+  padding: 0.4em 0.6em;
+  border-bottom: 1px solid var(--br-line);
+}
+
+.markdown-rendered code {
+  background: rgba(232, 197, 71, 0.1);
+  border-radius: 3px;
+  padding: 0.08em 0.35em;
+  font-size: 0.86em;
+}
+
+.markdown-rendered pre {
+  background: #0d0c09;
+  border: 1px solid var(--br-line);
+  border-radius: 4px;
+}
+
+/* Entry cards (callout abstract) */
+.markdown-rendered .callout[data-callout="abstract"] {
+  --callout-color: 232, 197, 71;
+  --callout-icon: lucide-id-card;
+  border: 1px solid rgba(232, 197, 71, 0.35);
+  border-left: 4px solid var(--br-yellow);
+  background: linear-gradient(135deg, rgba(232, 197, 71, 0.09), rgba(232, 197, 71, 0.02));
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.12);
+}
+
+.markdown-rendered .callout[data-callout="abstract"] .callout-title {
+  font-family: "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.markdown-rendered .callout[data-callout="warning"] {
+  --callout-color: 232, 100, 71;
+  border-left: 4px solid #e86447;
+}
+
+.markdown-rendered .callout[data-callout="danger"] {
+  --callout-color: 232, 100, 71;
+  border: 1px solid rgba(232, 100, 71, 0.35);
+  background: rgba(232, 100, 71, 0.05);
+}
+
+.markdown-rendered .callout[data-callout="quote"] {
+  --callout-color: 166, 159, 138;
+  font-style: italic;
+}
+
+/* Collapsibles */
+.markdown-rendered details {
+  border: 1px solid var(--br-line);
+  border-radius: 4px;
+  padding: 0.5em 0.8em;
+  margin: 1em 0;
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.markdown-rendered details > summary {
+  cursor: pointer;
+  font-family: "Courier New", monospace;
+  color: var(--br-yellow);
+  font-size: 0.9em;
+  letter-spacing: 0.03em;
+}
+
+/* Hero block on Home.md */
+.br-hero {
+  border: 1px solid rgba(232, 197, 71, 0.4);
+  background:
+    radial-gradient(circle at 20% 10%, rgba(232, 197, 71, 0.22), transparent 40%),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.16) 0 2px, transparent 2px 80px),
+    #17150f;
+  padding: 3.2em 2em 2.6em;
+  margin-bottom: 2em;
+  text-align: center;
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.6);
+}
+
+.br-hero h1 {
+  border: 0;
+  font-size: 3.1em;
+  margin: 0;
+  color: #f2d55c;
+  text-shadow: 0 0 24px rgba(232, 197, 71, 0.35);
+}
+
+.br-hero h3,
+.br-hero p {
+  color: #c9c1a8;
+  border: 0;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+.theme-light .br-hero {
+  background:
+    radial-gradient(circle at 20% 10%, rgba(232, 197, 71, 0.35), transparent 40%),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.05) 0 2px, transparent 2px 80px),
+    #efe6c9;
+}
+
+/* Keep plain tag pills readable */
+.markdown-rendered code {
+  white-space: nowrap;
+}
