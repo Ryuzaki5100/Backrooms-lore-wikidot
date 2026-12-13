@@ -1,0 +1,102 @@
+---
+title: "Level 52 - \"DESTINATION REACHED\""
+slug: "level-52"
+source_url: "https://backrooms-wiki.wikidot.com/level-52"
+type: "Levels"
+wiki_tags: ["_cc", "_licensebox", "_title", "cavern", "level", "mystery", "sca"]
+rating: 20
+revision: 15
+updated: "30 Oct 2026 18:21"
+word_count: 749
+image: "media/level-52/fifty-two.jpg"
+aliases: ["Level 52 - \"DESTINATION REACHED\"", "level-52"]
+---
+
+# Level 52 - "DESTINATION REACHED"
+
+> [!abstract] Level 52 - "DESTINATION REACHED"
+> **Type:** Level · **Rating:** +20
+> Updated 30 Oct 2026 · rev 15 · 3 min read
+> **Tags:** `cavern` · `level` · `mystery` · `sca`
+> **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-52)
+
+Plane #52
+
+Little is known concerning Plane #52; its existence was established 26/09/2020 following the discovery of three human remains three meters away from the entrance in [[level-445|Plane #445]]. Each presented a different stage of decomposition, although all were incomplete, missing limbs or organs which were visibly cut off using crude tools or ripped through brute force. At the time of discovery, the first body was in a state of bloat, the second in a state of active decay, and the last one in a skeletonized state.
+
+The identification of the last body was only made possible with a notebook belonging to Dina A., a courier of the [[a-quick-one|Supplying and Communications Agency]] containing her experiences in Plane #52, found in a torn apart rucksack along with papers containing instructions for a delivery to Plane #52. There are 57 entries: of those, only forty-three are legible and contain valuable information, with the first entry dated 28/05/1997 and the thirty-third dated 14/04/2009; there are no dates from that point on. The first date is coherent with the courier's recorded departure from [[level-4|Ω]] and the sudden loss of communication following her arrival at the destination. The last recorded date, however, is inconsistent with the incomplete bleaching of her bones, which suggest the body couldn't have began to decompose a decade ago. The other two corpses have not been identified.
+
+Entrance is carried out through a shallow passage, making movement difficult. Once traveled, the passage leads to a large-sized cavern. Attempting to exit through the entrance is impossible as the mouth of Plane #52 appears to be smaller from within it than outside of it.
+
+Navigation inside the cavern is difficult due to a lack of natural light; usage of an artificial source is therefore necessary. Its length is unknown. Its height is varying, with sections no higher than 2 meters and others much taller. The ceiling features numerous stalactites. The walls have been described as rocky and featuring an earthy color: the currently accepted hypothesis is that Plane #52 is a limestone cave.
+
+Reddish-brown crude drawings were consistently seen across all of the walls that were inspected. Some depict three stick figures around a campfire; two of those were crossed-out. Other drawings depict above-threshold prehistoric animals; some suggest a degradation of their author's ability to recall their shapes. Multiple of the drawings also feature a singular stick-figure enclosed inside irregular small shapes. Various hand prints of the same color were also sighted, as well as traces of clawing against the walls. A singular extinguished campfire and crude prehistoric tools were sighted. Food sources are sparse, with only few bugs sighted; their edibility is unconfirmed. Water is also sparse, with droplets occasionally leaking through the ceiling and the stalactites.
+
+The courier's diary contains repeated reports of feeling observed. Mentions of "eyes" increase in frequency throughout her notes, but they remain, up until the last entry, the only traces suggesting the presence of an intelligent life form. From the forty-fourth entry, the notes become increasingly incoherent, with the handwriting degrading to the point of illegibility starting from the forty-fourth entry. Entries #52 to #56 feature crude drawings and prints, all of which features a pair of eyes and a visible decline in the ability to depict objects.
+
+The last entry consists of the following, handwritten in a visibly erratic fashion:
+
+> I se eyo u
+
+![[media/level-52/fifty-two.jpg|A cavern. Look closer.]]
+
+*Only known footage recorded in Plane #52. Retrieved on a handheld phone.*
+
+Delivery successful; all further requests to supply Plane #52 are to be ignored.
+
+---
+
+[[sca|Supplying and Communications Agency]]
+
+« [[level-51|Plane #51]] | Plane #52 | [[level-53|Plane #53]] »
+
+<details>
+<summary>‡ Licensing / Citation</summary>
+
+Cite this page as:
+
+> "[[level-52|Level 52 - "DESTINATION REACHED"]]" by CamaradeAlbabar, from the [Backrooms Wiki](http://backrooms-wiki.wikidot.com/). Source: [[level-52|https://backrooms-wiki.wikidot.com/level-52]]. Licensed under [CC BY-SA-3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+- - _
+
+  + Embed citation as HTML- Embed citation as HTML
+
+  "<a href="https://backrooms-wiki.wikidot.com/level-52">Level 52 - "DESTINATION REACHED"</a>" by CamaradeAlbabar, from the <a href="http://backrooms-wiki.wikidot.com/">Backrooms Wiki</a>. Source: <a href="https://backrooms-wiki.wikidot.com/level-52">https://backrooms-wiki.wikidot.com/level-52</a>. Licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA-3.0</a>.
+
+---
+
+**Note:** This page is a rewrite of the previous [[archived-level-52|iteration]] written by [DrainedWell](https://www.wikidot.com/user:info/drainedwell), and released under the [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed) license.
+
+> **Name:** Fifty-two
+> **Filename:** fifty-two.jpg
+> **Author:** [CamaradeAlbabar](https://www.wikidot.com/user:info/camaradealbabar)
+> **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed)
+> **Source Link:** [[media/level-52/fifty-two.jpg|http://backrooms-wiki.wdfiles.com/local--files/level-52/fifty-two.jpg]]
+
+This image is derived from the following:
+
+> **Name:** Cavern's Edge
+> **Filename:** Cavern's_Edge.jpg
+> **Author:** [Teame01](https://commons.wikimedia.org/wiki/User:Teame01)
+> **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed)
+> **Source Link:** [https://commons.wikimedia.org/wiki/File:Cavern%27s_Edge.jpg](media/_external/commons.wikimedia.org/c407696ee7-File-Cavern's_Edge.jpg)
+
+> **Name:** Homo neanderthalensis reconstruction2 (University of Zurich)
+> **Filename:** Homo_neanderthalensis_reconstruction2_(University_of_Zurich).JPG
+> **Author:** [Nicolas Guérin](https://commons.wikimedia.org/wiki/User:Gu%C3%A9rin_Nicolas)
+> **License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed)
+> **Source Link:** [https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_reconstruction2_(University_of_Zurich).JPG](media/_external/commons.wikimedia.org/6702f8788f-File-Homo_neanderthalensis_reconstruction2_(University_of_Zurich).JPG)
+
+For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
+
+</details>
+
+<details>
+<summary>Source & license</summary>
+
+‡ Licensing / Citation ‡ Hide Licensing / Citation Cite this page as: " Level 52 - "DESTINATION REACHED" " by CamaradeAlbabar, from the Backrooms Wiki . Source: https://backrooms-wiki.wikidot.com/level-52 . Licensed under CC BY-SA-3.0 . _ + Embed citation as HTML - Embed citation as HTML "<a href="https://backrooms-wiki.wikidot.com/level-52">Level 52 - "DESTINATION REACHED"</a>" by CamaradeAlbabar, from the <a href="http://backrooms-wiki.wikidot.com/">Backrooms Wiki</a>. Source: <a href="https://backrooms-wiki.wikidot.com/level-52">https://backrooms-wiki.wikidot.com/level-52</a>. Licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA-3.0</a>. Note: This page is a rewrite of the previous iteration written by DrainedWell , and released under the CC BY-SA 3.0 license. Name: Fifty-two Filename: fifty-two.jpg Author: CamaradeAlbabar License: CC BY-SA 4.0 Source Link: http://backrooms-wiki.wdfiles.com/local--files/level-52/fifty-two.jpg This image is derived from the following: Name: Cavern's Edge Filename: Cavern's_Edge.jpg Author: Teame01 License: CC BY-SA 4.0 Source Link: https://commons.wikimedia.org/wiki/File:Cavern%27s_Edge.jpg Name: Homo neanderthalensis reconstruction2 (University of Zurich) Filename: Homo_neanderthalensis_reconstruction2_(University_of_Zurich).JPG Author: Nicolas Guérin License: CC BY-SA 3.0 Source Link: https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_reconstruction2_(University_of_Zurich).JPG For more information about on-wiki content, visit the Licensing Master List .
+
+</details>
+
+---
+[View this page on the Backrooms Wiki](https://backrooms-wiki.wikidot.com/level-52)

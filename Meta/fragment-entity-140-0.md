@@ -1,0 +1,104 @@
+---
+title: "Entity 140 0"
+slug: "fragment:entity-140-0"
+source_url: "https://backrooms-wiki.wikidot.com/fragment:entity-140-0"
+type: "Meta"
+wiki_tags: ["here", "fragment"]
+revision: 29
+updated: "02 Nov 2026 15:29"
+word_count: 914
+image: "media/entity-140/portrait.png"
+aliases: ["Entity 140 0", "fragment:entity-140-0"]
+---
+
+# Entity 140 0
+
+> [!abstract] Entity 140 0
+> **Type:** Meta
+> Updated 02 Nov 2026 · rev 29 · 4 min read
+> **Tags:** `here` · `fragment`
+> **Source:** [wikidot](https://backrooms-wiki.wikidot.com/fragment:entity-140-0)
+
+> Hello, dear reader. Welcome to my page!
+> -Blanche
+
+**This entity requested to write part of their own entry. The following document is the
+result.**
+
+Show Blanche.txt
+
+Hide Blanche.txt
+
+---
+
+> Hello again, dear reader. I am "Entity 140", though I'd much prefer you to refer to me as Blanche. I am the keeper of the Cygnus Archive, or "[[level-906|Level 906]]" as you call it. It is quite the extensive library, featuring a vast amount of books and other documents that I either found or wrote myself. Some of those books are lost, scattered throughout areas outside my library that I sadly cannot access. I would be most thankful if you could return them to me. Visitors are welcome at any time, I'd love to have company for tea. I promise you I mean no harm to any guests of mine. All I ask of them is to mind their manners and be polite. If you do your best to fulfill those requirements, then I'll be more than glad to assist you in any way possible, and to add your story to my already lofty collection. I look forward to meeting you, dear reader.
+> -Blanche.
+
+---
+
+**(This entry was co-written by Entity 140 itself.)**
+
+[[iets|IETS]]
+
+![[media/entity-140/portrait.png]]
+
+*A portrait of the Von Haderach family, featuring Lady Blanche and her protégés, Tom and Dolly.*
+
+**Entity Number:** 140
+**Habitat(s):** [[level-906|Level 906]]'s library.
+
+#### Description:
+
+Entity 140, or Blanche[^1], as she prefers to be referred to as, is a humanoid figure that presents herself as a pale woman with long blond hair and light blue eyes. Despite presenting as female, Blanche has no gender, and has additionally stated to be aromantic and asexual. She has predominantly been seen wearing multiple white dresses, various pieces of jewelry (most notably a sapphire pendant she seems to keep on her at all times) and, occasionally, opera gloves, glasses and various types of hats, though many other outfits have been reported. Her body has been reported to bend, stretch, or deform in ways not humanly possible, though such reports are very rare. It remains unknown if these odd movements occur due to anomalies in Level 906’s nature or Blanche herself.
+
+Blanche has shown a vast suite of anomalous abilities. While the full extent of them is still unknown, she is known to be able to read minds, communicate telepathically, move, create, destroy, or summon objects with a mere thought, change her appearance, alter the flow of time in her library, teleport, and to be aware of everything inside the Cygnus Archive, though this is yet to be confirmed. In short, we have reason to believe that Blanche's abilities, while confined to Level 906, are as close to omnipotence as it gets, giving her complete control over the Cygnus Archive and everything within it.
+
+#### Behaviors:
+
+Blanche is the keeper of Level 906’s library, and spends most of her time sorting books, cleaning, writing and waiting for new visitors. She is kind and peaceful, wishing no harm to any guest of hers, traits that have earned her a well deserved reputation for being friendly and helpful. Many people throughout the Backrooms seek her for her wisdom, a little comfort, or a simple chat over a cup of tea.
+
+Upon arriving at Blanche's office, visitors are greeted by her, and invited for tea after introductions. She will gladly guide you through her library, if you ask politely, and she will tell you all sorts of stories about herself, her library, and other visitors, on the condition you share with her your story, too. Blanche values curiosity and politeness, so do mind your manners, and your language, or you'll be lectured in proper etiquette, or even taken out of her home. If you prove yourself to be an exceptional visitor, Blanche will gift you with one of her books, as a means to visit her whenever.
+
+Over the course of time, she has become one of the M.E.G.'s most trusted and reliable sources of information. As such, she has been given limited access to the M.E.G.'s internal database and network. She often publishes her stories, and, occasionally, entries of her own. Pages written by, or relating to Blanche can be found [here](https://backrooms-wiki.wikidot.com/system:page-tags/tag/blanche#pages).
+
+Aside from the M.E.G., Blanche is known to have ties to various other groups (most notably, the Eyes of Argos, the Kalag Institute, the Eternal Repository and the Lost), as well as friendly relationships with many people and entities of the Backrooms. It is also worth noting that Blanche is quite popular among children in the Backrooms, with some parents dropping off their kids at the Cygnus Archive during extraordinary circumstances, such as illness or injury.
+
+#### Biology:
+
+> Some things are best left unknown, dear. It is for your own safety.
+
+**This entity requested to write part of their own entry. The following docum#### ERROR**
+
+[[entity-140|ERROR: UNAUTHORIZED EDIT DETECTED. PROCEED?]]
+
+#### Additional info:
+
+> I am quite fond of tea, books, and pets. Especially so when it comes to [[entity-180|cats]]. Such adorable little creatures…
+
+#### **Do's and Dont's:**
+
+##### **Do:**
+
+- Be polite.
+- Drink the tea, if you accept her invitation.
+- Show her pictures of pets.
+- Tell her your story.
+- Show some curiosity.
+
+##### **Don't:**
+
+- Use improper language:
+  - No insults
+  - No swear words
+    - Seriously, do not swear.
+- Be too noisy
+- Lose track of Blanche
+  - If you do lose her, do not wander off alone.
+- Pick up books without permission.
+
+### Footnotes
+
+[^1]: 1 . IPA: /blɑ̃ʃ/, pronounced like the French word "blanche." For further reference, see the audio attached below. Embedded media
+
+---
+[View this page on the Backrooms Wiki](https://backrooms-wiki.wikidot.com/fragment:entity-140-0)
