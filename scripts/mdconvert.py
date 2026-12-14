@@ -17,6 +17,7 @@ class ObsidianConverter(MarkdownConverter):
         super().__init__(**kw)
         self.page = page
         self.link_map = link_map
+        self.known = set(link_map)
         self.media = {m["url"]: m["local"] for m in page.get("media", [])}
 
     def convert_a(self, el, text, parent_tags):
@@ -35,7 +36,7 @@ class ObsidianConverter(MarkdownConverter):
             return f"[[{self.media[href]}|{text}]]" if text != self.media[href] else f"[[{self.media[href]}]]"
         pu = urlparse(href)
         if pu.netloc in wiki.SITE_HOSTS and pu.path not in ("", "/"):
-            slug = wiki.slug_from_url(href)
+            slug = wiki.resolve_target(wiki.slug_from_url(href), self.known)
             target = self.link_map.get(slug)
             if target:
                 return f"[[{target}|{text}]]"

@@ -203,14 +203,15 @@ def prepare_content(page: dict, in_volume: set[str], link_map: dict[str, str]) -
             continue
         _clean_classes(el)
         for a in ("style", "onclick", "onmouseover", "onmouseout", "data-src",
-                  "data-lp-id", "data-lp-key", "data-lp-page", "data-lp-route"):
+                  "width", "height", "data-lp-id", "data-lp-key", "data-lp-page", "data-lp-route"):
             el.attrib.pop(a, None)
 
         if tag == "img":
             src = el.get("src") or ""
             local = media.get(src, src)
-            if local.startswith("media/") and (wiki.ROOT / local).exists():
-                el.set("src", "../../" + qpath(epub_media_path(local)))
+            local = epub_media_path(local)
+            if local.startswith("media/") and (wiki.ROOT / local).exists() and Path(local).suffix.lower() in CORE_MEDIA_EXTS:
+                el.set("src", "../../" + qpath(local))
             elif src:
                 # keep remote images only as a caption/link
                 alt = el.get("alt") or "Image"
@@ -226,27 +227,32 @@ def prepare_content(page: dict, in_volume: set[str], link_map: dict[str, str]) -
         if tag == "a":
             href = el.get("href") or ""
             local_media = ""
-            if href.startswith("media/") and (wiki.ROOT / href).exists():
-                local_media = href
+            if href.startswith("media/"):
+                href = epub_media_path(href)
+                if (wiki.ROOT / href).exists() and Path(href).suffix.lower() in CORE_MEDIA_EXTS:
+                    local_media = href
+                else:
+                    el.attrib.pop("href", None)
+                    _unwrap(el)
+                    continue
             elif href in media and (wiki.ROOT / media[href]).exists():
                 local_media = media[href]
             if local_media:
-                if el.find("img") is not None:
-                    _unwrap(el)
-                else:
-                    el.attrib.pop("href", None)
+                _unwrap(el)
                 continue
-            if href.startswith("javascript:"):
+            if href.startswith("javascript:") or not href.strip():
+                el.attrib.pop("href", None)
+                _unwrap(el)
+                continue
+            if re.match(r"^https?:///", href) or any(c in href for c in "{}|") or " " in href:
                 el.attrib.pop("href", None)
                 _unwrap(el)
                 continue
             pu = urlparse(href)
             if pu.netloc in wiki.SITE_HOSTS and pu.path not in ("", "/"):
-                target = wiki.slug_from_url(href)
+                target = wiki.resolve_target(wiki.slug_from_url(href), set(link_map))
                 if target in in_volume:
                     href = f"{wiki.safe_name(target)}.xhtml"
-                    if pu.fragment:
-                        href += "#" + pu.fragment
                     el.set("href", href)
                 else:
                     el.set("href", wiki.url_for_slug(target))
@@ -297,6 +303,12 @@ def prepare_content(page: dict, in_volume: set[str], link_map: dict[str, str]) -
             isinstance(ch.tag, str) and ch.tag.lower() in block for ch in el
         ):
             _unwrap(el)
+        elif el.tag.lower() in ("p", "h1", "h2", "h3", "h4", "h5", "h6") and any(
+            isinstance(ch.tag, str) and ch.tag.lower() in {"p", "div", "h1", "h2", "h3",
+            "h4", "h5", "h6", "ul", "ol", "table", "blockquote", "pre", "details", "figure"}
+            for ch in el
+        ):
+            _unwrap(el)
 
     # Remove links whose fragment does not exist in this document.
     ids = {el.get("id") for el in frag.iter() if el.get("id")}
@@ -323,23 +335,43 @@ def optimize_image(src: Path, dest: Path) -> None:
             w, h = im.size
             if src.suffix.lower() == ".svg":
                 dest.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(src, dest)
+                data = src.read_bytes().lstrip(b"\xef\xbb\xbf").strip()
+                if data.startswith(b"<") and b"<svg" in data[:2000].lower():
+                    dest.write_bytes(data)
+                else:
+                    dest.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="16"><rect width="24" height="16" fill="#221e14"/></svg>', encoding="utf-8")
                 return
-            if getattr(im, "is_animated", False):
+            if getattr(im, "is_animated", False) and dest.suffix.lower() == ".gif":
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(src, dest)
                 return
-            if w > 1200:
-                nh = max(1, int(h * 1200 / w))
-                im = im.resize((1200, nh), Image.LANCZOS)
-            if im.mode not in ("RGB", "L"):
-                im = im.convert("RGB")
+            if dest.suffix.lower() == ".gif":
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                im.save(dest, "GIF", optimize=True)
+                return
+            if w > 900:
+                nh = max(1, int(h * 900 / w))
+                im = im.resize((900, nh), Image.LANCZOS)
             dest.parent.mkdir(parents=True, exist_ok=True)
-            im.save(dest, "JPEG", quality=82, optimize=True, progressive=True)
+            if dest.suffix.lower() == ".png":
+                if im.mode not in ("RGB", "RGBA", "L", "LA", "P"):
+                    im = im.convert("RGBA")
+                im.save(dest, "PNG", optimize=True)
+            else:
+                if im.mode not in ("RGB", "L"):
+                    im = im.convert("RGB")
+                im.save(dest, "JPEG", quality=78, optimize=True, progressive=True)
     except Exception:
-        if src.exists():
+        try:
             dest.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(src, dest)
+            fmt = "PNG" if dest.suffix.lower() == ".png" else "GIF" if dest.suffix.lower() == ".gif" else "JPEG"
+            Image.new("RGB", (24, 16), (34, 30, 20)).save(dest, fmt)
+        except Exception:
+            pass
+
+
+CORE_MEDIA_EXTS = {".jpg", ".jpeg", ".png", ".gif", ".webp", ".avif", ".svg",
+                   ".mp3", ".ogg", ".wav", ".m4a", ".mp4", ".webm", ".pdf"}
 
 
 def collect_media(pages: list[dict]) -> dict[str, str]:
@@ -351,6 +383,9 @@ def collect_media(pages: list[dict]) -> dict[str, str]:
             src = wiki.ROOT / local
             if not local.startswith("media/") or not src.exists():
                 continue
+            if src.suffix.lower() not in CORE_MEDIA_EXTS:
+                continue
+
             if src.suffix.lower() not in (".jpg", ".jpeg", ".png", ".gif", ".webp",
                                          ".avif", ".bmp", ".svg") and src.stat().st_size > 30 * 1024 * 1024:
                 continue
@@ -377,6 +412,8 @@ def copy_media(media: dict[str, str], oebps: Path) -> None:
             if not cache.exists() or cache.stat().st_size == 0:
                 cache.parent.mkdir(parents=True, exist_ok=True)
                 optimize_image(src, cache)
+            if not cache.exists() or cache.stat().st_size == 0:
+                continue
             shutil.copyfile(cache, dest)
         else:
             shutil.copyfile(src, dest)
@@ -511,11 +548,13 @@ def index_xhtml(title: str, pages: list[dict], link_prefix: str = "") -> str:
             num = slug.rsplit("-", 1)[-1] if "-" in slug else ""
         else:
             num = ""
+        rating = p.get("rating")
+        rating_txt = f"{rating:+d}" if isinstance(rating, int) else ""
         rows.append(
             f'<tr class="idx-row" data-class="{attr(cls.lower())}" data-title="{attr(p["title"].lower())}">'
             f'<td class="num">{esc(num)}</td>'
             f'<td><a href="entries/{wiki.safe_name(slug)}.xhtml">{esc(p["title"])}</a></td>'
-            f'<td>{esc(cls)}</td><td class="rating">{"" if p.get("rating") is None else p["rating"]:+d}</td></tr>'
+            f'<td>{esc(cls)}</td><td class="rating">{rating_txt}</td></tr>'
         )
     body = f"""<section class="index-page" epub:type="index">
 <header class="index-head"><p class="kicker">FIELD INDEX</p><h1>{esc(title)}</h1>
@@ -814,8 +853,14 @@ def build_volume(volume_id: str, label: str, title: str, types: list[str],
                 rel = full.relative_to(work).as_posix()
                 if rel == "mimetype":
                     continue
-                z.write(full, rel)
+                ext = Path(rel).suffix.lower()
+                stored = rel.startswith("OEBPS/media/") or ext in {
+                    ".jpg", ".jpeg", ".png", ".gif", ".webp", ".mp3",
+                    ".ogg", ".m4a", ".mp4", ".webm", ".pdf",
+                }
+                z.write(full, rel, compress_type=zipfile.ZIP_STORED if stored else zipfile.ZIP_DEFLATED)
     print(f"built {out.name}: {len(pages)} entries, {out.stat().st_size/1e6:.1f} MB")
+    shutil.rmtree(work, ignore_errors=True)
     return out
 
 

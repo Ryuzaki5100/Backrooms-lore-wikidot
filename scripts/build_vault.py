@@ -453,8 +453,10 @@ def main() -> None:
     broken = []
     for p in pages:
         for ln in p.get("links", []):
-            if ln.get("internal") and ln.get("target") and ln["target"] not in known:
-                broken.append({"src": p["slug"], "target": ln["target"], "href": ln["href"]})
+            if ln.get("internal") and ln.get("target"):
+                t = wiki.resolve_target(ln["target"], known)
+                if t not in known:
+                    broken.append({"src": p["slug"], "target": ln["target"], "href": ln["href"]})
     (wiki.DATA / "broken_links.json").write_text(json.dumps(broken, indent=2), encoding="utf-8")
     (wiki.DATA / "link_map.json").write_text(json.dumps(link_map, indent=2), encoding="utf-8")
     make_source_map(pages, link_map)

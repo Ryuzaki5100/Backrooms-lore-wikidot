@@ -25,9 +25,7 @@ def main() -> None:
         cur = p.suffix.lower()
         if not se:
             continue
-        if cur in (se, ".jpeg" if se == ".jpg" else se):
-            continue
-        if cur not in (wiki.IMAGE_EXTS | wiki.AUDIO_EXTS | wiki.VIDEO_EXTS | {""}):
+        if cur == se or (se == ".jpg" and cur == ".jpeg"):
             continue
         new = p.with_suffix(se)
         if new.exists() and new != p:

@@ -106,6 +106,22 @@ def external_media_name(url: str) -> str:
     return f"media/_external/{safe_name(p.netloc)}/{digest}-{base}"
 
 
+def resolve_target(target: str, known: set[str] | None) -> str:
+    if not known:
+        return target
+    candidates = [
+        target,
+        target.split("|", 1)[0],
+        re.sub(r"/(?:offset|code)/\d+$", "", target),
+        target.replace(" ", "-"),
+        target.split("|", 1)[0].replace(" ", "-"),
+    ]
+    for c in candidates:
+        if c in known:
+            return c
+    return target
+
+
 def classify(tags: list[str], slug: str) -> str:
     t = set(tags)
     if re.match(r"^(archived|trimmed|fragment|theme|component|tag-metadata|art|author):", slug):
@@ -375,7 +391,7 @@ def _collect_links(content, page_url: str, known: set[str] | None = None) -> lis
         if pu.netloc in SITE_HOSTS and pu.path not in ("", "/"):
             if "/local--files/" in pu.path or "/local--resized-images/" in pu.path:
                 continue
-            target = slug_from_url(url)
+            target = resolve_target(slug_from_url(url), known)
             piece = {"href": url, "text": text, "target": target,
                      "anchor": pu.fragment or "", "internal": True}
         elif href.startswith("#"):
