@@ -15,10 +15,11 @@ A complete, offline snapshot of **<https://backrooms-wiki.wikidot.com>**, rebuil
 | Pages fetched | 3,305 |
 | Missing / deleted | 1 |
 | Page types | Levels, Entities, Objects, Phenomena, Tales, Canons, Hubs, Meta |
-| Media references | ~9,600 |
-| Raw HTML | ~254 MB |
-| Normalised JSON | ~147 MB |
-| Media originals | in `media/` (Git LFS) |
+| Media references | 9,645 |
+| Raw HTML | 254 MB |
+| Normalised JSON | 144 MB |
+| Media originals | 4.1 GB in `media/` (Git LFS) |
+| EPUB editions | 7 files, 2.5 GB total |
 
 The forum was intentionally excluded: it is a separate 6,008-thread conversation archive, not
 part of the guidebook.
@@ -54,8 +55,9 @@ bookmarks and a reading-friendly font size. No community plugins are required.
 
 Each volume has a generated cover, a field-guide primer, a filterable index, nested navigation,
 tap-to-open collapsibles, footnote links, image captions and a random-entry button (JavaScript
-in Apple Books; everything degrades gracefully elsewhere). All EPUBs are validated with
-`epubcheck`.
+in Apple Books; everything degrades gracefully elsewhere). All seven EPUBs pass `epubcheck`
+with **0 errors**; the remaining warnings are only spaces in original media filenames. See
+`data/verification.md`.
 
 ## Repository layout
 
@@ -97,6 +99,9 @@ uv run scripts/fix_media_ext.py          # content-sniff extensions, refresh pag
 uv run scripts/build_vault.py
 uv run scripts/build_attribution.py
 uv run scripts/build_epub.py
+uv run scripts/fix_epub_assets.py exports/*.epub
+uv run scripts/fix_epub_attrs.py exports/*.epub
+uv run scripts/fix_epub_duplicates.py exports/*.epub
 uv run scripts/verify.py
 ```
 
