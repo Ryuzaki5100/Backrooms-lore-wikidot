@@ -19,7 +19,7 @@ A complete, offline snapshot of **<https://backrooms-wiki.wikidot.com>**, rebuil
 | Raw HTML | 254 MB |
 | Normalised JSON | 144 MB |
 | Media originals | 4.1 GB in `media/` (Git LFS) |
-| EPUB editions | 7 files, 2.5 GB total |
+| EPUB editions | 7 files, ~3.0 GB total |
 
 The forum was intentionally excluded: it is a separate 6,008-thread conversation archive, not
 part of the guidebook.
