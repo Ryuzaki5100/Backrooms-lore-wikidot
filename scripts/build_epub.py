@@ -202,9 +202,14 @@ def prepare_content(page: dict, in_volume: set[str], link_map: dict[str, str]) -
             _unwrap(el)
             continue
         _clean_classes(el)
-        for a in ("style", "onclick", "onmouseover", "onmouseout", "data-src",
-                  "width", "height", "data-lp-id", "data-lp-key", "data-lp-page", "data-lp-route"):
-            el.attrib.pop(a, None)
+        allowed_attrs = {
+            "class", "id", "href", "src", "alt", "title", "colspan", "rowspan",
+            "controls", "type", "start", "reversed", "value", "datetime", "cite",
+            "open", "lang", "xml:lang", "epub:type",
+        }
+        for a in list(el.attrib):
+            if a not in allowed_attrs:
+                el.attrib.pop(a, None)
 
         if tag == "img":
             src = el.get("src") or ""
@@ -264,11 +269,17 @@ def prepare_content(page: dict, in_volume: set[str], link_map: dict[str, str]) -
             if a is not None and (a.get("href") or "").startswith("#footnote-"):
                 el.set("id", "footnoteref-" + a.get("href").rsplit("-", 1)[-1])
 
-        if tag in ("audio", "video"):
+        if tag in ("audio", "video", "source", "track"):
             src = el.get("src") or ""
-            if src in media and (wiki.ROOT / media[src]).exists():
-                el.set("src", "../../" + qpath(epub_media_path(media[src])))
-            el.set("controls", "controls")
+            loc = media.get(src, src)
+            loc = epub_media_path(loc)
+            if loc.startswith("media/") and (wiki.ROOT / loc).exists() and Path(loc).suffix.lower() in CORE_MEDIA_EXTS:
+                el.set("src", "../../" + qpath(loc))
+            else:
+                el.drop_tree() if hasattr(el, "drop_tree") else _unwrap(el)
+                continue
+            if tag in ("audio", "video"):
+                el.set("controls", "controls")
 
         if tag in ("h1", "h2", "h3", "h4", "h5", "h6"):
             n = min(6, int(tag[1]) + 1)
@@ -329,18 +340,18 @@ def prepare_content(page: dict, in_volume: set[str], link_map: dict[str, str]) -
 # --------------------------------------------------------------------------- #
 
 def optimize_image(src: Path, dest: Path) -> None:
+    if src.suffix.lower() == ".svg":
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        data = src.read_bytes().lstrip(b"\xef\xbb\xbf").strip()
+        if data.startswith(b"<") and b"<svg" in data[:2000].lower():
+            dest.write_bytes(data)
+        else:
+            dest.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="16"><rect width="24" height="16" fill="#221e14"/></svg>', encoding="utf-8")
+        return
     try:
         with Image.open(src) as im:
             im.load()
             w, h = im.size
-            if src.suffix.lower() == ".svg":
-                dest.parent.mkdir(parents=True, exist_ok=True)
-                data = src.read_bytes().lstrip(b"\xef\xbb\xbf").strip()
-                if data.startswith(b"<") and b"<svg" in data[:2000].lower():
-                    dest.write_bytes(data)
-                else:
-                    dest.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="16"><rect width="24" height="16" fill="#221e14"/></svg>', encoding="utf-8")
-                return
             if getattr(im, "is_animated", False) and dest.suffix.lower() == ".gif":
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(src, dest)
