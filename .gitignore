@@ -9,3 +9,5 @@ exports/tmp/
 .DS_Store
 
 *.part
+
+data/lfs-*

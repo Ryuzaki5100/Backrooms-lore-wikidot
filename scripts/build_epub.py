@@ -249,6 +249,10 @@ def prepare_content(page: dict, in_volume: set[str], link_map: dict[str, str]) -
                 el.attrib.pop("href", None)
                 _unwrap(el)
                 continue
+            if href.startswith("data:") or re.search(r"%(?![0-9A-Fa-f]{2})", href):
+                el.attrib.pop("href", None)
+                _unwrap(el)
+                continue
             if re.match(r"^https?:///", href) or any(c in href for c in "{}|") or " " in href:
                 el.attrib.pop("href", None)
                 _unwrap(el)
@@ -344,6 +348,7 @@ def optimize_image(src: Path, dest: Path) -> None:
         dest.parent.mkdir(parents=True, exist_ok=True)
         data = src.read_bytes().lstrip(b"\xef\xbb\xbf").strip()
         if data.startswith(b"<") and b"<svg" in data[:2000].lower():
+            data = re.sub(rb"<!DOCTYPE[^>]*>", b"", data, flags=re.I)
             dest.write_bytes(data)
         else:
             dest.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="16"><rect width="24" height="16" fill="#221e14"/></svg>', encoding="utf-8")
@@ -665,6 +670,8 @@ def build_opf(volume_id: str, title: str, pages: list[dict], has_script: bool,
             if not local.startswith("media/") or local in media_seen:
                 continue
             if not (wiki.ROOT / local).exists():
+                continue
+            if Path(local).suffix.lower() not in CORE_MEDIA_EXTS:
                 continue
             src = wiki.ROOT / local
             href = epub_media_path(local)
