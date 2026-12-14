@@ -8,7 +8,7 @@ rating: 46
 revision: 24
 updated: "30 Nov 2026 14:46"
 level_class: "Class 0"
-word_count: 2108
+word_count: 2105
 image: "media/level-648/wasteland.jpg"
 aliases: ["Level 648 - \"Apocryphal City of Masks\"", "level-648"]
 ---

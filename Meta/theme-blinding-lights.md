@@ -131,9 +131,9 @@ the hills have eyes
 <details>
 <summary>Starboy</summary>
 
-![[media/sky3theme2/starboard|starboard]]
+![[media/sky3theme2/starboard.jpg|starboard]]
 "im a motherfuckin starboard" ~ brag Pitt
-![[media/sky3theme2/bragpitt|bragpitt]]
+![[media/sky3theme2/bragpitt.jpg|bragpitt]]
 
 </details>
 <details>

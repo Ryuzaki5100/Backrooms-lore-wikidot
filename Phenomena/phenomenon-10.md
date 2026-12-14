@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "behaviour-affecting", "folklorecon2
 rating: 20
 revision: 14
 updated: "21 May 2026 07:20"
-word_count: 1790
+word_count: 1788
 aliases: ["Phenomenon 10 - \"Hamelin Harmony\"", "phenomenon-10"]
 ---
 
@@ -80,8 +80,6 @@ DurationDuration
 Variable by person
 
 IntensityIntensity
-
-
 
 **Hamelin Harmony** is a mass auditory hallucination event that occurs primarily near large groups of wanderers. It doesn't directly cause harm, but inflicts psychological strain and can induce compulsive behaviors.
 

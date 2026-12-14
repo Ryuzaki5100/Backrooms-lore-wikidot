@@ -8,7 +8,7 @@ rating: 27
 revision: 32
 updated: "16 Jul 2026 16:07"
 level_class: "Class Pending"
-word_count: 2104
+word_count: 2101
 aliases: ["(ARCHIVED) Level 899 - \"Yonder's End\"", "archived:level-899"]
 ---
 

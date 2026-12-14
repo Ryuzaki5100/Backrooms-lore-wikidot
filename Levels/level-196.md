@@ -8,7 +8,7 @@ rating: 55
 revision: 55
 updated: "07 Oct 2026 14:14"
 level_class: "Class Other"
-word_count: 4796
+word_count: 4793
 image: "media/level-196/209hall.jpg"
 aliases: ["Level 196 - \"Planet of Hats\"", "level-196"]
 ---

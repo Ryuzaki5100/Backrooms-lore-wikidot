@@ -8,7 +8,7 @@ rating: 15
 revision: 40
 updated: "02 Nov 2026 15:24"
 level_class: "Class ?"
-word_count: 1653
+word_count: 1644
 image: "media/level-107/lost-place-g661fbec83_1280.jpg"
 aliases: ["Level 107 - \"Splintered Reality\"", "level-107"]
 ---
@@ -17,7 +17,7 @@ aliases: ["Level 107 - \"Splintered Reality\"", "level-107"]
 
 > [!abstract] Level 107 - "Splintered Reality"
 > **Type:** Level · **Class ?** · **Rating:** +15
-> Updated 02 Nov 2026 · rev 40 · 8 min read
+> Updated 02 Nov 2026 · rev 40 · 7 min read
 > **Tags:** `horror` · `in-rewrite` · `interior` · `level` · `mystery`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-107)
 

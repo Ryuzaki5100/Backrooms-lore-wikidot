@@ -8,7 +8,7 @@ rating: 156
 revision: 123
 updated: "19 Jun 2026 09:45"
 level_class: "Class 2"
-word_count: 502
+word_count: 499
 image: "media/_external/i.imgur.com/ecac33feb5-Hc5tL64.png"
 aliases: ["(ARCHIVED) Level 2 - \"Pipe Dreams\"", "archived:level-2"]
 ---

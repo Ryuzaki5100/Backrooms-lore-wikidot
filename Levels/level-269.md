@@ -8,7 +8,7 @@ rating: 17
 revision: 11
 updated: "27 Jun 2026 14:25"
 level_class: "Class 3"
-word_count: 830
+word_count: 827
 image: "media/level-269/grave.jpg"
 aliases: ["Level 269 - \"Dogs in the Moonlight\"", "level-269"]
 ---

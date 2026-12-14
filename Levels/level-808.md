@@ -8,7 +8,7 @@ rating: 71
 revision: 47
 updated: "02 Nov 2026 19:56"
 level_class: "Class 0"
-word_count: 997
+word_count: 994
 image: "media/x/enter.jpg"
 aliases: ["Level 808 - \"Synthwave World\"", "level-808"]
 ---
@@ -31,9 +31,9 @@ Click here to check in your access information.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Secure .
-> - Habitable for a Specific Group .
+> - Safe.
+> - Secure.
+> - Habitable for a Specific Group.
 ![[media/x/enter.jpg]]
 
 *An entrance to Level 808.*

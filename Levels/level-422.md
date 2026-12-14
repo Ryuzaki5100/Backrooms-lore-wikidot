@@ -8,7 +8,7 @@ rating: 50
 revision: 57
 updated: "12 May 2026 06:14"
 level_class: "Class 2"
-word_count: 2384
+word_count: 2381
 image: "media/level-422/sunrise.png"
 aliases: ["Level 422 - \"To Be At Sea\"", "level-422"]
 ---
@@ -35,7 +35,7 @@ aliases: ["Level 422 - \"To Be At Sea\"", "level-422"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Moderately Safe .
+> - Moderately Safe.
 ![[media/level-422/sunrise.png]]
 
 *Level 422 in the evening, as taken from a raft.*

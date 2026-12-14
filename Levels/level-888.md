@@ -8,7 +8,7 @@ rating: 49
 revision: 38
 updated: "08 Oct 2026 08:47"
 level_class: "Class Deadzone"
-word_count: 3367
+word_count: 3364
 image: "media/level-888/woods.png"
 aliases: ["Level 888 - \"Inocentia\"", "level-888"]
 ---
@@ -44,9 +44,9 @@ aliases: ["Level 888 - \"Inocentia\"", "level-888"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Strictly Uninhabitable .
-> - Sustained Entity Population .
-> - Insurmountable Cognitive Hazards .
+> - Strictly Uninhabitable.
+> - Sustained Entity Population.
+> - Insurmountable Cognitive Hazards.
 ![[media/level-888/woods.png]]
 
 *Photo taken during mild weather.*

@@ -8,7 +8,7 @@ rating: 34
 revision: 40
 updated: "19 May 2026 16:41"
 level_class: "Class 1"
-word_count: 965
+word_count: 962
 image: "media/level-87/level 87.jpg"
 aliases: ["Level 87 - \"Hallways of Time\"", "level-87"]
 ---

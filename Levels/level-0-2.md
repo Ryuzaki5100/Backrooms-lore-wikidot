@@ -8,7 +8,7 @@ rating: 125
 revision: 41
 updated: "02 Nov 2026 15:23"
 level_class: "Class 3"
-word_count: 754
+word_count: 751
 image: "media/level-0-2/RemodeledReplacement-medium.jpg"
 aliases: ["Level 0.2 - \"Remodeled Mess\"", "level-0-2"]
 ---

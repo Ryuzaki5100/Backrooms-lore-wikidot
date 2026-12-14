@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "behaviour-affecting", "biology-affe
 rating: 32
 revision: 10
 updated: "27 Nov 2026 01:54"
-word_count: 804
+word_count: 788
 image: "media/fileholder/661.jpg"
 aliases: ["Phenomenon 66 - \"Cadmium Orange\"", "phenomenon-66"]
 ---
@@ -22,10 +22,6 @@ aliases: ["Phenomenon 66 - \"Cadmium Orange\"", "phenomenon-66"]
 
 > *She was fine, she said, she just needed some time with the wind.*
 
-![[media/fileholder/661.jpg]]
-
-*Acedia.*
-
 exotichive ⚠️
 
 **Content Warning:** Implied suicides.
@@ -39,7 +35,6 @@ exotichive ⚠️
 Critiqued by [BitterVault](https://www.wikidot.com/user:info/bittervault).
 
 ![[media/fileholder/661.jpg|A large steel arch bridge dissolving into an orange-hued dust storm, photographed from the water level.]]
-
 
 Orange is its whole. The level goes orange — all at once, from every direction — and the dust comes with it. The dust is cadmium, which lingers in the kidney and bone permanently, scarring survivors who will carry it even beyond their doom. This storm lasts for 66 (sixty-six) hours.
 
@@ -104,7 +99,6 @@ One.
 **fade to black.**
 
 ![[media/fileholder/663.webp|The sky in orange from a dust storm, trees and lights can be seen at the bottom of the image.]]
-
 
 Dr. Antigone spearheaded the Phenomenon 66 research initiative and was compiling a comprehensive dossier on it. She requested indefinite leave months ago. She was fine, she said, she just needed some time with the wind.
 
@@ -190,8 +184,6 @@ All of it.
 *the recording continues for 44 (forty-four) more minutes.*
 **[end transcript]**
 
-a[^2][^3][^4][^5][^6][^7][^8][^9][^10][^11][^12]
-
 **12. date: today**
 *dear diary,*
 
@@ -212,7 +204,6 @@ I think I'm going to stop now.
 It really is a beautiful view.
 
 ![[media/fileholder/662.webp|A suburban landscape obscured by an orange-hued dust storm, photographed from an elevated structure.]]
-
 
 « [Phenomenon 65](https://backrooms-wiki.wikidot.com/phenomenon-65) | **Acedia** | [Phenomenon 67](https://backrooms-wiki.wikidot.com/phenomenon-67) »
 

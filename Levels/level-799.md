@@ -8,7 +8,7 @@ rating: 30
 revision: 23
 updated: "19 May 2026 18:34"
 level_class: "Class 0"
-word_count: 3024
+word_count: 3021
 image: "media/level-799/cyllene.jpg"
 aliases: ["Level 799 - \"Cyllene and Her Memories\"", "level-799"]
 ---

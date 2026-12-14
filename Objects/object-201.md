@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "action", "b.n.t.g.", "c
 rating: 24
 revision: 23
 updated: "27 Jul 2026 00:03"
-word_count: 1577
+word_count: 1429
 image: "media/object-201/dead-mall.png"
 aliases: ["Object 201 - \"Halo Antiserum\"", "object-201"]
 ---
@@ -16,67 +16,15 @@ aliases: ["Object 201 - \"Halo Antiserum\"", "object-201"]
 
 > [!abstract] Object 201 - "Halo Antiserum"
 > **Type:** Object · **Rating:** +24
-> Updated 27 Jul 2026 · rev 23 · 7 min read
+> Updated 27 Jul 2026 · rev 23 · 6 min read
 > **Tags:** `action` · `b.n.t.g.` · `consumable` · `liquid` · `m.e.g.` · `object` · `tragedy`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/object-201)
-
-<details>
-<summary>+ Theme Code</summary>
-
-```
-:root {
-    /*=== S-CSS-P ===*/
-    --theme-base: "black-highlighter";
-    --theme-id: "nuterminal";
-    --theme-name: "NuTerminal Theme";
-
-    /*=== Colors ===*/
-
-    --swatch-background: var(--black-monochrome);
-    --swatch-primary: var(--light-gray-monochrome);
-    --swatch-primary-darker: var(--dark-gray-monochrome);
-    --swatch-primary-darkest: var(--dark-gray-monochrome);
-    --swatch-border-color: var(--white-monochrome);
-
-    --swatch-text-dark: var(--black-monochrome);
-    --swatch-text-light: var(--white-monochrome);
-    --swatch-text-general: var(--swatch-text-light);
-    --swatch-important-text: var(--pale-accent);
-
-    --swatch-menubg-color: var(--dark-gray-monochrome);
-    --swatch-menubg-light-color: var(--light-gray-monochrome);
-    --swatch-menubg-medium-color: var(--gray-monochrome);
-    --swatch-menubg-medium-dark-color: var(--gray-monochrome);
-    --swatch-menubg-dark-color: var(--dark-gray-monochrome);
-    --swatch-menubg-black-color: var(--black-monochrome);
-    --swatch-menubg-hover-color: var(--gray-monochrome);
-
-    --swatch-menutxt-dark-color: var(--black-monochrome);
-    --swatch-menutxt-light-color: var(--white-monochrome);
-    --swatch-menutxt-general-color: var(--swatch-menutxt-light-color);
-    --sideblock-heading-text-color: var(--swatch-menutxt-general-color);
-
-    --swatch-secondary-color: var(--gray-monochrome);
-    --swatch-tertiary-color: var(--pale-gray-monochrome);
-    --swatch-alternate-color: var(--gray-monochrome);
-
-    --swatch-text-secondary-color: var(--white-monochrome);
-    --swatch-text-tertiary-color: var(--white-monochrome);
-}
-
-#page-content .licensebox .collapsible-block-link {
-  color: rgb(255, 255, 255);
-}
-```
-
-</details>
 
 ---
 
 The creature put up a great flight.
 
 ![[media/object-201/dead-mall.png]]
-
 
 We ambushed it in thirty-three, our catch lured in by the shimmers of a newborn adder nest. We watched it skitter closer and closer, nosing the air cautiously, but not nearly cautiously enough. James was the first to fire, his bullet bursting through the shelf inches from the deerling's head.
 

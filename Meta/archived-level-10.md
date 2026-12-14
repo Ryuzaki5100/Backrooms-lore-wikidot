@@ -8,7 +8,7 @@ rating: 110
 revision: 97
 updated: "07 Aug 2026 06:38"
 level_class: "Class 1"
-word_count: 1597
+word_count: 1594
 image: "media/archived-level-10/Level-10-cc.jpg"
 aliases: ["(ARCHIVED) Level 10 - \"Field Of Wheat\"", "archived:level-10"]
 ---

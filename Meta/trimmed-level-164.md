@@ -8,7 +8,7 @@ rating: 26
 revision: 37
 updated: "22 May 2026 14:24"
 level_class: "Class 2"
-word_count: 859
+word_count: 856
 image: "media/level-164/gallery1.jpg"
 aliases: ["(TRIMMED) Level 164 - \"Historical Horde\"", "trimmed:level-164"]
 ---

@@ -8,7 +8,7 @@ rating: 40
 revision: 29
 updated: "31 May 2025 12:41"
 level_class: "Class 0"
-word_count: 3596
+word_count: 3593
 image: "media/level-134/level440moss.jpg"
 aliases: ["Level 134 - \"Tales of the Sea\"", "level-134"]
 ---
@@ -34,7 +34,7 @@ This article features the themes of cancer, homelessness, and death from both of
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Populated by Harmless Entities .
+> - Populated by Harmless Entities.
 ![[media/level-134/level440moss.jpg]]
 
 *The front of an old, capsized ship that is free of the level's inhabitants.*

@@ -205,7 +205,7 @@ Cite this page as:
 > **Name:** of1
 > **Author:** *daviiid* does not match any existing user name
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/entity-191/of1.png](media/entity-191/of1.png)
+> **Source Link:** [[media/entity-191/of1.png|https://backrooms-wiki.wdfiles.com/local--files/entity-191/of1.png]]
 
 > **Name:** of2
 > **Author:** *daviiid* does not match any existing user name
@@ -220,7 +220,7 @@ Cite this page as:
 > **Name:** of4
 > **Author:** *daviiid* does not match any existing user name
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/entity-191/of4.png](media/entity-191/of4.png)
+> **Source Link:** [[media/entity-191/of4.png|https://backrooms-wiki.wdfiles.com/local--files/entity-191/of4.png]]
 
 > **Name:** of5
 > **Author:** *daviiid* does not match any existing user name
@@ -235,7 +235,7 @@ Cite this page as:
 > **Name:** of7
 > **Author:** *daviiid* does not match any existing user name
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/entity-191/of7.png](media/entity-191/of7.png)
+> **Source Link:** [[media/entity-191/of7.png|https://backrooms-wiki.wdfiles.com/local--files/entity-191/of7.png]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

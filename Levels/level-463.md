@@ -8,7 +8,7 @@ rating: 44
 revision: 35
 updated: "09 Jul 2026 14:44"
 level_class: "Class Deadzone"
-word_count: 4618
+word_count: 4615
 image: "media/level-463/land-medium.jpg"
 aliases: ["Level 463 - \"The Concrete Wastes\"", "level-463"]
 ---
@@ -30,7 +30,7 @@ The following article/level contains content that may make some readers feel une
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Entity Infestation .
+> - Entity Infestation.
 ![[media/level-463/land-medium.jpg]]
 
 *Typical view of Level 463.*
@@ -146,7 +146,7 @@ While research on **Level 463**, including its entities, has been limited due to
 <details>
 <summary>463-B</summary>
 
-![[media/level-463/alma]]
+![[media/level-463/alma.jpg]]
 
 *Picture taken of Alma and their handheld radio, with their consent.*
 
@@ -313,7 +313,7 @@ Cite this page as:
 > **Name:** alma
 > **Author:** David Mcadoo
 > **License:** Copyrighted
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-463/alma](media/level-463/alma)
+> **Source Link:** [[media/level-463/alma.jpg|https://backrooms-wiki.wdfiles.com/local--files/level-463/alma]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

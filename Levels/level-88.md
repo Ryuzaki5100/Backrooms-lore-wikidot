@@ -8,7 +8,7 @@ rating: 24
 revision: 21
 updated: "02 Nov 2026 15:34"
 level_class: "Class Pending"
-word_count: 1027
+word_count: 1024
 image: "media/level-88/Lake.jpg"
 aliases: ["Level 88 - \"Muted Lake\"", "level-88"]
 ---

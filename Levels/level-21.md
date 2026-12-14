@@ -8,7 +8,7 @@ rating: 37
 revision: 101
 updated: "15 Aug 2026 14:33"
 level_class: "Class 4"
-word_count: 764
+word_count: 761
 image: "media/level-21/level-21-cc.jpg"
 aliases: ["Level 21 - \"Numbered Doors\"", "level-21"]
 ---

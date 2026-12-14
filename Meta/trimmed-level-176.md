@@ -8,7 +8,7 @@ rating: 24
 revision: 47
 updated: "02 Oct 2026 23:38"
 level_class: "Class 1"
-word_count: 824
+word_count: 821
 image: "media/gallery/shelf.jpg"
 aliases: ["(TRIMMED) Level 176 - \"Restocking Shelves\"", "trimmed:level-176"]
 ---

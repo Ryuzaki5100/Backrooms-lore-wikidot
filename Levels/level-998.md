@@ -8,7 +8,7 @@ rating: 108
 revision: 183
 updated: "20 Nov 2026 10:35"
 level_class: "Class Variable"
-word_count: 2924
+word_count: 2921
 image: "media/level-998/998skylight.jpg"
 aliases: ["Level 998 - \"A Path Across Hell, and Towards Any Beyond\"", "level-998"]
 ---
@@ -34,9 +34,9 @@ This article features the idea of suicide as a somewhat heavy and important them
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Varied**
 >
-> - Changing Safety .
-> - Unpredictable Security .
-> - Fluctuating Entity Count .
+> - Changing Safety.
+> - Unpredictable Security.
+> - Fluctuating Entity Count.
 ![[media/level-998/998skylight.jpg]]
 
 *The sky of Level 998 as seen from the skylight within the upper room.*

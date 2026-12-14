@@ -8,7 +8,7 @@ rating: 9
 revision: 15
 updated: "07 Oct 2026 14:11"
 level_class: "Class 4"
-word_count: 1185
+word_count: 1182
 image: "media/niveau-15-fr/Piège.png"
 aliases: ["Level 15-FR - \"The Trap\"", "niveau-15-fr"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 15-FR - \"The Trap\"", "niveau-15-fr"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4**
 >
-> - Unsafe .
-> - secure .
-> - Devoid of Entities .
+> - Unsafe.
+> - secure.
+> - Devoid of Entities.
 
 ---
 

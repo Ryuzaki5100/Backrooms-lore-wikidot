@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 4
 updated: "08 Aug 2026 20:45"
-word_count: 468
+word_count: 466
 image: "media/_external/live.staticflickr.com/ca6e768c68-6004213197_2b46a3257f_b.jpg"
 aliases: ["fragment:level-59-0"]
 ---
@@ -46,7 +46,6 @@ My dearest ocean, does your heart know of its heart?
 
 ![[media/_external/live.staticflickr.com/ca6e768c68-6004213197_2b46a3257f_b.jpg|"Two people in a dark strip of sea."]]
 
-
 I cherish your—
 
 Existence, a pang that was constantly ignored but begged to be affirmed.
@@ -74,7 +73,6 @@ The anchor did not want to be used as a form of avoidancy.
 > Do you want a kiss? My lips that are yours are already wet.
 
 ![[media/_external/live.staticflickr.com/9509a9e981-5508935267_a5221eb2d1_b.jpg|"The glistening sea near the beach."]]
-
 
 *I only find the beauty in us.
 Nobody created this beside the glare of the water.

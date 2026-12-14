@@ -8,7 +8,7 @@ rating: 104
 revision: 35
 updated: "19 Nov 2026 16:45"
 level_class: "Class Psi"
-word_count: 3227
+word_count: 3224
 image: "media/level-789/gallery.png"
 aliases: ["Level 789 - \"Why was Six afraid of Seven?\"", "level-789"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 789 - \"Why was Six afraid of Seven?\"", "level-789"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Psi**
 >
-> - Unsafe .
-> - Unsecure .
-> - Mental Hazard .
+> - Unsafe.
+> - Unsecure.
+> - Mental Hazard.
 ![[media/level-789/gallery.png]]
 
 *Image taken of a semi-stable room in Level 789.*

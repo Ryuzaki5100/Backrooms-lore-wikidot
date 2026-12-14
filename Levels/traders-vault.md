@@ -8,7 +8,7 @@ rating: 32
 revision: 15
 updated: "07 Nov 2026 16:32"
 level_class: "Class 1"
-word_count: 4113
+word_count: 4112
 image: "media/collab-br-miller-sooshi/traders_vault.png"
 aliases: ["Traders Vault", "traders-vault"]
 ---
@@ -30,6 +30,7 @@ aliases: ["Traders Vault", "traders-vault"]
 
 | **Traders Vault** | |
 | --- | --- |
+| ![[media/collab-br-miller-sooshi/traders_vault.png|A hallway with orange-coloured garage doors on either side.]] | |
 | *Photograph of the interior of the Traders Vault* | |
 | **Names** | Traders Vault  Long Corridor with Garage Doors (Formerly)  Storage Rooms (Formerly) |
 | **Discovered by** | Mary 'Manila' Mitchell |

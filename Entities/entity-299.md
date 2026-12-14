@@ -7,8 +7,8 @@ wiki_tags: ["_cc", "_licensebox", "_title", "action", "animalistic", "annual-fea
 rating: 47
 revision: 31
 updated: "17 Sep 2026 15:38"
-word_count: 5726
-image: "media/kraken-deez/squiddo.webp"
+word_count: 5725
+image: "media/kraken-deez/kraken.jpg"
 aliases: ["Entity 299 - \"The Kraken\"", "entity-299"]
 ---
 
@@ -21,10 +21,6 @@ aliases: ["Entity 299 - \"The Kraken\"", "entity-299"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/entity-299)
 
 > *May Thy sleep outlast ours. Amen.*
-
-![[media/kraken-deez/squiddo.webp]]
-
-*Gluttony.*
 
 exotichive & InspectingCritters
 

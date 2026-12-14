@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox tag", "_licensebox", "_metatag", "_non-cc", "_title", "
 rating: 26
 revision: 29
 updated: "27 Nov 2026 16:29"
-word_count: 2041
+word_count: 2040
 image: "media/component-license-box/guide1.png"
 aliases: ["Survive Difficulty icon generator", "diy-sd-class-img"]
 ---
@@ -251,7 +251,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

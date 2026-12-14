@@ -8,7 +8,7 @@ rating: 138
 revision: 27
 updated: "16 Jun 2025 06:04"
 level_class: "Class 1"
-word_count: 555
+word_count: 552
 image: "media/level-512/toast.jpg"
 aliases: ["Level 512 - \"LEVEL_TEMPLATE\"", "level-512"]
 ---

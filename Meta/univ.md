@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "author-page"]
 rating: 26
 revision: 16
 updated: "02 Nov 2026 15:39"
-word_count: 1481
+word_count: 1478
 image: "media/_external/commons.wikimedia.org/7dc855df19-File-Peredelkino_Bliznee_2016-10_1477850989.JPG"
 aliases: ["Univ's Universe", "univ"]
 ---
@@ -23,9 +23,9 @@ aliases: ["Univ's Universe", "univ"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Univ**
 >
-> - Nationalistic Swede .
-> - Wise Explorer .
-> - Moderator and Author .
+> - Nationalistic Swede.
+> - Wise Explorer.
+> - Moderator and Author.
 
 I am [Univ - Wise Explorer](https://www.wikidot.com/user:info/univ-wise-explorer), or just Univ on Discord, and this is my silly little author page.
 

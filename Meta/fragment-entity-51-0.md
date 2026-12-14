@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 14
 updated: "02 Nov 2026 15:41"
-word_count: 969
+word_count: 967
 image: "media/fragment-entity-51-0/statue1.gif"
 aliases: ["Phenomenon PD-51", "fragment:entity-51-0"]
 ---
@@ -38,8 +38,6 @@ Weekly
 
 
 Presumed Lethal
-
-
 
 
 ## **Description:**

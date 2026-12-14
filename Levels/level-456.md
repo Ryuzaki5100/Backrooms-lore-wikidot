@@ -8,7 +8,7 @@ rating: 52
 revision: 65
 updated: "17 Aug 2026 11:19"
 level_class: "Class Other"
-word_count: 1085
+word_count: 1082
 image: "media/level-456/NEWL456.jpg"
 aliases: ["Level 456 - \"Midnight Glacier\"", "level-456"]
 ---
@@ -48,9 +48,9 @@ aliases: ["Level 456 - \"Midnight Glacier\"", "level-456"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4G - Gravitational**
 >
-> - Unsafe .
-> - Unsecure .
-> - Gravitationally Unstable .
+> - Unsafe.
+> - Unsecure.
+> - Gravitationally Unstable.
 ![[media/level-456/NEWL456.jpg]]
 
 *The first image of Level 456.*

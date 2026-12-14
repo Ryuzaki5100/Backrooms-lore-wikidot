@@ -8,7 +8,7 @@ rating: 32
 revision: 10
 updated: "08 May 2026 14:32"
 level_class: "Class 0"
-word_count: 854
+word_count: 851
 image: "media/level-434/nicodog.jpg"
 aliases: ["Level 434 - \"For Let\"", "level-434"]
 ---

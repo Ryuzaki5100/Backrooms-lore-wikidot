@@ -8,7 +8,7 @@ rating: 56
 revision: 24
 updated: "24 Jun 2026 14:49"
 level_class: "Class Deadzone"
-word_count: 1281
+word_count: 1278
 image: "media/level-79/ghost1-medium.jpg"
 aliases: ["Level 79 - \"Ghosts in the Machine\"", "level-79"]
 ---
@@ -34,9 +34,9 @@ aliases: ["Level 79 - \"Ghosts in the Machine\"", "level-79"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Temporal Instability .
-> - Inconsistent Exit .
-> - Unknown Potential for Entities .
+> - Temporal Instability.
+> - Inconsistent Exit.
+> - Unknown Potential for Entities.
 
 ## Description:
 

@@ -8,7 +8,7 @@ rating: 68
 revision: 59
 updated: "02 Oct 2026 23:38"
 level_class: "Class 5"
-word_count: 1303
+word_count: 1300
 image: "media/level-38/level38.jpg"
 aliases: ["Level 38 - \"Fold Point\"", "level-38"]
 ---

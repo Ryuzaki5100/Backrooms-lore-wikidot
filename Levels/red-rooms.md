@@ -8,7 +8,7 @@ rating: 127
 revision: 35
 updated: "03 Jul 2026 20:04"
 level_class: "Class 3"
-word_count: 1173
+word_count: 1026
 image: "media/red-rooms/eggrooms-red-2.png"
 aliases: ["Red Rooms", "red-rooms"]
 ---
@@ -20,57 +20,6 @@ aliases: ["Red Rooms", "red-rooms"]
 > Updated 03 Jul 2026 · rev 35 · 5 min read
 > **Tags:** `annual-feature` · `corridor` · `dead-end` · `featured` · `infinite` · `level` · `level-0` · `m.e.g.` · `sub-section`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/red-rooms)
-
-<details>
-<summary>+ Theme Code</summary>
-
-```
-:root {
-    /*=== S-CSS-P ===*/
-    --theme-base: "black-highlighter";
-    --theme-id: "nuterminal";
-    --theme-name: "NuTerminal Theme";
-
-    /*=== Colors ===*/
-
-    --swatch-background: var(--black-monochrome);
-    --swatch-primary: var(--light-gray-monochrome);
-    --swatch-primary-darker: var(--dark-gray-monochrome);
-    --swatch-primary-darkest: var(--dark-gray-monochrome);
-    --swatch-border-color: var(--white-monochrome);
-
-    --swatch-text-dark: var(--black-monochrome);
-    --swatch-text-light: var(--white-monochrome);
-    --swatch-text-general: var(--swatch-text-light);
-    --swatch-important-text: var(--pale-accent);
-
-    --swatch-menubg-color: var(--dark-gray-monochrome);
-    --swatch-menubg-light-color: var(--light-gray-monochrome);
-    --swatch-menubg-medium-color: var(--gray-monochrome);
-    --swatch-menubg-medium-dark-color: var(--gray-monochrome);
-    --swatch-menubg-dark-color: var(--dark-gray-monochrome);
-    --swatch-menubg-black-color: var(--black-monochrome);
-    --swatch-menubg-hover-color: var(--gray-monochrome);
-
-    --swatch-menutxt-dark-color: var(--black-monochrome);
-    --swatch-menutxt-light-color: var(--white-monochrome);
-    --swatch-menutxt-general-color: var(--swatch-menutxt-light-color);
-    --sideblock-heading-text-color: var(--swatch-menutxt-general-color);
-
-    --swatch-secondary-color: var(--gray-monochrome);
-    --swatch-tertiary-color: var(--pale-gray-monochrome);
-    --swatch-alternate-color: var(--gray-monochrome);
-
-    --swatch-text-secondary-color: var(--white-monochrome);
-    --swatch-text-tertiary-color: var(--white-monochrome);
-}
-
-#page-content .licensebox .collapsible-block-link {
-  color: rgb(255, 255, 255);
-}
-```
-
-</details>
 
 [[level-0|Level 0]] » Red Rooms
 

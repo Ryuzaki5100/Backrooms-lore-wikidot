@@ -8,7 +8,7 @@ rating: 15
 revision: 12
 updated: "02 Nov 2026 15:43"
 level_class: "Class 4"
-word_count: 1632
+word_count: 1629
 image: "media/_external/upload.wikimedia.org/91e8628503-Lizard_(209167205).jpeg"
 aliases: ["Level 307 - \"The Den of the Basilisk\"", "level-307"]
 ---
@@ -28,7 +28,7 @@ aliases: ["Level 307 - \"The Den of the Basilisk\"", "level-307"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4**
 >
-> - Extremely Dangerous Entity .
+> - Extremely Dangerous Entity.
 
 **Warning: The Incident Reports in this article contain mentions of violence and injury. Read at your own risk.**
 

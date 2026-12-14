@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "canonicon2024", "hub", "staff"]
 rating: 33
 revision: 58
 updated: "02 Nov 2026 15:20"
-word_count: 2101
+word_count: 2100
 aliases: ["Canonicon2024", "canonicon2024"]
 ---
 
@@ -41,7 +41,7 @@ aliases: ["Canonicon2024", "canonicon2024"]
 
 Thank you to everyone who decided to participate! This wouldn't have been possible without you.
 
-FoldUnfold
+Fold
 
 Table of Contents
 

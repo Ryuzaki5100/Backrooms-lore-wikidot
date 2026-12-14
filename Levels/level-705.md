@@ -8,7 +8,7 @@ rating: 22
 revision: 42
 updated: "02 Nov 2026 15:23"
 level_class: "Class 3"
-word_count: 2715
+word_count: 2709
 image: "media/level-705/Bridge.jpg"
 aliases: ["Level 705 - \"A Tale Of Two Islands\"", "level-705"]
 ---
@@ -43,9 +43,9 @@ If wanderers can't tell the direction due to fog, going to the brighter side is 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Developed .
-> - Hazardous Terrain .
-> - Variable Entity Count .
+> - Developed.
+> - Hazardous Terrain.
+> - Variable Entity Count.
 
 **Level 705** is a level where two islands are connected by a bridge. The Developed Zone is an advanced part of **Level 705**, which is constantly being improved by the [[backrooms-robotics|Backrooms Robotics]]. **Level 705** was initially a devastated cityscape, but the remains of several buildings and machines were left in redeemable condition, so we were able to advance them with our technology.
 
@@ -164,7 +164,7 @@ Despite our efforts, many wanderers have fallen into the Underdeveloped Zone by 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Undeveloped .
+> - Undeveloped.
 
 ## Description
 

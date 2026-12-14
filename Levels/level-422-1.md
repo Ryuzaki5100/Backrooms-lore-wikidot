@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "aquatic", 
 rating: 63
 revision: 49
 updated: "07 Oct 2026 18:17"
-word_count: 2921
+word_count: 2918
 image: "media/level-422-1/chalice.png"
 aliases: ["Level 422.1 - \"Reflections\"", "level-422-1"]
 ---
@@ -37,9 +37,9 @@ Nursery rhyme about "The Cursed Mire."
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: unknown**
 >
-> - Liminal Space .
-> - Unsecured .
-> - Anomalous Entities .
+> - Liminal Space.
+> - Unsecured.
+> - Anomalous Entities.
 
 > [!quote] Excerpt
 > How long can you hold your breath?

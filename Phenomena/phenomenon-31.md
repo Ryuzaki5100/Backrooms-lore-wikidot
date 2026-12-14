@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "horror", "phenomenon", 
 rating: 29
 revision: 8
 updated: "21 Feb 2025 18:44"
-word_count: 1351
+word_count: 1349
 image: "media/fragment-phenomenon-31-0/10-1comparison.jpg"
 aliases: ["Phenomenon 31 - \"Hypothetical but Sudden and Instant Destruction\"", "phenomenon-31"]
 ---
@@ -39,8 +39,6 @@ Permanent
 
 
 Sudden & Lethal
-
-
 
 
 ---

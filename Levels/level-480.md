@@ -8,7 +8,7 @@ rating: 59
 revision: 42
 updated: "07 Aug 2026 08:06"
 level_class: "Class 3"
-word_count: 2338
+word_count: 2335
 image: "media/_external/live.staticflickr.com/e8258b60cf-51138141501_b090d9c478_b.jpg"
 aliases: ["Level 480 - \"Inconvenience Store\"", "level-480"]
 ---

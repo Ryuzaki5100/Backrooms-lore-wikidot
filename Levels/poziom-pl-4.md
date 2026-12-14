@@ -34,7 +34,7 @@ aliases: ["Level PL-4 - \"Marble Maze\"", "poziom-pl-4"]
 
 **The Bathrooms** are a complex of several dozen adjacent rooms, covering an area of nearly 1 km². In them, one can find 93 toilets, 188 sinks, and 27 showers booths. Some sinks have running water, but most often it is cold. The same applies to the showers. None of the discovered toilets have a functioning flush, despite the water in the toilet bowl. In the **Bathrooms**, one can often encounter other wanderers, as they are one of the few landmarks in the area of the level. **The Wells** are rooms measuring 12 m² that occur in some places in **Level PL-4.** In the center of these rooms stand circular concrete wells covered with marble tiles, with a diameter of 2 meters. The individual wells vary in depth and the amount of water stored. In each **Well** room, there is a metal bucket and a rope corresponding to the well's depth. The water here is always clean and suitable for consumption, despite the pervasive dirt. This leads to these types of rooms being often sought out by wanderers. Unfortunately, they cannot be treated as an inexhaustible source of water, as the supply in the **Wells** is limited.
 
-![[media/poziom-pl-4/Horror%202.0]]
+![[media/poziom-pl-4/Horror%202.jpg]]
 
 *Photo of the Bathrooms.*
 

@@ -8,7 +8,7 @@ rating: 42
 revision: 33
 updated: "08 Jul 2026 03:04"
 level_class: "Class Other"
-word_count: 1110
+word_count: 1107
 image: "media/level-46-1/monastery.png"
 aliases: ["Level 46.1 - \"The Saline Dunes and The Purgatorial Monastery\"", "level-46-1"]
 ---
@@ -26,9 +26,9 @@ Ground 46.1 - The Saline Dunes and The Purgatorial Monastery
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Mitis**
 >
-> - Sanctified .
-> - Moderate Danger .
-> - Devoid of Creatures .
+> - Sanctified.
+> - Moderate Danger.
+> - Devoid of Creatures.
 
 ## Description
 

@@ -61,7 +61,7 @@ Cite this page as:
 > **Name:** Soft Winds, and Glowing Light
 > **Author:** [Super-Robot14](https://www.wikidot.com/user:info/super-robot14)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [http://backrooms-wiki.wikidot.com/local--files/serenity/Serenity.mp3](media/serenity/Serenity.mp3)
+> **Source Link:** [[media/serenity/Serenity.mp3|http://backrooms-wiki.wikidot.com/local--files/serenity/Serenity.mp3]]
 
 > **Name:** Original Backrooms Full Photo Set #24
 > **Author:** [HobbyTown USA of Oshkosh, Wisconsin](https://archive.org/search.php?query=creator%3A%22HobbyTown+USA+of+Oshkosh%2C+Wisconsin%22)

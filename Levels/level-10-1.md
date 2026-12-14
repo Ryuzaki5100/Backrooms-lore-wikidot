@@ -8,7 +8,7 @@ rating: 110
 revision: 66
 updated: "02 Nov 2026 15:19"
 level_class: "Class 5"
-word_count: 5990
+word_count: 5987
 image: "media/level-10-1/redlake.png"
 aliases: ["Level 10.1 - \"Corpse Lake\"", "level-10-1"]
 ---

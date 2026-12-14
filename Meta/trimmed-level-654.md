@@ -8,7 +8,7 @@ rating: 13
 revision: 30
 updated: "16 Jun 2026 05:59"
 level_class: "Class 0"
-word_count: 743
+word_count: 740
 image: "media/trimmed-level-654/London_Bridge_Underground_tunnel_(33466504566).jpg"
 aliases: ["(TRIMMED) Level 654", "trimmed:level-654"]
 ---

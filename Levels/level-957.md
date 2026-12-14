@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "level", "urban", "wonde
 rating: 23
 revision: 9
 updated: "03 Jun 2026 09:24"
-word_count: 2407
+word_count: 2404
 image: "media/level-957/desolate-medium.jpg"
 aliases: ["Level 957 - \"Nowheretown\"", "level-957"]
 ---

@@ -8,7 +8,7 @@ rating: 45
 revision: 49
 updated: "02 Nov 2026 15:21"
 level_class: "Class Other"
-word_count: 2271
+word_count: 2268
 image: "media/level-721/NEWboy.jpg"
 aliases: ["Level 721 - \"The Small Things\"", "level-721"]
 ---

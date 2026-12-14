@@ -8,7 +8,7 @@ rating: 85
 revision: 32
 updated: "02 Nov 2026 15:27"
 level_class: "Class Habitable"
-word_count: 1223
+word_count: 1220
 image: "media/_external/live.staticflickr.com/289ffe6ed8-23032830_2dda670b5d_b.jpg"
 aliases: ["Level 149 - \"The Coconut Isles\"", "level-149"]
 ---

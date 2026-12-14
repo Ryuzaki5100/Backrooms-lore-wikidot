@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "featured", "m.e.g.", "m
 rating: 133
 revision: 125
 updated: "27 Nov 2026 04:21"
-word_count: 1433
+word_count: 1431
 image: "media/phenomenon-5/no-clipping.jpg"
 aliases: ["Phenomenon 5 - \"No-clipping\"", "phenomenon-5"]
 ---
@@ -40,8 +40,6 @@ Momentary
 
 
 Varies
-
-
 
 
 #### Description:

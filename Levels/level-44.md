@@ -8,7 +8,7 @@ rating: 40
 revision: 27
 updated: "08 Oct 2026 09:05"
 level_class: "Class 3"
-word_count: 1421
+word_count: 1418
 image: "media/level-44/Level44.jpg"
 aliases: ["Level 44 - \"Corroding Retail Outlet\"", "level-44"]
 ---
@@ -35,9 +35,9 @@ aliases: ["Level 44 - \"Corroding Retail Outlet\"", "level-44"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Unsafe .
-> - Secure .
-> - Low Entity Count .
+> - Unsafe.
+> - Secure.
+> - Low Entity Count.
 
 Level 44 is the 45th level of the Backrooms, it is a non-linear space theorized to be intrinsically connected with the Frontrooms.
 

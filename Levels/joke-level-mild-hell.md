@@ -8,7 +8,7 @@ rating: 123
 revision: 38
 updated: "02 Nov 2026 15:24"
 level_class: "Class Other"
-word_count: 1563
+word_count: 1560
 image: "media/_external/upload.wikimedia.org/0018fbc5b6-Image_not_available.png"
 aliases: ["Joke Level Mild Hell", "joke-level-mild-hell"]
 ---
@@ -40,9 +40,9 @@ aliases: ["Joke Level Mild Hell", "joke-level-mild-hell"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5e**
 >
-> - Devoid of Calm Feelings .
-> - Infuriating .
-> - Very Stressful For Humans And Entities .
+> - Devoid of Calm Feelings.
+> - Infuriating.
+> - Very Stressful For Humans And Entities.
 
 ---
 

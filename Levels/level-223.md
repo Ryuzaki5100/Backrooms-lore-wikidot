@@ -8,7 +8,7 @@ rating: 35
 revision: 33
 updated: "18 Aug 2026 02:48"
 level_class: "Class 2"
-word_count: 1684
+word_count: 1681
 image: "media/level-223/slimyhand.png"
 aliases: ["Level 223 - \"Gelatinous\"", "level-223"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 223 - \"Gelatinous\"", "level-223"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 𝟤**
 >
-> - Safe .
-> - Unsecure .
-> - Minimal Entity Count .
+> - Safe.
+> - Unsecure.
+> - Minimal Entity Count.
 
 ---
 

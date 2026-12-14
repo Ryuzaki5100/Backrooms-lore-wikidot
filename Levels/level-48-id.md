@@ -8,7 +8,7 @@ rating: 6
 revision: 7
 updated: "07 Oct 2026 18:20"
 level_class: "Class 3"
-word_count: 873
+word_count: 870
 aliases: ["Level 48-ID - \"Ash by Ash\"", "level-48-id"]
 ---
 
@@ -23,9 +23,9 @@ aliases: ["Level 48-ID - \"Ash by Ash\"", "level-48-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Environmental Hazard .
-> - Unfit for Living .
-> - Devoid of Entities .
+> - Environmental Hazard.
+> - Unfit for Living.
+> - Devoid of Entities.
 
 **Level 48-ID** is the 49th level of Backrooms Indonesia. This level is an urban area covered in volcanic ash.
 

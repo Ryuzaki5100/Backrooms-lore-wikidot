@@ -8,7 +8,7 @@ rating: 9
 revision: 24
 updated: "15 Oct 2025 17:09"
 level_class: "Class 1"
-word_count: 908
+word_count: 905
 image: "media/trimmed-level-169/2204429840_861d395f95_c.jpg"
 aliases: ["(TRIMMED) Level 169 - \"Welcome to The Desert\"", "trimmed:level-169"]
 ---

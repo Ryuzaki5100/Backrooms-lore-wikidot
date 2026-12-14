@@ -7,7 +7,7 @@ wiki_tags: ["art", "bannercon2025"]
 rating: 28
 revision: 13
 updated: "07 Apr 2025 02:35"
-word_count: 38
+word_count: 37
 image: "media/art-thebearcrowavebanner/TheBearcrowaveBanner.png"
 aliases: ["Main Nine Banner", "art:thebearcrowavebanner"]
 ---
@@ -21,7 +21,6 @@ aliases: ["Main Nine Banner", "art:thebearcrowavebanner"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/art:thebearcrowavebanner)
 
 ![[media/art-thebearcrowavebanner/TheBearcrowaveBanner.png]]
-
 
 > [!quote] Excerpt
 > This [[bannercon2025|Bannercon2025]] submission features Main Nine (levels 0-8) in the hub, accompanied by graffiti of the site mascot, [[art-tesseract|Tesseract]], and more.

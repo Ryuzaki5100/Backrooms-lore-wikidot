@@ -8,7 +8,7 @@ rating: 49
 revision: 25
 updated: "08 Oct 2026 07:52"
 level_class: "Class ?"
-word_count: 2281
+word_count: 2275
 image: "media/level-945/lake-945.jpg"
 aliases: ["Level 945 - \"Creation of the sea vessel as recorded by E. Makaraig\"", "level-945"]
 ---

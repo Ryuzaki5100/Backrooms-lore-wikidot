@@ -8,7 +8,7 @@ rating: 39
 revision: 41
 updated: "02 Nov 2026 15:23"
 level_class: "Class 3"
-word_count: 1381
+word_count: 1378
 image: "media/_external/live.staticflickr.com/4a865f888b-13577213683_82c3fab0cc_b.jpg"
 aliases: ["(TRIMMED) Level 155 - \"The Sparkling Maze\"", "trimmed:level-155"]
 ---

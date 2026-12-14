@@ -8,7 +8,7 @@ rating: 105
 revision: 48
 updated: "07 Oct 2026 14:12"
 level_class: "Class 0"
-word_count: 991
+word_count: 985
 image: "media/_external/live.staticflickr.com/05ce797982-13928497397_c295161d7d_b.jpg"
 aliases: ["Level 16 - \"Altered Topography\"", "level-16"]
 ---
@@ -17,7 +17,7 @@ aliases: ["Level 16 - \"Altered Topography\"", "level-16"]
 
 > [!abstract] Level 16 - "Altered Topography"
 > **Type:** Level · **Class 0** · **Rating:** +105
-> Updated 07 Oct 2026 · rev 48 · 5 min read
+> Updated 07 Oct 2026 · rev 48 · 4 min read
 > **Tags:** `exterior` · `level` · `mystery` · `nostalgia`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-16)
 

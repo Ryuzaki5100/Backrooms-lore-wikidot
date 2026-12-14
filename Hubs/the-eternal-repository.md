@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "annual-feature", "featured", "group", "hub", 
 rating: 36
 revision: 28
 updated: "04 Nov 2026 15:45"
-word_count: 4376
+word_count: 4373
 image: "media/theme-aeternum-repositorium/logo.png"
 aliases: ["The Eternal Repository", "the-eternal-repository"]
 ---
@@ -21,10 +21,6 @@ aliases: ["The Eternal Repository", "the-eternal-repository"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/the-eternal-repository)
 
 > *Finding the forgotten, forging the found.*
-
-![[media/theme-aeternum-repositorium/logo.png]]
-
-*The Eternal Repository.*
 
 ![[media/theme-aeternum-repositorium/logo.png|The seal of the Eternal Repository.]]
 
@@ -1194,7 +1190,7 @@ Cite this page as:
 > **Filename:** repositorium.jpg
 > **Author:** [exotichive](https://www.wikidot.com/user:info/exotichive)
 > **License:** CC BY-SA 4.0
-> **Source:** [Local Files](media/themes/repositorium)
+> **Source:** [[media/themes/repositorium.png|Local Files]]
 
 > **Name:** Tyler, The Creator 2012
 > **Author:** Incase

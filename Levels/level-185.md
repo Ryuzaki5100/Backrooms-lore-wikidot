@@ -8,7 +8,7 @@ rating: 33
 revision: 35
 updated: "14 Nov 2026 08:04"
 level_class: "Class 0"
-word_count: 3130
+word_count: 3127
 image: "media/level-185/207wide.jpg"
 aliases: ["Level 185 - \"The Next Train to Depart From Platform _____\"", "level-185"]
 ---

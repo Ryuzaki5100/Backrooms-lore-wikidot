@@ -8,7 +8,7 @@ rating: 41
 revision: 27
 updated: "16 Jul 2026 16:06"
 level_class: "Class Other"
-word_count: 833
+word_count: 830
 image: "media/_external/live.staticflickr.com/632c296464-14820740243_1a8d761463_b.jpg"
 aliases: ["(ARCHIVED) Level 222 - \"Castellos' Museum\"", "archived:level-222"]
 ---
@@ -37,9 +37,9 @@ aliases: ["(ARCHIVED) Level 222 - \"Castellos' Museum\"", "archived:level-222"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Integral**
 >
-> - Important Files .
-> - Varied Reality .
-> - Documented Phenomenon .
+> - Important Files.
+> - Varied Reality.
+> - Documented Phenomenon.
 ![[media/_external/live.staticflickr.com/632c296464-14820740243_1a8d761463_b.jpg]]
 
 *Welcome!*

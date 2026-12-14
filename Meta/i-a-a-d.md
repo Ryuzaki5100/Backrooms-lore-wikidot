@@ -7,7 +7,7 @@ wiki_tags: ["author-page"]
 rating: 18
 revision: 11
 updated: "02 Sep 2026 02:22"
-word_count: 655
+word_count: 649
 aliases: ["A Not Great But Hopeful Author", "i-a-a-d"]
 ---
 

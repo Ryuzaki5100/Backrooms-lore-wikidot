@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "horror", "level-0", "nostalgia", 
 rating: 31
 revision: 18
 updated: "29 Mar 2026 20:42"
-word_count: 955
+word_count: 954
 image: "media/echo-of-creation/EditBlock.png"
 aliases: ["The Echo of Creation", "echo-of-creation"]
 ---
@@ -37,7 +37,6 @@ I decided that it'd be best to call it a day—or rather, a night. I shut off my
 ---
 
 ![[media/echo-of-creation/Backrooms.png]]
-
 
 Confused and trying to comprehend what just happened, I lifted my head off the floor and looked around, only to find old, mono-yellow wallpaper, the stink of moist carpet, and the vexatious hum-buzz of fluorescent lighting. I recognized it almost immediately. I knew it all too well.
 

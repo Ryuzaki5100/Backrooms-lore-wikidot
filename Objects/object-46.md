@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "action", "comedy", "deceptive", "fe
 rating: 22
 revision: 35
 updated: "10 Jun 2026 06:24"
-word_count: 4982
+word_count: 4981
 image: "media/object-46/AEA DEEP ARCHIVES.png"
 aliases: ["Object 46 - \"Silver Tongue\"", "object-46"]
 ---
@@ -82,7 +82,7 @@ Conversation between Mr. April and a potential customer. The meeting took place 
 
 ##### Profile: Mr. July STATUS: ACTIVE
 
-![[media/object-46/Mr%20July.bin|Mr%20July]]
+![[media/object-46/Mr%20July.webp|Mr%20July]]
 
 ### NAME: Mr. July
 
@@ -418,8 +418,7 @@ Location: New Times Square, [[level-11|Level 11]]
 
 ### Description
 
-![[media/object-46/Silver%20Tongue.bin|Photo of a silver tongue next to someone's arms in a suit jacket.]]
-
+![[media/object-46/Silver%20Tongue.webp|Photo of a silver tongue next to someone's arms in a suit jacket.]]
 
 **Object 46** is a small pocket-sized tongue made completely out of silver. It is 2 in (5.08 cm) wide and 3 1/2 in (8.89 cm) long. It has the same physical characteristics as a normal tongue, with it being squishy and rough. Object 46 is currently located on Mr. July's person, with him not allowing anyone to take it from him. All information on the Silver Tongue has come from Mr. July voluntarily using it or, in rarer instances, allowing others to examine it. Even though the object is perceived to be silver, due to Mr July's secrecy, we are unable to confirm what it's made from.
 

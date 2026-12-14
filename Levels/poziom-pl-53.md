@@ -8,7 +8,7 @@ rating: 14
 revision: 37
 updated: "08 Oct 2026 07:59"
 level_class: "Class 4"
-word_count: 1153
+word_count: 1150
 image: "media/_external/i.imgur.com/9ec1de7991-QlaRd7E.jpeg"
 aliases: ["Level PL-53 – \"Two-Faced Forest\"", "poziom-pl-53"]
 ---

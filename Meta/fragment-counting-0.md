@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 4
 updated: "15 Nov 2025 03:33"
-word_count: 34
+word_count: 32
 aliases: ["The Backrooms", "fragment:counting-0"]
 ---
 
@@ -30,10 +30,6 @@ No Results Found.
 No Results Found.
 
 ## **SEARCH RESULTS:** Phenomenon 71
-
-e36c3a3af0633628c892611a106c5d05_1797185955
-
-81116e5fb1daea25069e55d8a3ac8274_1797185955
 
 <details>
 <summary>Login</summary>

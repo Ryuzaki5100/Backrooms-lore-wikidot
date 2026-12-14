@@ -8,7 +8,7 @@ rating: 53
 revision: 24
 updated: "08 Oct 2026 12:56"
 level_class: "Class ?"
-word_count: 1124
+word_count: 1121
 image: "media/level-621/Unnamed.jpg"
 aliases: ["Level 621 - \"Unnamed\"", "level-621"]
 ---

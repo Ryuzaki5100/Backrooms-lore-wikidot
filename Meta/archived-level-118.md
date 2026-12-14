@@ -8,7 +8,7 @@ rating: 46
 revision: 72
 updated: "21 Jun 2026 10:22"
 level_class: "Class Other"
-word_count: 704
+word_count: 701
 image: "media/archived-level-118/campsite.jpg"
 aliases: ["(ARCHIVED) Level 118 - \"Camp\"", "archived:level-118"]
 ---

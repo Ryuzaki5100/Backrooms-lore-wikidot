@@ -8,7 +8,7 @@ rating: 14
 revision: 21
 updated: "08 Oct 2026 08:05"
 level_class: "Class Pending"
-word_count: 1361
+word_count: 1358
 image: "media/debaixo-das-proprias-cobertas/Coperte.jpg"
 aliases: ["Unnumbered Level - \"Under Their Own Blankets\"", "debaixo-das-proprias-cobertas"]
 ---

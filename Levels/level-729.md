@@ -8,7 +8,7 @@ rating: 53
 revision: 19
 updated: "16 Jul 2026 13:50"
 level_class: "Class 3"
-word_count: 979
+word_count: 976
 image: "media/level-729/jon-note.jpg"
 aliases: ["Level 729 - \"Mondays\"", "level-729"]
 ---

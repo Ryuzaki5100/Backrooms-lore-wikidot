@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 10
 updated: "02 Nov 2026 15:46"
-word_count: 1729
+word_count: 1728
 image: "media/fragment-inevitable-1/chill.jpg"
 aliases: ["Inevitable 1", "fragment:inevitable-1"]
 ---
@@ -19,7 +19,6 @@ aliases: ["Inevitable 1", "fragment:inevitable-1"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/fragment:inevitable-1)
 
 ![[media/fragment-inevitable-1/chill.jpg]]
-
 
 **The twilight sky went suddenly cold.**
 

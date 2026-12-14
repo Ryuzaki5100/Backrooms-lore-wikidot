@@ -8,7 +8,7 @@ rating: 0
 revision: 23
 updated: "02 Nov 2026 15:33"
 word_count: 1732
-image: "media/fragment-entity-126-1/Glitch"
+image: "media/fragment-entity-126-1/Glitch.jpg"
 aliases: ["Entity 126", "fragment:entity-126-1"]
 ---
 
@@ -32,7 +32,7 @@ Written.
 
 ---
 
-![[media/fragment-entity-126-1/Glitch]]
+![[media/fragment-entity-126-1/Glitch.jpg]]
 
 
 #### **Entity Number:** The Scarecrows
@@ -232,7 +232,7 @@ Cite this page as:
 > **Name:** The Scarecrows.
 > **Author:** [DISTURB](https://www.wikidot.com/user:info/disturb)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [http://backrooms-wiki.wikidot.com/local--files/fragment:entity-126-1/The%20Scarecrows](media/fragment-entity-126-1/The%20Scarecrows)
+> **Source Link:** [http://backrooms-wiki.wikidot.com/local--files/fragment:entity-126-1/The%20Scarecrows](media/fragment-entity-126-1/The%20Scarecrows.png)
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

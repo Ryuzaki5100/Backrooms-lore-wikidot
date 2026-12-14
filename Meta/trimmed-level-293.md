@@ -8,7 +8,7 @@ rating: 15
 revision: 72
 updated: "07 Aug 2026 07:01"
 level_class: "Class 1"
-word_count: 2391
+word_count: 2388
 image: "media/level-293/LevelAlpha"
 aliases: ["(TRIMMED) Level 293 - \"Alpha\"", "trimmed:level-293"]
 ---

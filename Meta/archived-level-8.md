@@ -8,7 +8,7 @@ rating: 130
 revision: 132
 updated: "07 Aug 2026 06:36"
 level_class: "Class 5"
-word_count: 1822
+word_count: 1819
 image: "media/archived-level-8/Level-8-cc.png"
 aliases: ["(ARCHIVED) Level 8 - \"Cave System\"", "archived:level-8"]
 ---

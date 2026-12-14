@@ -8,7 +8,7 @@ rating: 9
 revision: 12
 updated: "07 Oct 2026 18:15"
 level_class: "Class 0"
-word_count: 1087
+word_count: 1084
 image: "media/sandbox-marlin-paskalis-s-sandboxs/Lorong.jpg"
 aliases: ["Level 3-ID - \"Crematorium\"", "level-3-id"]
 ---

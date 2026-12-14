@@ -15,11 +15,11 @@ A complete, offline snapshot of **<https://backrooms-wiki.wikidot.com>**, rebuil
 | Pages fetched | 3,305 |
 | Missing / deleted | 1 |
 | Page types | Levels, Entities, Objects, Phenomena, Tales, Canons, Hubs, Meta |
-| Media references | 9,645 |
+| Media references | 9,593 |
 | Raw HTML | 254 MB |
 | Normalised JSON | 144 MB |
-| Media originals | 4.1 GB in `media/` (Git LFS) |
-| EPUB editions | 7 files, ~3.0 GB total |
+| Media originals | 4.2 GB in `media/` (Git LFS) |
+| EPUB editions | 7 files, ~3.2 GB total |
 
 The forum was intentionally excluded: it is a separate 6,008-thread conversation archive, not
 part of the guidebook.

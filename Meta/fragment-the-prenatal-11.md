@@ -7,7 +7,7 @@ wiki_tags: []
 rating: 0
 revision: 8
 updated: "21 Nov 2026 23:35"
-word_count: 2564
+word_count: 2558
 image: "media/cakelord114514-theme/houseIsHouse-ads.png"
 aliases: ["The Prenatal 11", "fragment:the-prenatal-11"]
 ---
@@ -34,13 +34,7 @@ Rate
 
 Discussion
 
-Show Comments
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 ## The M.E.O.D. speaks on its future amid the disaster over "the Prenatal."
 

@@ -8,7 +8,7 @@ rating: 0
 revision: 109
 updated: "19 Jan 2026 15:18"
 level_class: "Class 4"
-word_count: 672
+word_count: 669
 image: "media/level-119/119.jpg"
 aliases: ["Level 119 - \"Average Waterpark..?\"", "level-119"]
 ---

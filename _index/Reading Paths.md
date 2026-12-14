@@ -76,3 +76,20 @@ Suggested routes through the archive. Follow the links; the Backrooms does not h
 - [[entity-106|Entity 106 - "tgochi.exe"]]
 - [[entity-180|Entity 180 - "Berry"]]
 - [[entity-29|Entity 29 - “Blub Cats”]]
+
+## Canon trails
+
+- [[black-knights|Black Knights]]
+- [[cov-canon-hub|Cov Canon Hub]]
+- [[decay-canon-hub|Decay Canon Hub]]
+- [[desolation-canon-hub|Desolation Canon Hub]]
+- [[frontrooms-canon|Frontrooms Canon]]
+- [[industrialization-canon-hub|INDUSTRIALIZATION CANON]]
+- [[multiverse-canon|Multiverse Canon]]
+- [[origins|Origins]]
+- [[pantheon-hub|Pantheon Hub]]
+- [[simulation-canon|Simulation Canon]]
+- [[tag-guide|Tag Guide]]
+- [[terror-hotel|Terror Hotel Canon Hub]]
+- [[the-council|The Council]]
+- [[un-masked-canon-hub|UnMasked Canon Hub]]

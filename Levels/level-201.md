@@ -8,7 +8,7 @@ rating: 84
 revision: 80
 updated: "02 Oct 2026 23:38"
 level_class: "Class 1"
-word_count: 3207
+word_count: 3204
 aliases: ["Level 201 - \"A E S T H E T I C\"", "level-201"]
 ---
 

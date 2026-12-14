@@ -8,7 +8,7 @@ rating: 14
 revision: 27
 updated: "02 Nov 2026 15:29"
 level_class: "Class 5"
-word_count: 1187
+word_count: 1184
 aliases: ["Level 305 - \"The Descent into Darkness\"", "level-305"]
 ---
 
@@ -23,9 +23,9 @@ aliases: ["Level 305 - \"The Descent into Darkness\"", "level-305"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Unsafe .
-> - Unsecure .
-> - Low Entity Count .
+> - Unsafe.
+> - Unsecure.
+> - Low Entity Count.
 
 ## **Description**
 

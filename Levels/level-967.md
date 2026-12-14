@@ -8,7 +8,7 @@ rating: 22
 revision: 34
 updated: "02 Nov 2026 15:26"
 level_class: "Class 0"
-word_count: 3151
+word_count: 3148
 image: "media/prepare2meetyourself/afternoon park.jpg"
 aliases: ["Level 967 - \"tearing at the inseam\"", "level-967"]
 ---
@@ -33,9 +33,9 @@ Information may be outdated or inaccurate.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - safe .
-> - secure .
-> - void of entities .
+> - safe.
+> - secure.
+> - void of entities.
 
 ## **Discovery**
 

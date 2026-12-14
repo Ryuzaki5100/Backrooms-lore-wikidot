@@ -8,7 +8,7 @@ rating: 15
 revision: 54
 updated: "30 May 2025 19:02"
 level_class: "Class 0"
-word_count: 1443
+word_count: 1440
 aliases: ["(TRIMMED) Level 271 - \"Level Achromatomaly\"", "trimmed:level-271"]
 ---
 

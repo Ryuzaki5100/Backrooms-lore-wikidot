@@ -8,7 +8,7 @@ rating: 9
 revision: 11
 updated: "08 Oct 2026 07:45"
 level_class: "Class Deadzone"
-word_count: 924
+word_count: 921
 image: "media/_external/upload.wikimedia.org/8fba27f87b-Raymonds_Hill,_the_A35_crosses_the_border_in_fog_-_geograph.org.uk_-_3361372.jpg"
 aliases: ["Level 8-ID - \"Death Circle\"", "level-8-id"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 8-ID - \"Death Circle\"", "level-8-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Devoid of Entities .
+> - Devoid of Entities.
 
 **Level 8-ID** is the 9th level of Backrooms Indonesia. This level is a roundabout road shrouded in fog.
 

@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 0
 revision: 3
 updated: "04 Oct 2025 06:43"
-word_count: 1235
+word_count: 1232
 image: "media/level-276/55.PNG"
 aliases: ["Level 276 5", "fragment:level-276-5"]
 ---
@@ -25,7 +25,7 @@ aliases: ["Level 276 5", "fragment:level-276-5"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Entity Presence .
+> - Entity Presence.
 
 ## Generalities and Structure
 

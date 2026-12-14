@@ -8,7 +8,7 @@ rating: 20
 revision: 33
 updated: "19 Nov 2026 18:00"
 level_class: "Class Variable"
-word_count: 3372
+word_count: 3369
 image: "media/level-813/813-1.png"
 aliases: ["Level 813 - \"The Gelid Isle\"", "level-813"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 813 - \"The Gelid Isle\"", "level-813"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Variable**
 >
-> - Varying Safety .
-> - Heavily Unstable .
-> - Diverse Entity Count .
+> - Varying Safety.
+> - Heavily Unstable.
+> - Diverse Entity Count.
 
 **Level 813** is the 814th level of the Backrooms, and one that takes a drastically different form than most others.
 

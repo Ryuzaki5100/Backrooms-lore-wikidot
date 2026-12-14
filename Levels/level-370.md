@@ -8,7 +8,7 @@ rating: 51
 revision: 25
 updated: "07 Oct 2026 18:10"
 level_class: "Class Other"
-word_count: 4191
+word_count: 4188
 image: "media/fragment-level-370-0/307table.jpg"
 aliases: ["Level 370 - \"The Pool Rooms\"", "level-370"]
 ---

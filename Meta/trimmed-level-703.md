@@ -8,7 +8,7 @@ rating: 14
 revision: 26
 updated: "22 May 2026 14:33"
 level_class: "Class ?"
-word_count: 292
+word_count: 289
 aliases: ["(TRIMMED) Level 703 - \"Supercut\"", "trimmed:level-703"]
 ---
 

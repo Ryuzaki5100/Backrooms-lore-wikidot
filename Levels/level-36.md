@@ -8,7 +8,7 @@ rating: 62
 revision: 33
 updated: "15 Aug 2026 14:34"
 level_class: "Class Other"
-word_count: 3616
+word_count: 3615
 image: "media/level-36/banner.png"
 aliases: ["Level 36 - \"Timeless Airport\"", "level-36"]
 ---
@@ -29,7 +29,7 @@ aliases: ["Level 36 - \"Timeless Airport\"", "level-36"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Section 1: Orientation  Baggage claim  Check-in  Flying through the Backrooms with us is easy!  Flight Catalogue  Section 2: Navigation  Unsure? Here's some quick tips!  Section 3: Anticipation  Terminals  Time Dilation  Bored? What to do while you wait!  Bases, Outposts, and Communities  Backrooms Travel Agency  Common Entrances  Exit |
+| Fold  Table of Contents  Section 1: Orientation  Baggage claim  Check-in  Flying through the Backrooms with us is easy!  Flight Catalogue  Section 2: Navigation  Unsure? Here's some quick tips!  Section 3: Anticipation  Terminals  Time Dilation  Bored? What to do while you wait!  Bases, Outposts, and Communities  Backrooms Travel Agency  Common Entrances  Exit |
 
 
 

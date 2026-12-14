@@ -8,7 +8,7 @@ rating: 76
 revision: 50
 updated: "24 Oct 2026 17:09"
 level_class: "Class 0"
-word_count: 2472
+word_count: 2469
 image: "media/level-25/level25.png"
 aliases: ["Level 25 - \"The Quarter Hub\"", "level-25"]
 ---

@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "action", "anthony-kelvin", "charcon2025", "my
 rating: 28
 revision: 14
 updated: "29 Jun 2025 20:56"
-word_count: 1911
+word_count: 1849
 image: "media/what-if-blackout/door_white.png"
 aliases: ["I survived the end of reality, and all I got was an existential crisis", "i-survived-the-end-of-reality-and-all-i-got-was-a"]
 ---
@@ -16,7 +16,7 @@ aliases: ["I survived the end of reality, and all I got was an existential crisi
 
 > [!abstract] I survived the end of reality, and all I got was an existential crisis
 > **Type:** Tale · **Rating:** +28
-> Updated 29 Jun 2025 · rev 14 · 9 min read
+> Updated 29 Jun 2025 · rev 14 · 8 min read
 > **Tags:** `action` · `anthony-kelvin` · `charcon2025` · `mystery` · `nyx` · `spec` · `tale`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/i-survived-the-end-of-reality-and-all-i-got-was-a)
 
@@ -26,15 +26,11 @@ Offsets
 
 Offset 0
 
-Name: fragment:I survived the end of reality and all I got was a-0
-
 (Click to view the offset)
 
 [[i-survived-the-end-of-reality-and-all-i-got-was-a|1]]
 
 Offset 1
-
-Name: fragment:I survived the end of reality and all I-1
 
 (Click to view the offset)
 
@@ -42,23 +38,17 @@ Name: fragment:I survived the end of reality and all I-1
 
 Offset 2
 
-Name: fragment:I survived the end of reality and all I got was a-2
-
 (Click to view the offset)
 
 [[i-survived-the-end-of-reality-and-all-i-got-was-a|3]]
 
 Offset 3
 
-Name: fragment:I survived the end of reality and all I got was a-3
-
 (Click to view the offset)
 
 [[i-survived-the-end-of-reality-and-all-i-got-was-a|4]]
 
 Offset 4
-
-Name: fragment:I survived the end of reality and all I got was a-4
 
 (Click to view the offset)
 

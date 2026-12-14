@@ -8,7 +8,7 @@ rating: 29
 revision: 22
 updated: "07 Oct 2026 18:14"
 level_class: "Class Other"
-word_count: 1066
+word_count: 1063
 image: "media/level-380/pedestriantunnel-medium.jpg"
 aliases: ["Level 380 - \"The Plight of the Pedestrian\"", "level-380"]
 ---

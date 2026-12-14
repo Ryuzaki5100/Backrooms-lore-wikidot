@@ -8,7 +8,7 @@ rating: 65
 revision: 25
 updated: "08 Oct 2026 08:04"
 level_class: "Class Deadzone"
-word_count: 847
+word_count: 844
 image: "media/the-broken/broken_2.jpg"
 aliases: ["Unnumbered Level - \"The Broken\"", "the-broken"]
 ---
@@ -35,7 +35,7 @@ aliases: ["Unnumbered Level - \"The Broken\"", "the-broken"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Devoid of Life .
+> - Devoid of Life.
 
 **The Broken** cannot be considered a level by the standard definition; it is a fragmented, corrupted expanse outside the realm of the Backrooms entirely. It can be considered the proverbial "dumping grounds" of the Backrooms — a wasteland of unused, discarded data deleted from the database, an assemblage of seemingly innumerable levels.
 

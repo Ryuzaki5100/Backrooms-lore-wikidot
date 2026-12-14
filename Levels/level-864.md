@@ -8,7 +8,7 @@ rating: 36
 revision: 37
 updated: "02 Nov 2026 20:47"
 level_class: "Class Habitable"
-word_count: 1765
+word_count: 1762
 image: "media/level-864/cover.png"
 aliases: ["Level 864 - \"Home On The Road\"", "level-864"]
 ---
@@ -28,9 +28,9 @@ aliases: ["Level 864 - \"Home On The Road\"", "level-864"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Safe .
-> - Devoid of Harmful Entities .
-> - Enigmatic Topology .
+> - Safe.
+> - Devoid of Harmful Entities.
+> - Enigmatic Topology.
 ![[media/level-864/cover.png|Interior of a vintage camper car's kitchenette area.]]
 
 *An old class B camper near the edge of the road (see grass visible through window).*

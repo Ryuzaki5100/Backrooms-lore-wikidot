@@ -8,7 +8,7 @@ rating: 60
 revision: 71
 updated: "02 Nov 2026 15:18"
 level_class: "Class ?"
-word_count: 1169
+word_count: 1166
 image: "media/level-100/new100.jpg"
 aliases: ["Level 100 - \"Silent Sounds\"", "archived:level-100"]
 ---

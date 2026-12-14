@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "finite", "i.m.b.h.", "i
 rating: 23
 revision: 15
 updated: "08 Oct 2026 07:53"
-word_count: 5366
+word_count: 5363
 image: "media/level-956/harold-medium.jpg"
 aliases: ["Level 956 - \"McGallagher's House of Fun\"", "level-956"]
 ---

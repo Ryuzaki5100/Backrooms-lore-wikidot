@@ -8,7 +8,7 @@ rating: 63
 revision: 34
 updated: "18 Aug 2026 16:09"
 level_class: "Class ?"
-word_count: 924
+word_count: 921
 image: "media/level-494/mirror-lake.jpg"
 aliases: ["Level 494 - \"Mirror Lake High School\"", "level-494"]
 ---
@@ -35,9 +35,9 @@ aliases: ["Level 494 - \"Mirror Lake High School\"", "level-494"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: pending**
 >
-> - Mysterious Properties .
-> - 𝙵𝚘𝚛𝚐𝚘𝚝𝚝𝚎𝚗 Information .
-> - Undocumented 𝙼𝚎𝚖𝚘𝚛𝚒𝚎𝚜 .
+> - Mysterious Properties.
+> - 𝙵𝚘𝚛𝚐𝚘𝚝𝚝𝚎𝚗 Information.
+> - Undocumented 𝙼𝚎𝚖𝚘𝚛𝚒𝚎𝚜.
 ![[media/level-494/mirror-lake.jpg]]
 
 *Mirror Lake*

@@ -8,7 +8,7 @@ rating: 39
 revision: 55
 updated: "30 Aug 2026 14:51"
 level_class: "Class 4"
-word_count: 1153
+word_count: 1150
 image: "media/level-51/Pots.jpg"
 aliases: ["Level 51 - \"The Forgotten City\"", "level-51"]
 ---

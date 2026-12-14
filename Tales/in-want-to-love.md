@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "co-authored", "romance", "tale", "u
 rating: 14
 revision: 15
 updated: "10 Mar 2026 01:28"
-word_count: 2771
+word_count: 2770
 image: "media/in-want-to-love/L11-medium.jpg"
 aliases: ["In Want To Love", "in-want-to-love"]
 ---
@@ -22,7 +22,7 @@ aliases: ["In Want To Love", "in-want-to-love"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  ACT I  ACT II  ACT III  EPILOGUE |
+| Fold  Table of Contents  ACT I  ACT II  ACT III  EPILOGUE |
 
 ![[media/in-want-to-love/L11-medium.jpg|L11]]
 

@@ -8,7 +8,7 @@ rating: 43
 revision: 29
 updated: "23 Jan 2026 22:25"
 level_class: "Class 0"
-word_count: 4492
+word_count: 4489
 image: "media/level-988/home.jpg"
 aliases: ["Level 988 - \"Freeze Frame\"", "level-988"]
 ---
@@ -35,7 +35,7 @@ aliases: ["Level 988 - \"Freeze Frame\"", "level-988"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Devoid of Harmful Entities .
+> - Devoid of Harmful Entities.
 ![[media/level-988/home.jpg]]
 
 *The first snapshot in Level 988.*

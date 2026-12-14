@@ -8,7 +8,7 @@ rating: 36
 revision: 73
 updated: "04 Oct 2026 18:52"
 level_class: "Class 1"
-word_count: 553
+word_count: 550
 image: "media/archived-level-17/level-17-1-cc.jpg"
 aliases: ["(ARCHIVED) Level 17 - \"The Carrier\"", "archived:level-17"]
 ---
@@ -17,7 +17,7 @@ aliases: ["(ARCHIVED) Level 17 - \"The Carrier\"", "archived:level-17"]
 
 > [!abstract] (ARCHIVED) Level 17 - "The Carrier"
 > **Type:** Meta · **Class 1** · **Rating:** +36
-> Updated 04 Oct 2026 · rev 73 · 3 min read
+> Updated 04 Oct 2026 · rev 73 · 2 min read
 > **Tags:** `archived` · `horror` · `level` · `nostalgia` · `vehicular-level`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/archived:level-17)
 

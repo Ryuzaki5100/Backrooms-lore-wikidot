@@ -8,7 +8,7 @@ rating: 147
 revision: 22
 updated: "06 Aug 2025 11:14"
 level_class: "Class 1"
-word_count: 632
+word_count: 629
 image: "media/_external/64.media.tumblr.com/3f62d821be-18736e5a756c6a184b48153f291d3252a1fb9137.jpg"
 aliases: ["(ARCHIVED) Level 974 - \"Kitty's House\"", "archived:level-974"]
 ---

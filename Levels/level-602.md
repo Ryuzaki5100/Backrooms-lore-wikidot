@@ -8,7 +8,7 @@ rating: 22
 revision: 9
 updated: "13 Jan 2026 04:08"
 level_class: "Class Deadzone"
-word_count: 1119
+word_count: 1116
 image: "media/level-602/262flat.jpg"
 aliases: ["Level 602 - \"Flat\"", "level-602"]
 ---

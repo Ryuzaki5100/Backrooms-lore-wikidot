@@ -7,7 +7,7 @@ wiki_tags: ["_legacy_theme", "aesthetic-theme", "theme"]
 rating: 15
 revision: 46
 updated: "12 Aug 2024 22:18"
-word_count: 3599
+word_count: 3589
 image: "media/sky3theme/office"
 aliases: ["Corporate", "theme:corporate"]
 ---
@@ -19,10 +19,6 @@ aliases: ["Corporate", "theme:corporate"]
 > Updated 12 Aug 2024 · rev 46 · 16 min read
 > **Tags:** `aesthetic-theme` · `theme`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/theme:corporate)
-
-```
-This is just here to force the css to update
-```
 
 Remember when I said I wouldn't make another theme? I lied.
 

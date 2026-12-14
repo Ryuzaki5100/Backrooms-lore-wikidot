@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "featured", "tale", "tragedy"]
 rating: 25
 revision: 6
 updated: "28 May 2026 13:02"
-word_count: 409
+word_count: 408
 image: "media/fragment-inevitable-0/paradise.jpg"
 aliases: ["Inevitable", "inevitable"]
 ---
@@ -21,7 +21,6 @@ aliases: ["Inevitable", "inevitable"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/inevitable)
 
 ![[media/fragment-inevitable-0/paradise.jpg]]
-
 
 **We were in [[level-48|forty-eight]], having the time of our lives.**
 

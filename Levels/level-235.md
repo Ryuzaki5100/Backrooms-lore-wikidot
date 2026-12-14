@@ -8,7 +8,7 @@ rating: 25
 revision: 23
 updated: "28 Jun 2026 14:00"
 level_class: "Class 5"
-word_count: 1669
+word_count: 1666
 image: "media/_external/i.imgur.com/7d3f879e28-1WDjTLV.png"
 aliases: ["Level 235 - \"The Infinite Trampoline Park\"", "level-235"]
 ---
@@ -26,7 +26,7 @@ aliases: ["Level 235 - \"The Infinite Trampoline Park\"", "level-235"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Medium Entity Count .
+> - Medium Entity Count.
 ![[media/_external/i.imgur.com/7d3f879e28-1WDjTLV.png]]
 
 *First confirmed photo of a Safe Area*

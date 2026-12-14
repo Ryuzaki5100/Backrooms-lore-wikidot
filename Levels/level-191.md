@@ -8,7 +8,7 @@ rating: 69
 revision: 59
 updated: "02 Mar 2025 11:37"
 level_class: "Class 1"
-word_count: 3144
+word_count: 3141
 image: "media/level-191/191-1-medium.jpg"
 aliases: ["Level 191 - \"RUN-AND-GUN.EXE\"", "level-191"]
 ---

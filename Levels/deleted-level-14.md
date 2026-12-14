@@ -8,7 +8,7 @@ rating: 148
 revision: 20
 updated: "04 Nov 2026 14:18"
 level_class: "Class 3"
-word_count: 2227
+word_count: 2224
 image: "media/cutthebirch/database.jpg"
 aliases: ["Unnumbered Level - \"Deleted Level 14\"", "deleted-level-14"]
 ---

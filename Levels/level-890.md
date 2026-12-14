@@ -8,7 +8,7 @@ rating: 40
 revision: 42
 updated: "02 Nov 2026 19:05"
 level_class: "Class Pending"
-word_count: 3482
+word_count: 3479
 image: "media/_external/images.pexels.com/c2bce0891f-pexels-photo-757180.jpeg"
 aliases: ["Level 890 - \"Overprotection\"", "level-890"]
 ---
@@ -29,9 +29,9 @@ First off: this level has no Wi-Fi.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: pending**
 >
-> - Unsafe .
-> - Unsecure .
-> - Low Entity Count .
+> - Unsafe.
+> - Unsecure.
+> - Low Entity Count.
 
 ***Welcome……***
 

@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 18
 updated: "02 Nov 2026 15:36"
-word_count: 1915
+word_count: 1912
 image: "media/fragment-collab-pogsitive-1/404px-thumbnail.jpg"
 aliases: ["B.N.T.G. Section", "fragment:level-807-1"]
 ---
@@ -39,7 +39,7 @@ Level 807
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Devoid of Entities .
+> - Devoid of Entities.
 ![[media/fragment-collab-pogsitive-1/404px-thumbnail.jpg]]
 
 *Level 807*

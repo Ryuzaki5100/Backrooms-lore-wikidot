@@ -8,7 +8,7 @@ rating: 17
 revision: 15
 updated: "08 Oct 2026 12:40"
 level_class: "Class Other"
-word_count: 554
+word_count: 551
 image: "media/_external/i.imgur.com/d36d0b074a-A6gLK42.jpeg"
 aliases: ["Level PL-7 - \"Foggy Bridge\"", "poziom-pl-7"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level PL-7 - \"Foggy Bridge\"", "poziom-pl-7"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Dream**
 >
-> - He exists .
-> - He waits .
-> - He sees you .
+> - He exists.
+> - He waits.
+> - He sees you.
 
 **Level PL-7** is the seventh level of the Polish Backrooms. It was discovered on November 3rd, 2002.
 

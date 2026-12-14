@@ -8,7 +8,7 @@ rating: 20
 revision: 40
 updated: "08 Aug 2025 10:46"
 level_class: "Class 1"
-word_count: 1139
+word_count: 1136
 aliases: ["(TRIMMED) Level 89 - \"A Taste of Home\"", "trimmed:level-89"]
 ---
 

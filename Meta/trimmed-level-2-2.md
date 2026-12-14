@@ -8,7 +8,7 @@ rating: 19
 revision: 50
 updated: "22 May 2026 14:26"
 level_class: "Class 4"
-word_count: 809
+word_count: 806
 aliases: ["(TRIMMED) Level 2.2", "trimmed:level-2-2"]
 ---
 

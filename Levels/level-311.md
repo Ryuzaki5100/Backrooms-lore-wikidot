@@ -8,7 +8,7 @@ rating: 48
 revision: 6
 updated: "02 Nov 2026 15:51"
 level_class: "Class Pending"
-word_count: 1935
+word_count: 1931
 image: "media/level-311/Level0butonepercentmoreyellow.jpg"
 aliases: ["Level 311 - \"The Yellowrooms\"", "level-311"]
 ---
@@ -77,7 +77,6 @@ Unfold all Fold all More Options
 But I have proof: I even took a picture!
 
 ![[media/level-311/Level0butonepercentmoreyellow.jpg|"The image of Level 0 - a room filled with yellow walls and a darker yellow carpet - but slightly more yellow."]]
-
 
 
 
@@ -291,9 +290,9 @@ The thread has been unlocked.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: pending**
 >
-> - Newly Discovered .
-> - Unsecured .
-> - Extremely Difficult To Exit .![[media/level-311/Level0butonepercentmoreyellow.jpg|"The image of Level 0 - a room filled with yellow walls and a darker yellow carpet - but slightly more yellow."]]
+> - Newly Discovered.
+> - Unsecured.
+> - Extremely Difficult To Exit.![[media/level-311/Level0butonepercentmoreyellow.jpg|"The image of Level 0 - a room filled with yellow walls and a darker yellow carpet - but slightly more yellow."]]
 
 *The image produced when attempting to photograph Level 311.*
 

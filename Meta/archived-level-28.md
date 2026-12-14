@@ -8,7 +8,7 @@ rating: 171
 revision: 42
 updated: "23 Jan 2026 01:00"
 level_class: "Class 1"
-word_count: 1447
+word_count: 1444
 image: "media/_external/i.postimg.cc/705604370b-stormstone-keep.png"
 aliases: ["(ARCHIVED) Level 28 - \"Stormstone Keep\"", "archived:level-28"]
 ---
@@ -36,9 +36,9 @@ aliases: ["(ARCHIVED) Level 28 - \"Stormstone Keep\"", "archived:level-28"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1?**
 >
-> - Safe? .
-> - Secure…? .
-> - Minimal Entity Count .
+> - Safe?.
+> - Secure…?.
+> - Minimal Entity Count.
 ![[media/_external/i.postimg.cc/705604370b-stormstone-keep.png]]
 
 *Stormstone Keep, the only building and safe location on Level 28.*

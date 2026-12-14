@@ -8,7 +8,7 @@ rating: 18
 revision: 58
 updated: "07 Aug 2026 07:00"
 level_class: "Class 3"
-word_count: 688
+word_count: 685
 image: "media/trimmed-level-286/elect2scape.jpg"
 aliases: ["(TRIMMED) Level 286 - \"The Electroscape\"", "trimmed:level-286"]
 ---

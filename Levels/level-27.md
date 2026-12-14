@@ -8,7 +8,7 @@ rating: 98
 revision: 62
 updated: "18 Aug 2026 14:25"
 level_class: "Class 0"
-word_count: 1658
+word_count: 1655
 image: "media/level-27/level27.png"
 aliases: ["Level 27 - \"The Bunker Springs\"", "level-27"]
 ---

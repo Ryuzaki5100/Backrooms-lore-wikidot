@@ -8,7 +8,7 @@ rating: 47
 revision: 56
 updated: "02 Nov 2026 15:20"
 level_class: "Class 0"
-word_count: 10268
+word_count: 10265
 image: "media/middlesorts/mwaitingroom.jpg"
 aliases: ["Unnumbered Level - \"The Middlesorts\"", "middlesorts"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Unnumbered Level - \"The Middlesorts\"", "middlesorts"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Non-hostile Entities .
+> - Non-hostile Entities.
 
 The Middlesorts is an average, medical clinic office that exists at the very centre of the Backrooms and acts as a hub for all levels.
 

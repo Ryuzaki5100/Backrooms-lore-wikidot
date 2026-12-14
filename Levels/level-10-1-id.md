@@ -8,7 +8,7 @@ rating: 8
 revision: 30
 updated: "02 Nov 2026 15:28"
 level_class: "Class Other"
-word_count: 1259
+word_count: 1256
 image: "media/gambar/Restoran.jpg"
 aliases: ["Level 10.1-ID - \"Kalasan Belakang Restaurant\"", "level-10-1-id"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 10.1-ID - \"Kalasan Belakang Restaurant\"", "level-10-1-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Restaurant**
 >
-> - Safe .
-> - Delicious .
-> - Only Customers .
+> - Safe.
+> - Delicious.
+> - Only Customers.
 
 **Level 10.1-ID** is a Sub-Level of [[level-10-id|Level 10-ID]] also the best Indonesian Restaurant in Backrooms Indonesia.
 

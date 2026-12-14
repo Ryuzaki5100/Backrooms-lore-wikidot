@@ -8,7 +8,7 @@ rating: 22
 revision: 50
 updated: "16 Jul 2026 16:06"
 level_class: "Class 1"
-word_count: 1383
+word_count: 1380
 image: "media/archived-level-410/NewDiningRoom-medium.jpg"
 aliases: ["(ARCHIVED) Level 410 - \"A Perfectly Normal Mansion\"", "archived:level-410"]
 ---

@@ -8,7 +8,7 @@ rating: 65
 revision: 27
 updated: "02 Nov 2026 15:30"
 level_class: "Class 4"
-word_count: 2300
+word_count: 2297
 image: "media/level-65/gates-of-eden.jpg"
 aliases: ["Level 65 - \"Bloodstained Garden\"", "level-65"]
 ---

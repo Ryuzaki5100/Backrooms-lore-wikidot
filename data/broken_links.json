@@ -1890,26 +1890,6 @@
     "href": "https://backrooms-wiki.wikidot.com/cell]][[cell"
   },
   {
-    "src": "component:parallax-engine",
-    "target": "anomaly-classification-system-guide",
-    "href": "https://backrooms-wiki.wikidot.com/anomaly-classification-system-guide"
-  },
-  {
-    "src": "component:parallax-engine",
-    "target": "scp-5935",
-    "href": "https://backrooms-wiki.wikidot.com/scp-5935"
-  },
-  {
-    "src": "component:parallax-engine",
-    "target": "component:fade-in",
-    "href": "https://backrooms-wiki.wikidot.com/component:fade-in"
-  },
-  {
-    "src": "component:parallax-engine",
-    "target": "component:acs-peppo-lite",
-    "href": "https://backrooms-wiki.wikidot.com/component:acs-peppo-lite"
-  },
-  {
     "src": "component:poi-block",
     "target": "poi-link",
     "href": "https://backrooms-wiki.wikidot.com/poi-link"
@@ -21715,26 +21695,6 @@
     "href": "https://backrooms-wiki.wikidot.com/search:site/html/d6e331ff57ede3f36e465a8b0c0d79171b5a7664-6702025821433701986"
   },
   {
-    "src": "secretpassword",
-    "target": "t/contact_us",
-    "href": "https://backrooms-wiki.wikidot.com/t/contact_us/"
-  },
-  {
-    "src": "secretpassword",
-    "target": "t/terms",
-    "href": "https://backrooms-wiki.wikidot.com/t/terms"
-  },
-  {
-    "src": "secretpassword",
-    "target": "t/privacy",
-    "href": "https://backrooms-wiki.wikidot.com/t/privacy"
-  },
-  {
-    "src": "secretpassword",
-    "target": "new",
-    "href": "https://backrooms-wiki.wikidot.com/new"
-  },
-  {
     "src": "sehnsucht-2-electric-boogaloo",
     "target": "hylius-m-personnel-file",
     "href": "https://backrooms-wiki.wikidot.com/hylius-m-personnel-file"
@@ -28241,23 +28201,13 @@
   },
   {
     "src": "theme:anamnesis",
-    "target": "ambersight",
-    "href": "https://backrooms-wiki.wikidot.com/ambersight"
-  },
-  {
-    "src": "theme:anamnesis",
-    "target": "theme:anamnesis/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-4205578121075933690",
-    "href": "https://backrooms-wiki.wikidot.com/theme:anamnesis/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-4205578121075933690"
+    "target": "theme:anamnesis/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-1503438606671093875",
+    "href": "https://backrooms-wiki.wikidot.com/theme:anamnesis/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-1503438606671093875"
   },
   {
     "src": "theme:anamnesis",
     "target": "system:page-tags/tag/_licensebox",
     "href": "https://backrooms-wiki.wikidot.com/system:page-tags/tag/_licensebox"
-  },
-  {
-    "src": "theme:anamnesis",
-    "target": "theme:anamnesis/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-1503438606671093875",
-    "href": "https://backrooms-wiki.wikidot.com/theme:anamnesis/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-1503438606671093875"
   },
   {
     "src": "theme:archway-os",
@@ -28268,21 +28218,6 @@
     "src": "theme:basic-black-white",
     "target": "my-hands-shall-relish-ending-you",
     "href": "https://backrooms-wiki.wikidot.com/my-hands-shall-relish-ending-you"
-  },
-  {
-    "src": "theme:berry",
-    "target": "ambersight",
-    "href": "https://backrooms-wiki.wikidot.com/ambersight"
-  },
-  {
-    "src": "theme:berry",
-    "target": "theme:berry/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-20537089341898863106",
-    "href": "https://backrooms-wiki.wikidot.com/theme:berry/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-20537089341898863106"
-  },
-  {
-    "src": "theme:berry",
-    "target": "system:page-tags/tag/_licensebox",
-    "href": "https://backrooms-wiki.wikidot.com/system:page-tags/tag/_licensebox"
   },
   {
     "src": "theme:berry",
@@ -28341,21 +28276,6 @@
   },
   {
     "src": "theme:cotv",
-    "target": "ambersight",
-    "href": "https://backrooms-wiki.wikidot.com/ambersight"
-  },
-  {
-    "src": "theme:cotv",
-    "target": "theme:cotv/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-6424658671760006825",
-    "href": "https://backrooms-wiki.wikidot.com/theme:cotv/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-6424658671760006825"
-  },
-  {
-    "src": "theme:cotv",
-    "target": "system:page-tags/tag/_licensebox",
-    "href": "https://backrooms-wiki.wikidot.com/system:page-tags/tag/_licensebox"
-  },
-  {
-    "src": "theme:cotv",
     "target": "dead-link",
     "href": "https://backrooms-wiki.wikidot.com/dead-link"
   },
@@ -28363,6 +28283,11 @@
     "src": "theme:cotv",
     "target": "theme:cotv/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-18620247521076944055",
     "href": "https://backrooms-wiki.wikidot.com/theme:cotv/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-18620247521076944055"
+  },
+  {
+    "src": "theme:cotv",
+    "target": "system:page-tags/tag/_licensebox",
+    "href": "https://backrooms-wiki.wikidot.com/system:page-tags/tag/_licensebox"
   },
   {
     "src": "theme:critical-status",
@@ -28756,21 +28681,6 @@
   },
   {
     "src": "theme:super-liminal",
-    "target": "system:page-tags/tag/_licensebox",
-    "href": "https://backrooms-wiki.wikidot.com/system:page-tags/tag/_licensebox"
-  },
-  {
-    "src": "theme:tcg",
-    "target": "ambersight",
-    "href": "https://backrooms-wiki.wikidot.com/ambersight"
-  },
-  {
-    "src": "theme:tcg",
-    "target": "theme:tcg/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-17883710651289272079",
-    "href": "https://backrooms-wiki.wikidot.com/theme:tcg/html/c854b78065c3c6c6682c389ada4031de9dcb3a73-17883710651289272079"
-  },
-  {
-    "src": "theme:tcg",
     "target": "system:page-tags/tag/_licensebox",
     "href": "https://backrooms-wiki.wikidot.com/system:page-tags/tag/_licensebox"
   },

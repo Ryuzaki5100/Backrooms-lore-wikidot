@@ -8,7 +8,7 @@ rating: 27
 revision: 24
 updated: "17 Oct 2026 11:37"
 level_class: "Class 0"
-word_count: 1891
+word_count: 1888
 image: "media/level-825/Sun.jpg"
 aliases: ["Level 825 - \"I shall go back to heaven\"", "level-825"]
 ---
@@ -47,9 +47,9 @@ I will go,**
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Isolated .
-> - Devoid of Entities .
+> - Safe.
+> - Isolated.
+> - Devoid of Entities.
 
 #### Description
 

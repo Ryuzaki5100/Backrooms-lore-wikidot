@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "despair2025", "duel2025", "level-9", "tale", 
 rating: 21
 revision: 19
 updated: "04 Dec 2026 21:31"
-word_count: 1337
+word_count: 1190
 image: "media/the-box/Strider-UpdatedShadow.png.png"
 aliases: ["The Box", "the-box"]
 ---
@@ -16,62 +16,11 @@ aliases: ["The Box", "the-box"]
 
 > [!abstract] The Box
 > **Type:** Tale · **Rating:** +21
-> Updated 04 Dec 2026 · rev 19 · 6 min read
+> Updated 04 Dec 2026 · rev 19 · 5 min read
 > **Tags:** `despair2025` · `duel2025` · `level-9` · `tale` · `tragedy`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/the-box)
 
 > *This is about a box. BOX!*
-
-<details>
-<summary>+ Theme Code</summary>
-
-```
-:root {
-    /*=== S-CSS-P ===*/
-    --theme-base: "black-highlighter";
-    --theme-id: "nuterminal";
-    --theme-name: "NuTerminal Theme";
-
-    /*=== Colors ===*/
-
-    --swatch-background: var(--black-monochrome);
-    --swatch-primary: var(--light-gray-monochrome);
-    --swatch-primary-darker: var(--dark-gray-monochrome);
-    --swatch-primary-darkest: var(--dark-gray-monochrome);
-    --swatch-border-color: var(--white-monochrome);
-
-    --swatch-text-dark: var(--black-monochrome);
-    --swatch-text-light: var(--white-monochrome);
-    --swatch-text-general: var(--swatch-text-light);
-    --swatch-important-text: var(--pale-accent);
-
-    --swatch-menubg-color: var(--dark-gray-monochrome);
-    --swatch-menubg-light-color: var(--light-gray-monochrome);
-    --swatch-menubg-medium-color: var(--gray-monochrome);
-    --swatch-menubg-medium-dark-color: var(--gray-monochrome);
-    --swatch-menubg-dark-color: var(--dark-gray-monochrome);
-    --swatch-menubg-black-color: var(--black-monochrome);
-    --swatch-menubg-hover-color: var(--gray-monochrome);
-
-    --swatch-menutxt-dark-color: var(--black-monochrome);
-    --swatch-menutxt-light-color: var(--white-monochrome);
-    --swatch-menutxt-general-color: var(--swatch-menutxt-light-color);
-    --sideblock-heading-text-color: var(--swatch-menutxt-general-color);
-
-    --swatch-secondary-color: var(--gray-monochrome);
-    --swatch-tertiary-color: var(--pale-gray-monochrome);
-    --swatch-alternate-color: var(--gray-monochrome);
-
-    --swatch-text-secondary-color: var(--white-monochrome);
-    --swatch-text-tertiary-color: var(--white-monochrome);
-}
-
-#page-content .licensebox .collapsible-block-link {
-  color: rgb(255, 255, 255);
-}
-```
-
-</details>
 
 Carl Mansoon is a businessman from the [[the-b-n-t-g|B.N.T.G.]]The Backrooms Nonaligned Trade Group is a group focused on trading goods and services. While most groups require permanent members, the transactional nature of the B.N.T.G. allows a lot of leeway and room for growth. They can also reward high-risk gambles more than other groups, since they have a fairly stable economy., but he is currently on a mission. He carefully stalks through the streets, awaiting the next silent monstrosity. He carries delicate electrical equipment from [Level 3.1](https://backrooms-wiki.wikidot.com/level-3-1)Level 3.1 is informally known as "Space Complex" due to it resembling a high-tech facility and containing machinery specialized for spacecraft. The sublevel is a valuable resource, but there are so many entities that any trips are extremely dangerous. Two groups, the M.E.G. and the B.N.T.G., own outposts on the sublevel, but anyone willing to retrieve materials can still be paid hefty sums., strapped to his back like a sack of potatoes. Carl didn't know *what* it was, but he could tell that it was expensive. Once he sold it, he and his daughter would be living like royalty.
 

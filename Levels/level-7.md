@@ -8,7 +8,7 @@ rating: 152
 revision: 48
 updated: "10 Mar 2026 09:14"
 level_class: "Class 4"
-word_count: 1828
+word_count: 1825
 image: "media/level-7/level-7-cc.jpg"
 aliases: ["Level 7 - \"Thalassophobia\"", "level-7"]
 ---

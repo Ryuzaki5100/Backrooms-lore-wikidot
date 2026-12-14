@@ -8,7 +8,7 @@ rating: 51
 revision: 98
 updated: "03 Jul 2026 19:57"
 level_class: "Class Other"
-word_count: 4737
+word_count: 4734
 image: "media/the-sanctum/newSANCTUM.png"
 aliases: ["The Sanctum Subterraneous", "the-sanctum"]
 ---
@@ -39,9 +39,9 @@ Individuals who attempt to access this information without the required permissi
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Eleos**
 >
-> - Sanctified .
-> - Remitted .
-> - Discommended .
+> - Sanctified.
+> - Remitted.
+> - Discommended.
 ![[media/the-sanctum/newSANCTUM.png]]
 
 *The front face of the Sanctum Subterraneous (circa. 1931 A.D.).*

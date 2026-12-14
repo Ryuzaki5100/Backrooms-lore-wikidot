@@ -8,7 +8,7 @@ rating: 73
 revision: 43
 updated: "18 Aug 2026 06:48"
 level_class: "Class Habitable"
-word_count: 600
+word_count: 597
 image: "media/level-250/field.png"
 aliases: ["Level 250 - \"The Field of Two Stars\"", "level-250"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 250 - \"The Field of Two Stars\"", "level-250"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Safe .
-> - Isolated .
-> - Devoid of Harmful Entities .
+> - Safe.
+> - Isolated.
+> - Devoid of Harmful Entities.
 ![[media/level-250/field.png]]
 
 *A place to rest.*

@@ -8,7 +8,7 @@ rating: 65
 revision: 50
 updated: "17 Aug 2026 12:57"
 level_class: "Class Habitable"
-word_count: 1459
+word_count: 1456
 image: "media/level-369/FirstReplacement-medium.jpg"
 aliases: ["Level 369 - \"Comely\"", "level-369"]
 ---

@@ -8,7 +8,7 @@ rating: 131
 revision: 91
 updated: "10 Oct 2026 03:55"
 level_class: "Class Other"
-word_count: 23403
+word_count: 23400
 image: "media/argonhalloween/Hallway.jpg"
 aliases: ["Level 611 - \"The maze, the creatures, the monster\"", "level-611"]
 ---
@@ -26,9 +26,9 @@ aliases: ["Level 611 - \"The maze, the creatures, the monster\"", "level-611"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Hunting Grounds**
 >
-> - Hostile centralized oversight .
-> - Imminent danger at all times .
-> - No safe locations .
+> - Hostile centralized oversight.
+> - Imminent danger at all times.
+> - No safe locations.
 
 **Security Status: PUBLIC**
 

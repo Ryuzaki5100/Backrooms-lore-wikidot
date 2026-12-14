@@ -8,7 +8,7 @@ rating: 30
 revision: 24
 updated: "02 Mar 2025 11:27"
 level_class: "Class 0"
-word_count: 2546
+word_count: 2543
 image: "media/level-179/236first.jpg"
 aliases: ["Level 179 - \"Thrift for the Lost and Found\"", "level-179"]
 ---

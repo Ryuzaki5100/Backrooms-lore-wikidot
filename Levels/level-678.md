@@ -8,7 +8,7 @@ rating: 39
 revision: 20
 updated: "10 Apr 2026 11:39"
 level_class: "Class Deadzone"
-word_count: 1807
+word_count: 1804
 image: "media/level-678/ruins-medium.jpg"
 aliases: ["Level 678 - \"The Necropolis\"", "level-678"]
 ---

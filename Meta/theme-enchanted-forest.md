@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox tag", "_broken-sd", "aesthetic-theme", "theme"]
 rating: 45
 revision: 26
 updated: "19 May 2026 17:23"
-word_count: 2873
+word_count: 2871
 image: "media/theme-enchanted-forest/Twix.png"
 aliases: ["Enchanted Forest", "theme:enchanted-forest"]
 ---
@@ -22,7 +22,7 @@ aliases: ["Enchanted Forest", "theme:enchanted-forest"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Lobster  Header  Header  Header  Header  Header  Header  Component Base:  How to Use the License Box  Step 1:  Step 1.5 (optional):  Step 2  Step 3 (optional):  Handling Derivatives  Derivatives in the Licensebox  Example  What if I didn't add anything?  This is the actual component, ignore it: |
+| Fold  Table of Contents  Lobster  Header  Header  Header  Header  Header  Header  Component Base:  How to Use the License Box  Step 1:  Step 1.5 (optional):  Step 2  Step 3 (optional):  Handling Derivatives  Derivatives in the Licensebox  Example  What if I didn't add anything?  This is the actual component, ignore it: |
 
 --dull-accent
 99, 138, 117
@@ -630,7 +630,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

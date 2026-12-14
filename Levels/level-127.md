@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "infinite", "interior", "level", "le
 rating: 33
 revision: 21
 updated: "08 May 2026 14:32"
-word_count: 2573
+word_count: 2570
 image: "media/level-127/Level127-medium.jpg"
 aliases: ["Level 127 - \"Headache\"", "level-127"]
 ---
@@ -82,9 +82,9 @@ It’s only the thought of being saved that consumes you as you [[level-11-3|fal
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3e - Environmental**
 >
-> - Unsafe and Unsecure .
-> - Devoid of Entities .
-> - Environmental Hazards .
+> - Unsafe and Unsecure.
+> - Devoid of Entities.
+> - Environmental Hazards.
 
 **Level 127** exists as an endless complex of brick hallways enshrouded in headache-inducing beige light.
 

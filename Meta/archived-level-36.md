@@ -8,7 +8,7 @@ rating: 30
 revision: 78
 updated: "19 Jun 2026 09:51"
 level_class: "Class 1"
-word_count: 871
+word_count: 868
 image: "media/archived-level-36/new36.jpg"
 aliases: ["(ARCHIVED) Level 36 - \"Airport\"", "archived:level-36"]
 ---

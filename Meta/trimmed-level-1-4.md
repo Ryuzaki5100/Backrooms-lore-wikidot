@@ -8,7 +8,7 @@ rating: 81
 revision: 35
 updated: "20 May 2026 16:07"
 level_class: "Class Other"
-word_count: 640
+word_count: 637
 image: "media/level-1-4/5345271930_a457a69662_b.jpg"
 aliases: ["(TRIMMED) Level 1.4 - \"Level √2\"", "trimmed:level-1-4"]
 ---
@@ -35,9 +35,9 @@ aliases: ["(TRIMMED) Level 1.4 - \"Level √2\"", "trimmed:level-1-4"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Sigma**
 >
-> - Unreliable Files .
-> - Non-Euclidean Space .
-> - Unidentified Entities .
+> - Unreliable Files.
+> - Non-Euclidean Space.
+> - Unidentified Entities.
 ![[media/level-1-4/5345271930_a457a69662_b.jpg]]
 
 *y=mx+b*

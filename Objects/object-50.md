@@ -72,7 +72,7 @@ Rooms with equipment such as boilers or heaters can be significantly hotter than
 
 An infographic illustrating voidstone's presence levels is shown below. A cross-section of [[level-0|Level 0]] is given as an example.
 
-![[media/object-50/Cross-section%20of%20Level%200]]
+![[media/object-50/Cross-section%20of%20Level%200.png]]
 
 *Cross-section of Level 0, demonstrating the presence of voidstone within the level.*
 

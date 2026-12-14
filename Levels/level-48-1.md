@@ -8,7 +8,7 @@ rating: 41
 revision: 33
 updated: "02 Jun 2026 16:52"
 level_class: "Class Other"
-word_count: 1106
+word_count: 1103
 image: "media/noctilucian/Noctilucent1.jpg"
 aliases: ["Level 48.1 - \"Noctilucent Ground\"", "level-48-1"]
 ---
@@ -45,9 +45,9 @@ Individuals that attempt to access this information without the required permiss
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Mitis**
 >
-> - Tranquil .
-> - Minimal Danger .
-> - Devoid of Creatures .
+> - Tranquil.
+> - Minimal Danger.
+> - Devoid of Creatures.
 ![[media/noctilucian/Noctilucent1.jpg]]
 
 *A lake within Ground 48.1*

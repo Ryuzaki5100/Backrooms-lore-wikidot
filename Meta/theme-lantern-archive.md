@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox tag", "digital-theme", "monochrome-theme", "theme"]
 rating: 21
 revision: 6
 updated: "10 Jul 2026 12:57"
-word_count: 2859
+word_count: 2858
 image: "media/level-0/OGLevel0.jpg"
 aliases: ["Lantern Archive Theme", "theme:lantern-archive"]
 ---
@@ -450,7 +450,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

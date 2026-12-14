@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 5
 updated: "25 Jul 2026 19:12"
-word_count: 2673
+word_count: 2670
 image: "media/niveau-17-fr/blue-corridor.png"
 aliases: ["Level 248 (Chapter 2)", "fragment:level-248-2"]
 ---
@@ -44,7 +44,6 @@ aliases: ["Level 248 (Chapter 2)", "fragment:level-248-2"]
 
 
 ![[media/niveau-17-fr/blue-corridor.png|A hotel corridor in a blue hue.]]
-
 
 The first thing Nyx made out after opening their eyes was the deep blue hue engulfing everything in the area. Then the remnants of the fallen corridor caught their attention. The detached segment had pierced through another section below it, breaching its ceiling before collapsing on its floor.
 
@@ -219,7 +218,6 @@ She stepped aside, revealing a seemingly unassuming door, safe from the words en
 
 ![[media/niveau-17-fr/not-an-exit.png|A door surrounded by a blue hue, with the sentence "NOT AN EXIT" written on it.]]
 
-
 **"It's control room! We can stop level!"** Nyx happily shouted.
 
 Katya and Rey nodded in response, while Ale walked up to them, albeit with some difficulties.
@@ -230,7 +228,6 @@ Humans were already difficult to comprehend, but the Remodelling Company was ano
 With a deep breath, Nyx set their thoughts aside and opened the door.
 
 ![[media/niveau-17-fr/control-room.png|A retro control room, filled with panels with screens and buttons.]]
-
 
 Sealed away from the destruction of the rest of the level, the control room was pristine, devoid of the blue mist engulfing the corridors. Its contents were far from ordered, however, with messes of computer parts, notebooks and tools scattered around, as if the workers had left in a hurry.
 

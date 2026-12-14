@@ -8,7 +8,7 @@ rating: 24
 revision: 22
 updated: "08 Oct 2026 07:49"
 level_class: "Class 1"
-word_count: 1753
+word_count: 1750
 image: "media/level-916/Newspaper.png"
 aliases: ["Level 916 - \"The Church Nursery\"", "level-916"]
 ---
@@ -34,7 +34,7 @@ aliases: ["Level 916 - \"The Church Nursery\"", "level-916"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Singular Entity Presence .
+> - Singular Entity Presence.
 
 Level 916, dubbed "The Church Nursery", is a Euclidean closed space that looks like a church building with dull, red carpet. It has 4 accessible rooms, with the rest being cut off from access by retractable walls that have yet to be moved or destroyed. There are a few windows that have blinds that cannot be removed, opened, or seen through, yet small amounts of light do permeate the blinds. The temperature fluctuates between 20℃ and 10℃. There is no Wi-Fi.
 

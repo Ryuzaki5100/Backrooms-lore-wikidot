@@ -8,7 +8,7 @@ rating: 52
 revision: 27
 updated: "04 May 2026 07:22"
 level_class: "Class 1"
-word_count: 1192
+word_count: 1189
 image: "media/trimmed-level-130/Level130.jpg"
 aliases: ["(TRIMMED) Level 130 - \"Tainted Pools\"", "trimmed:level-130"]
 ---

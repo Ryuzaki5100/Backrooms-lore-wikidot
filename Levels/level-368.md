@@ -8,7 +8,7 @@ rating: 37
 revision: 62
 updated: "18 Aug 2026 03:01"
 level_class: "Class 3"
-word_count: 1744
+word_count: 1741
 image: "media/level-368/newfirst-medium.jpg"
 aliases: ["Level 368 - \"Superfluity\"", "level-368"]
 ---
@@ -28,9 +28,9 @@ aliases: ["Level 368 - \"Superfluity\"", "level-368"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Safe .
-> - Unsecure .
-> - Devoid of Life .
+> - Safe.
+> - Unsecure.
+> - Devoid of Life.
 ![[media/level-368/newfirst-medium.jpg|newfirst]]
 
 *One of Level 368's rooms.*

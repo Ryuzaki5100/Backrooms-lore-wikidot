@@ -7,7 +7,7 @@ wiki_tags: ["author-page"]
 rating: 14
 revision: 34
 updated: "02 Nov 2026 15:26"
-word_count: 3658
+word_count: 3652
 image: "media/_external/i.ibb.co/78d53349f1-20201113-163310.jpg"
 aliases: ["LcY712's Author Page", "demonprism-s-author-page"]
 ---

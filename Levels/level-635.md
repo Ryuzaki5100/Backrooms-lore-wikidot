@@ -8,7 +8,7 @@ rating: 22
 revision: 38
 updated: "08 Oct 2026 12:53"
 level_class: "Class 2"
-word_count: 2543
+word_count: 2540
 image: "media/_external/live.staticflickr.com/dff7300586-51835348308_07450fb717_o.jpg"
 aliases: ["Level 635 - \"Blacklight Isles\"", "level-635"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 635 - \"Blacklight Isles\"", "level-635"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Unsafe .
-> - Secure .
-> - Moderate Entity Count .
+> - Unsafe.
+> - Secure.
+> - Moderate Entity Count.
 ![[media/_external/live.staticflickr.com/dff7300586-51835348308_07450fb717_o.jpg]]
 
 *Image of Level 635 taken when first seen on 1/19/2022.*

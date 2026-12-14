@@ -8,7 +8,7 @@ rating: 63
 revision: 18
 updated: "06 Dec 2026 03:02"
 level_class: "Class 0"
-word_count: 1589
+word_count: 1586
 image: "media/fragment-andromedeadwips-1/newkitty.jpg"
 aliases: ["Level 974 - \"Kitty's House\"", "level-974"]
 ---
@@ -40,9 +40,9 @@ A foggy lullaby (single)
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Secure .
-> - Devoid of harmful entities .
+> - Safe.
+> - Secure.
+> - Devoid of harmful entities.
 ![[media/fragment-andromedeadwips-1/newkitty.jpg]]
 
 *Photo of "Kitty" standing in the bedroom of Level 974*

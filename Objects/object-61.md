@@ -204,7 +204,7 @@ Cite this page as:
 > **Name:** Sailboats On The Horizon (Unsplash)
 > **Author:** Mykola Hlibovych
 > **License:** [CC0 1.0 Universal Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
-> **Source Link:** [https://upload.wikimedia.org/wikipedia/commons/2/21/Sailboats_On_The_Horizon_%28Unsplash%29.jpg](media/_external/upload.wikimedia.org/be75dbcddb-Sailboats_On_The_Horizon_(Unsplash).jpg)
+> **Source Link:** [[media/_external/upload.wikimedia.org/be75dbcddb-Sailboats_On_The_Horizon_(Unsplash).jpg|https://upload.wikimedia.org/wikipedia/commons/2/21/Sailboats_On_The_Horizon_%28Unsplash%29.jpg]]
 > **Additional Notes:** Modified from original.
 
 > **Filename:** Lisa
@@ -224,7 +224,7 @@ Cite this page as:
 > **Name:** Old paper4
 > **Author:** Digital Yard Sale
 > **License:** [CC0 1.0 Universal Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
-> **Source Link:** [https://upload.wikimedia.org/wikipedia/commons/a/a3/Old_paper4.jpg](media/_external/upload.wikimedia.org/17613b068a-Old_paper4.jpg)
+> **Source Link:** [[media/_external/upload.wikimedia.org/17613b068a-Old_paper4.jpg|https://upload.wikimedia.org/wikipedia/commons/a/a3/Old_paper4.jpg]]
 
 > **Filename:** Origin-map
 > **Name:** origin map

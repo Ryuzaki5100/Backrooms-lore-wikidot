@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "author-page"]
 rating: 44
 revision: 174
 updated: "02 May 2026 22:03"
-word_count: 423
+word_count: 420
 image: "media/aether48/aether.png"
 aliases: ["Level A48 - \"Author Page\"", "aether48"]
 ---
@@ -23,9 +23,9 @@ aliases: ["Level A48 - \"Author Page\"", "aether48"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Author Page**
 >
-> - aether .
-> - forty eight .
-> - backroom .
+> - aether.
+> - forty eight.
+> - backroom.
 
 ## Greeting:
 

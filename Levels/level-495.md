@@ -8,7 +8,7 @@ rating: 42
 revision: 19
 updated: "25 Oct 2026 09:12"
 level_class: "Class 1"
-word_count: 2087
+word_count: 2082
 image: "media/fileholder/acheronn.webp"
 aliases: ["Level 495 - \"Everything and Grey in Your Wake\"", "level-495"]
 ---
@@ -22,10 +22,6 @@ aliases: ["Level 495 - \"Everything and Grey in Your Wake\"", "level-495"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-495)
 
 > *Just open your eyes, you dead ones (all ashes on the floor).*
-
-![[media/fileholder/acheronn.webp]]
-
-*Limbo.*
 
 exotichive
 

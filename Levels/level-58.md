@@ -8,7 +8,7 @@ rating: 51
 revision: 38
 updated: "24 Aug 2026 13:06"
 level_class: "Class 2"
-word_count: 5842
+word_count: 5839
 image: "media/level-58/NEWwaterpark-medium.jpg"
 aliases: ["Level 58 - \"Water Wonder\"", "level-58"]
 ---

@@ -8,7 +8,7 @@ rating: 7
 revision: 45
 updated: "30 May 2025 18:48"
 level_class: "Class 1"
-word_count: 807
+word_count: 804
 image: "media/gallery/Hotel2.png"
 aliases: ["(TRIMMED) Level 88 - \"Corri-Doors\"", "trimmed:level-88"]
 ---

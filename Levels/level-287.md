@@ -8,7 +8,7 @@ rating: 66
 revision: 110
 updated: "07 Aug 2026 06:41"
 level_class: "Class 2"
-word_count: 666
+word_count: 663
 image: "media/gallery/Hallway1.jpg"
 aliases: ["Level 287 - \"Glitched Halls\"", "level-287"]
 ---

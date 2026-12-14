@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 17
 updated: "02 Nov 2026 15:37"
-word_count: 4725
+word_count: 4722
 image: "media/collab-fragment-newton-adamss-sandbox-0/Hallway"
 aliases: ["Level 979 0", "fragment:level-979-0"]
 ---
@@ -27,7 +27,7 @@ This article was made through a collaboration between the M.E.G and the Oakes In
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Medium Entity count .
+> - Medium Entity count.
 
 ## **Description**
 
@@ -43,7 +43,7 @@ The level has 2 floors. On the first floor is the reception room, a restaurant, 
 
 #### **The Reception Room**
 
-![[media/collab-fragment-newton-adamss-sandbox-0/Reception%20area]]
+![[media/collab-fragment-newton-adamss-sandbox-0/Reception%20area.jpg]]
 
 *A photo of the reception room.*
 

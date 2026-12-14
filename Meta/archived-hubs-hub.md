@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["_cc", "hub"]
 revision: 26
 updated: "16 Jun 2026 19:39"
-word_count: 391
+word_count: 390
 aliases: ["The Hubs Hub", "archived:hubs-hub"]
 ---
 
@@ -20,7 +20,7 @@ aliases: ["The Hubs Hub", "archived:hubs-hub"]
 
 ## The Hubs Hub
 
-FoldUnfold
+Fold
 
 Table of Contents
 

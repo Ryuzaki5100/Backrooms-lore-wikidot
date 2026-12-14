@@ -8,7 +8,7 @@ rating: 64
 revision: 42
 updated: "18 Aug 2026 09:26"
 level_class: "Class Other"
-word_count: 691
+word_count: 688
 image: "media/level-264/hauss.gif"
 aliases: ["Level 264 - \"Barnaby Bun's Fun Emporium\"", "level-264"]
 ---
@@ -32,9 +32,9 @@ Barnaby Bun's Fun Emporium
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Integral**
 >
-> - Important Files .
-> - Varied Reality .
-> - Documented Phenomena .
+> - Important Files.
+> - Varied Reality.
+> - Documented Phenomena.
 
 ## **Description:**
 

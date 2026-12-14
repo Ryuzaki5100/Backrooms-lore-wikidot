@@ -8,7 +8,7 @@ rating: 81
 revision: 47
 updated: "08 Oct 2026 08:38"
 level_class: "Class 0"
-word_count: 1402
+word_count: 1399
 image: "media/level-83/sub.jpg"
 aliases: ["Level 83 - \"The Sunken Submarine\"", "level-83"]
 ---

@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 9
 updated: "28 Jun 2026 18:42"
-word_count: 803
+word_count: 801
 aliases: ["Phenomenon 38-2", "fragment:phenomenon-38-2"]
 ---
 
@@ -33,8 +33,6 @@ Permanent Existence
 
 
 N/A
-
-
 
 
 ## DESCRIPTION

@@ -8,7 +8,7 @@ rating: 14
 revision: 38
 updated: "08 Oct 2026 07:57"
 level_class: "Class 0"
-word_count: 556
+word_count: 553
 image: "media/level-c-44/corridor-medium.jpg"
 aliases: ["Level C-44 - \"Bathtub.\"", "level-c-44"]
 ---

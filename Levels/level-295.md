@@ -8,7 +8,7 @@ rating: 29
 revision: 90
 updated: "18 Oct 2026 05:03"
 level_class: "Class 2"
-word_count: 1231
+word_count: 1228
 image: "media/level-295/NEWriver.png"
 aliases: ["Level 295 - \"The Plague\"", "level-295"]
 ---
@@ -28,9 +28,9 @@ aliases: ["Level 295 - \"The Plague\"", "level-295"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Unsafe .
-> - Unsecure .
-> - Devoid of Entities .
+> - Unsafe.
+> - Unsecure.
+> - Devoid of Entities.
 ![[media/level-295/NEWriver.png]]
 
 *An instance of a vast river.*

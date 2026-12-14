@@ -6,7 +6,7 @@ type: "Hubs"
 wiki_tags: ["component", "common-component", "class component", "aesthetic-component", "goi-component", "_cc", "_licensebox", "hub"]
 revision: 9
 updated: "03 Dec 2026 15:43"
-word_count: 1174
+word_count: 1171
 image: "media/component-hub/TessCoding.png"
 aliases: ["Component Hub", "components"]
 ---

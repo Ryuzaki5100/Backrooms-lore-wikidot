@@ -8,7 +8,7 @@ rating: 62
 revision: 27
 updated: "20 Sep 2026 15:17"
 word_count: 364
-image: "media/entity-135/Bellhopper"
+image: "media/entity-135/Bellhopper.jpg"
 aliases: ["Entity 135 - \"The Bellhopper\"", "entity-135"]
 ---
 
@@ -33,7 +33,7 @@ aliases: ["Entity 135 - \"The Bellhopper\"", "entity-135"]
 
 **Entity Number:** 135
 
-![[media/entity-135/Bellhopper]]
+![[media/entity-135/Bellhopper.jpg]]
 
 *made with love.*
 

@@ -8,7 +8,7 @@ rating: 9
 revision: 26
 updated: "18 Aug 2026 15:53"
 level_class: "Class 0"
-word_count: 1553
+word_count: 1550
 image: "media/nivel-es-10/Pines-medium.jpg"
 aliases: ["Level ES-10 - \"The Winter Morning\"", "nivel-es-10"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level ES-10 - \"The Winter Morning\"", "nivel-es-10"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Secure .
-> - Devoid of Entities .
+> - Safe.
+> - Secure.
+> - Devoid of Entities.
 ![[media/nivel-es-10/Pines-medium.jpg]]
 
 *Image of the large pine forest in Level ES-10*

@@ -217,7 +217,7 @@ ERROR; FILE CORRUPTED
 
 #### Main Atrium
 
-![[media/level-188/Window.png]]
+![[media/level-188/Window.jpg]]
 
 *A vintage photograph recovered from Level 188. It appears to depict a 'window' entity.*
 
@@ -578,13 +578,13 @@ Cite this page as:
 > **License:** CC BY-SA 3.0
 > **Source Link:** [https://dom.ink/liminal/](https://dom.ink/liminal/)
 
-> **Filename:** [Window.jpg](media/level-188/Window.png)
+> **Filename:** [[media/level-188/Window.jpg|Window.jpg]]
 > **Name:** Window
 > **Author:** Isai Ramos. Edited by [Kai4C](https://www.wikidot.com/user:info/kai4c)
 > **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 > **Source Link:** [https://unsplash.com/photos/YkFYP_zAT6k](https://unsplash.com/photos/YkFYP_zAT6k)
 
-> **Filename:** [Corridor.jpg](media/level-188/Corridor.jpg)
+> **Filename:** [[media/level-188/Corridor.jpg|Corridor.jpg]]
 > **Name:** Long White Corridor
 > **Author:** [mikecogh](https://www.flickr.com/photos/89165847@N00). Edited by [Kai4C](https://www.wikidot.com/user:info/kai4c).
 > **License:** [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/?ref=openverse)

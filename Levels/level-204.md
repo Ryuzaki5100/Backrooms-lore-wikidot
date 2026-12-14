@@ -8,7 +8,7 @@ rating: 53
 revision: 37
 updated: "03 Sep 2025 18:00"
 level_class: "Class 2"
-word_count: 6474
+word_count: 6471
 image: "media/collab-un-masked-sandbox/Rainforest.jpg"
 aliases: ["Level 204 - \"The Grand Jungle\"", "level-204"]
 ---
@@ -102,7 +102,7 @@ The jungle housed the first of the great species
 The Great Lake, as mentioned earlier, is the area in which all of the water of the level pools into. It measures an approximate 400km (Around 250 miles) across, and has a depth of 350m at its lowest recorded point. The area around the lake is the one place in the entire level where temperatures drop drastically when compared to the average temperature of the rest of the level, being a constant chilly 10°C (50°F) at all times. The lake itself is extremely cold, measuring at an even chillier 1°C. (33.8°F). The reason as to why this happens is currently unknown considering how hot the rest of the level is, but the phenomenon is attributed to an anomaly in the level itself. Nevertheless, swimming inside The Great Lake is highly discouraged, and any wanderers who wish to enact an expedition into the lake are advised to proceed with caution, as the temperature of the waters is detrimental to health and safety.
 Their start was rough
 
-![[media/collab-un-masked-sandbox/Iceberg]]
+![[media/collab-un-masked-sandbox/Iceberg.jpg]]
 
 *A section of the iceberg which juts out, taken during an attempted expedition to document the iceberg better.*
 

@@ -8,7 +8,7 @@ rating: 153
 revision: 44
 updated: "10 Oct 2026 04:14"
 level_class: "Class Other"
-word_count: 4910
+word_count: 4907
 image: "media/storage-unit/BeastInvite.jpg"
 aliases: ["Level 5.1 - \"GRAND OPENING OF THE TERROR HOTEL CASINO\"", "level-5-1"]
 ---
@@ -260,9 +260,9 @@ Clint Tortoise
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Casino**
 >
-> - Safe .
-> - Secure .
-> - Good clean fun .
+> - Safe.
+> - Secure.
+> - Good clean fun.
 
 **Level 5.1** is a large casino within [[level-5|Level 5]] that is owned by [[entity-18|Entity 18]].
 

@@ -8,7 +8,7 @@ rating: 33
 revision: 48
 updated: "06 Oct 2026 11:59"
 level_class: "Class 3"
-word_count: 731
+word_count: 728
 image: "media/archived-level-50/Level50.jpg"
 aliases: ["Level 50 - \"The Moribund Highway\"", "archived:level-50"]
 ---

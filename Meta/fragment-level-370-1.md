@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 3
 revision: 22
 updated: "02 Nov 2026 15:33"
-word_count: 1953
+word_count: 1950
 image: "media/fragment-level-370-1/307table.jpg"
 aliases: ["Level 370 1", "fragment:level-370-1"]
 ---
@@ -23,9 +23,9 @@ aliases: ["Level 370 1", "fragment:level-370-1"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1e - Environmental**
 >
-> - Safe .
-> - Secure .
-> - Non-Entity Effects .
+> - Safe.
+> - Secure.
+> - Non-Entity Effects.
 
 ## **Description**
 

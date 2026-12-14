@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_trim", "co-authored", "level", "the-pantheon
 rating: 32
 revision: 31
 updated: "12 May 2025 17:16"
-word_count: 1062
+word_count: 1059
 aliases: ["(ARCHIVED) Level 236 - \"Puzzle Box Of Mysteries\"", "archived:level-236"]
 ---
 
@@ -34,9 +34,9 @@ aliases: ["(ARCHIVED) Level 236 - \"Puzzle Box Of Mysteries\"", "archived:level-
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Puzzle Box**
 >
-> - Escape rooms and puzzles! .
-> - Lots of resources! .
-> - Learn to cooperate! .
+> - Escape rooms and puzzles!.
+> - Lots of resources!.
+> - Learn to cooperate!.
 
 ### Here it is! My level!
 

@@ -8,7 +8,7 @@ rating: 91
 revision: 63
 updated: "31 Oct 2026 15:53"
 level_class: "Class Habitable"
-word_count: 1387
+word_count: 1384
 image: "media/_external/live.staticflickr.com/42ce55da49-12160614435_4a223e48a8_b.jpg"
 aliases: ["Level 48 - \"The Sunset Beach\"", "level-48"]
 ---

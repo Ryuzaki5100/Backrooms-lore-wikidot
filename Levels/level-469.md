@@ -8,8 +8,8 @@ rating: 27
 revision: 15
 updated: "09 Nov 2025 09:12"
 level_class: "Class 0"
-word_count: 1163
-image: "media/level-469/Field2"
+word_count: 1160
+image: "media/level-469/Field2.jpg"
 aliases: ["Level 469 - \"The Bluebonnet Fields\"", "level-469"]
 ---
 
@@ -23,7 +23,7 @@ aliases: ["Level 469 - \"The Bluebonnet Fields\"", "level-469"]
 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
-![[media/level-469/Field2]]
+![[media/level-469/Field2.jpg]]
 
 *A photo of the bluebonnet fields, with scattered Indian paintbrush flowers.*
 

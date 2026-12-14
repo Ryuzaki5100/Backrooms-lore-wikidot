@@ -8,7 +8,7 @@ rating: 45
 revision: 41
 updated: "02 Nov 2026 15:23"
 level_class: "Class Other"
-word_count: 4143
+word_count: 4140
 image: "media/_external/upload.wikimedia.org/42c574b284-FEMA_-_35405_-_Tornado_damage_in_Iowa.jpg"
 aliases: ["Level 207 - \"Inter-Debris\"", "level-207"]
 ---
@@ -177,9 +177,9 @@ aliases: ["Level 207 - \"Inter-Debris\"", "level-207"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5e - Environmental**
 >
-> - Unsafe and Unsecure .
-> - Environmental Dangers .
-> - Low Entity Count .
+> - Unsafe and Unsecure.
+> - Environmental Dangers.
+> - Low Entity Count.
 
 ---
 

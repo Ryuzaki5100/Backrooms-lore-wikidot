@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "comedy", "exterior", "homelike", "l
 rating: 39
 revision: 16
 updated: "05 Oct 2026 08:37"
-word_count: 1654
+word_count: 1651
 image: "media/level-920/town-medium.jpg"
 aliases: ["Level 920 - \"Lorna Texas\"", "level-920"]
 ---
@@ -51,9 +51,9 @@ ARE YOU FUCKING KIDDING ME???
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Pending**
 >
-> - Undetermined size .
-> - Stable environment .
-> - Large human presence .
+> - Undetermined size.
+> - Stable environment.
+> - Large human presence.
 
 ## Description
 

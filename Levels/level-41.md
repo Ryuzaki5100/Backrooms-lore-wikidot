@@ -8,7 +8,7 @@ rating: 61
 revision: 46
 updated: "08 Oct 2026 12:03"
 level_class: "Class Other"
-word_count: 2130
+word_count: 2127
 image: "media/level-41/215plank.jpg"
 aliases: ["Level 41 - \"The Black Lake\"", "level-41"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 41 - \"The Black Lake\"", "level-41"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: environmental**
 >
-> - Unsecure .
-> - Hostile Environment .
-> - Low Entity Count .
+> - Unsecure.
+> - Hostile Environment.
+> - Low Entity Count.
 ![[media/level-41/215plank.jpg]]
 
 *A dead-end platform that follows directly to Level 41's boiling tar pits.*

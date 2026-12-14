@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "id", "interior", "translation", "un
 rating: 11
 revision: 13
 updated: "10 Oct 2026 04:36"
-word_count: 1289
+word_count: 1286
 image: "media/_external/i.imgur.com/88031b3f8d-a5CQ2RT.jpg"
 aliases: ["Enigmatic Level ID - \"A-150\"", "level-a-150-id"]
 ---
@@ -23,7 +23,7 @@ aliases: ["Enigmatic Level ID - \"A-150\"", "level-a-150-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Not to be lived in .
+> - Not to be lived in.
 
 *There is a level described as a location filled with treasures, where various valuable items can be easily found and simply picked up. The level is very simple; it is just an apartment unit that repeats in all directions infinitely. Therefore, the various valuable items mentioned earlier can be found throughout the apartment units, allowing anyone to obtain many things in just one trip. Anyone who has entered it is also known to never return, as they are said to feel so comfortable and at home in the level. The existence of this treasure level can only be discovered by finding a label named **A-150** attached to its entrance.*
 

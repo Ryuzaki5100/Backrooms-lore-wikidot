@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "featured", "finite", "forested", "l
 rating: 39
 revision: 20
 updated: "02 Nov 2026 21:04"
-word_count: 1567
+word_count: 1564
 image: "media/level-118/tentOutside-medium.jpg"
 aliases: ["Level 118 - \"The Darkest Campground\"", "level-118"]
 ---
@@ -27,9 +27,9 @@ aliases: ["Level 118 - \"The Darkest Campground\"", "level-118"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - tell me, lost creature .
-> - have you forgotten .
-> - how dark the night is? .
+> - tell me, lost creature.
+> - have you forgotten.
+> - how dark the night is?.
 
 To properly understand the peril faced in this level, you must first cast away the fundamental notion of object permanence.
 

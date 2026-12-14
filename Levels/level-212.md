@@ -8,7 +8,7 @@ rating: 4
 revision: 20
 updated: "02 Nov 2026 15:34"
 level_class: "Class 5"
-word_count: 1946
+word_count: 1943
 image: "media/_external/images.unsplash.com/1a5416dcee-photo-1527007622069-3a0241e1cd8c.jpg"
 aliases: ["Level 212 - \"The Flights Never End\"", "level-212"]
 ---
@@ -41,7 +41,7 @@ June 30, 2021
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Entity Domination .
+> - Entity Domination.
 
 ---
 
@@ -83,7 +83,7 @@ Considering its useful properties, the Backrooms Airways often visited this area
 
 #### Air Traffic Control
 
-![[media/_external/images.unsplash.com/8f969072cf-photo-1658717348626-fabce3657994]]
+![[media/_external/images.unsplash.com/8f969072cf-photo-1658717348626-fabce3657994.jpg]]
 
 *An image of a tower from the outside in Air Traffic Control.*
 

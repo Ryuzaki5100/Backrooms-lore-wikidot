@@ -8,7 +8,7 @@ rating: 47
 revision: 23
 updated: "10 Oct 2026 04:30"
 level_class: "Class Pending"
-word_count: 1757
+word_count: 1754
 image: "media/sasha-spookycon/33288707225_5f3d14e828_b.jpg"
 aliases: ["Level 161 - \"The Cadaver House\"", "level-161"]
 ---

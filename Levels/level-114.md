@@ -8,7 +8,7 @@ rating: 97
 revision: 108
 updated: "18 Oct 2026 05:03"
 level_class: "Class Other"
-word_count: 3216
+word_count: 3213
 image: "media/level-114/Level image 114.png"
 aliases: ["Level 114 - “Sweet Dreams”", "level-114"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 114 - “Sweet Dreams”", "level-114"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Nostalgia…?**
 >
-> - You're Home .
-> - You're Safe .
-> - …Right? .
+> - You're Home.
+> - You're Safe.
+> - …Right?.
 ![[media/level-114/Level%20image%20114.png]]
 
 *An image depicting one of Level 114's many different forms.*

@@ -8,7 +8,7 @@ rating: 10
 revision: 12
 updated: "07 Oct 2026 14:11"
 level_class: "Class 2"
-word_count: 1174
+word_count: 1171
 image: "media/gambar/14-id.jpg"
 aliases: ["Level 14-ID - \"Land of Earth\"", "level-14-id"]
 ---

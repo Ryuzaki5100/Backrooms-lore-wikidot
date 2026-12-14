@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "corridor", "infinite", "jam2025", "
 rating: 22
 revision: 21
 updated: "09 Jul 2026 14:37"
-word_count: 900
+word_count: 897
 image: "media/_external/upload.wikimedia.org/0a731ca58b-WikiXDC_National_Archives_Tour_Hall_-_Stierch.jpg"
 aliases: ["Level 115 - \"Decaying Archives\"", "level-115"]
 ---

@@ -8,7 +8,7 @@ rating: 39
 revision: 27
 updated: "10 Oct 2026 04:25"
 level_class: "Class 3"
-word_count: 575
+word_count: 572
 image: "media/new-img/Level C-912_1.jpg"
 aliases: ["Level 912 - \"The Underlying Rot\"", "level-912"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 912 - \"The Underlying Rot\"", "level-912"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Secure .
-> - Obstructive to No-clipping .
-> - Entity Infestation .
+> - Secure.
+> - Obstructive to No-clipping.
+> - Entity Infestation.
 
 ## **Description**
 

@@ -8,7 +8,7 @@ rating: 31
 revision: 18
 updated: "17 Nov 2026 21:50"
 level_class: "Class 2"
-word_count: 215
+word_count: 214
 image: "media/level-97-5/death.gif"
 aliases: ["Level 97.5 - \"My Tears Are (Not) Becoming a Sea\"", "level-97-5"]
 ---
@@ -30,7 +30,6 @@ exotichive
 ---
 
 ![[media/level-97-5/death.gif|Heavily edited black-and-white video of a lighthouse; at the top, the shining lantern revolves.]]
-
 
 The Lighthouse, for 97 years you remained lit, long after the sea had gone with him.
 

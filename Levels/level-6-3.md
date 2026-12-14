@@ -8,7 +8,7 @@ rating: 61
 revision: 33
 updated: "07 Oct 2026 18:24"
 level_class: "Class Pending"
-word_count: 580
+word_count: 577
 image: "media/level-6-3/level-6-3_dark.png"
 aliases: ["Level 6.3 - \"Vantablack\"", "level-6-3"]
 ---

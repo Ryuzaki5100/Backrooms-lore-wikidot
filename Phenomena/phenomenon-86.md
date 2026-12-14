@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "duel2025", "hope2025", "phenomenon"
 rating: 36
 revision: 30
 updated: "02 Jun 2026 17:34"
-word_count: 1775
+word_count: 1773
 image: "media/jacobw12345/METEORSHOWER.jpg"
 aliases: ["Phenomenon 86 - \"The Great Backrooms Meteor Shower\"", "phenomenon-86"]
 ---
@@ -32,8 +32,6 @@ Infrequent
 
 
 Non-lethal
-
-
 
 
 ---

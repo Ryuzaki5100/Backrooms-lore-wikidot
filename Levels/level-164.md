@@ -8,7 +8,7 @@ rating: 19
 revision: 32
 updated: "30 Nov 2026 17:53"
 level_class: "Class 1"
-word_count: 6519
+word_count: 6516
 image: "media/level-164/stripper.png"
 aliases: ["Level 164 - \"Sin City\"", "level-164"]
 ---

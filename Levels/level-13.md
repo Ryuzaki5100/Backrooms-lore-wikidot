@@ -8,7 +8,7 @@ rating: 54
 revision: 28
 updated: "08 Oct 2026 12:21"
 level_class: "Class 2"
-word_count: 4884
+word_count: 4881
 image: "media/level-13/13vertical.jpg"
 aliases: ["Level 13 - \"The Boiling Frogs\"", "level-13"]
 ---
@@ -38,9 +38,9 @@ Level 13 - "The Boiling Frogs"
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2e - Environmental**
 >
-> - Unsafe .
-> - Secure .
-> - Non-Entity Hazards .
+> - Unsafe.
+> - Secure.
+> - Non-Entity Hazards.
 
 ## Description
 

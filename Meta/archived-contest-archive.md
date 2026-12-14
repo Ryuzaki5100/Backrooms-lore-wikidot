@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["_sys", "archived", "hub"]
 revision: 68
 updated: "02 Nov 2026 15:19"
-word_count: 850
+word_count: 849
 aliases: ["Contest Archive", "archived:contest-archive"]
 ---
 
@@ -20,7 +20,7 @@ aliases: ["Contest Archive", "archived:contest-archive"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Duel Con 2025  Winner: Team Hope  Banner Contest 2025  Character Contest 2025  Prompt Contest + Backtober 2024  Mascot Art Contest 2024  Sublayer Contest 2024  Canon Contest 2024  Classic Contest 2023  Phenomenon Contest 2023  Object Contest 2022  Scrap Contest 2022  What If Con 2022  Spooky Contest 2021  GOI Contest 2021  Minimalism Contest 2021  POI Creation Contest 2021  Contest Survival Difficulty 2020  Contest Sub Layer 2020  Contest Entity 1 2020  Contest Deception 2020 |
+| Fold  Table of Contents  Duel Con 2025  Winner: Team Hope  Banner Contest 2025  Character Contest 2025  Prompt Contest + Backtober 2024  Mascot Art Contest 2024  Sublayer Contest 2024  Canon Contest 2024  Classic Contest 2023  Phenomenon Contest 2023  Object Contest 2022  Scrap Contest 2022  What If Con 2022  Spooky Contest 2021  GOI Contest 2021  Minimalism Contest 2021  POI Creation Contest 2021  Contest Survival Difficulty 2020  Contest Sub Layer 2020  Contest Entity 1 2020  Contest Deception 2020 |
 
 ## [[duelcon2025|Duel Con 2025]]
 

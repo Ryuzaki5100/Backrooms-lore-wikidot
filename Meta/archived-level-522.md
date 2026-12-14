@@ -8,7 +8,7 @@ rating: 22
 revision: 49
 updated: "21 Jul 2026 10:40"
 level_class: "Class 3"
-word_count: 851
+word_count: 848
 image: "media/archived-level-522/Wires-medium.jpg"
 aliases: ["(ARCHIVED) Level 522 - \"The Backrooms Robotics Headquarters\"", "archived:level-522"]
 ---

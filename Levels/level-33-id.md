@@ -8,7 +8,7 @@ rating: 6
 revision: 12
 updated: "07 Oct 2026 18:09"
 level_class: "Class 1"
-word_count: 1205
+word_count: 1202
 image: "media/level-33-id/KutsNAs.jpg"
 aliases: ["Level 33-ID - \"Melancholic Steps\"", "level-33-id"]
 ---
@@ -24,8 +24,8 @@ aliases: ["Level 33-ID - \"Melancholic Steps\"", "level-33-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Unfit for Living .
-> - Devoid of Entities .
+> - Unfit for Living.
+> - Devoid of Entities.
 
 ---
 

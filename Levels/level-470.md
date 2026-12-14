@@ -8,7 +8,7 @@ rating: 22
 revision: 33
 updated: "18 Feb 2026 00:16"
 level_class: "Class Habitable"
-word_count: 1607
+word_count: 1604
 image: "media/_external/images.pexels.com/1fb89341c7-pexels-photo-461755.jpeg"
 aliases: ["Level 470 - \"Memory with you\"", "level-470"]
 ---
@@ -140,9 +140,9 @@ Goodbye, my thoughtful best friend…
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Old memories .
-> - Daily necessities provided .
-> - No entities .
+> - Old memories.
+> - Daily necessities provided.
+> - No entities.
 
 ## **Description**
 

@@ -132,7 +132,7 @@ Cite this page as:
 > **Name:** portrait.png
 > **Author:** [Justazappyrat](https://www.wikidot.com/user:info/justazappyrat)
 > **License:** CC0 1.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/entity-140/portrait.png](media/entity-140/portrait.png)
+> **Source Link:** [[media/entity-140/portrait.png|https://backrooms-wiki.wdfiles.com/local--files/entity-140/portrait.png]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

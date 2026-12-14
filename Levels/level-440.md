@@ -8,7 +8,7 @@ rating: 69
 revision: 83
 updated: "18 Oct 2026 05:03"
 level_class: "Class Other"
-word_count: 2188
+word_count: 2182
 image: "media/_external/live.staticflickr.com/82d88cffd8-16981401509_165d48c3d5_b.jpg"
 aliases: ["Level 440 - \"Boiling Desert\"", "level-440"]
 ---
@@ -81,7 +81,7 @@ This level has vastly changed over the years. It used to be a large, lush forest
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Flourishing Fauna and Flora .
+> - Flourishing Fauna and Flora.
 
 **Level 440** is the **441st** level of the Backrooms. This level consists of an an infinite forest, and is extremely suitable for human life. If possible, it is recommended to travel to **Level 440** when seeking a resting site.
 

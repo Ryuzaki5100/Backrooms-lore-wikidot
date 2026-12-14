@@ -8,7 +8,7 @@ rating: 24
 revision: 78
 updated: "07 Aug 2026 06:55"
 level_class: "Class 1"
-word_count: 702
+word_count: 699
 image: "media/archived-level-36-1/Level-36.1.jpg"
 aliases: ["(ARCHIVED) Level 36.1 - \"The Plane\"", "archived:level-36-1"]
 ---

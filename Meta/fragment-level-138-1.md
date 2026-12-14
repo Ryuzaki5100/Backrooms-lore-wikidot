@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 12
 updated: "05 Dec 2026 15:43"
-word_count: 920
+word_count: 917
 image: "media/fragment-level-138-1/Untitled.png"
 aliases: ["fragment:level-138-02", "fragment:level-138-1"]
 ---

@@ -8,7 +8,7 @@ rating: 43
 revision: 16
 updated: "19 Nov 2026 16:45"
 level_class: "Class Psi"
-word_count: 2227
+word_count: 2224
 image: "media/level-150/theeye.png"
 aliases: ["Level 150 - \"Memory Foundry\"", "level-150"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 150 - \"Memory Foundry\"", "level-150"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Class Ψ**
 >
-> - Unsafe .
-> - Unsecure .
-> - Mental Hazard .
+> - Unsafe.
+> - Unsecure.
+> - Mental Hazard.
 
 **Level 150** is a recursive strip of land that exhibits predatory tendencies. It identifies and captures wanderers, whose minds it gradually erodes for unknown reasons.
 

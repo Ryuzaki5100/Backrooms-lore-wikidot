@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "action", "featured", "herne-the-h
 rating: 36
 revision: 19
 updated: "11 Jun 2025 14:39"
-word_count: 1679
+word_count: 1625
 image: "media/houses-of-the-holy/spiral.jpg"
 aliases: ["Houses of the Holy", "houses-of-the-holy"]
 ---
@@ -16,7 +16,7 @@ aliases: ["Houses of the Holy", "houses-of-the-holy"]
 
 > [!abstract] Houses of the Holy
 > **Type:** Tale · **Rating:** +36
-> Updated 11 Jun 2025 · rev 19 · 8 min read
+> Updated 11 Jun 2025 · rev 19 · 7 min read
 > **Tags:** `action` · `featured` · `herne-the-huntmaster` · `janus` · `spec` · `tale` · `thriller` · `tragedy`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/houses-of-the-holy)
 
@@ -26,15 +26,11 @@ Offsets
 
 Offset 0
 
-Name: Houses Of The Holy 0
-
 (Click to view the offset)
 
 [[houses-of-the-holy|1]]
 
 Offset 1
-
-Name: Houses Of The Holy 1
 
 (Click to view the offset)
 
@@ -42,15 +38,11 @@ Name: Houses Of The Holy 1
 
 Offset 2
 
-Name: Houses Of The Holy 2
-
 (Click to view the offset)
 
 [[houses-of-the-holy|3]]
 
 Offset 3
-
-Name: Houses Of The Holy 3
 
 (Click to view the offset)
 
@@ -58,15 +50,11 @@ Name: Houses Of The Holy 3
 
 Offset 4
 
-Name: Houses Of The Holy 4
-
 (Click to view the offset)
 
 [[houses-of-the-holy|5]]
 
 Offset 5
-
-Name: Houses Of The Holy 5
 
 (Click to view the offset)
 
@@ -74,23 +62,17 @@ Name: Houses Of The Holy 5
 
 Offset 6
 
-Name: Houses Of The Holy 6
-
 (Click to view the offset)
 
 [[houses-of-the-holy|7]]
 
 Offset 7
 
-Name: Houses Of The Holy 7
-
 (Click to view the offset)
 
 [[houses-of-the-holy|8]]
 
 Offset 8
-
-Name: Houses Of The Holy 8
 
 (Click to view the offset)
 

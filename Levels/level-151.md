@@ -8,8 +8,8 @@ rating: 37
 revision: 34
 updated: "24 Oct 2026 17:08"
 level_class: "Class Other"
-word_count: 3228
-image: "media/images/GreatHall"
+word_count: 3225
+image: "media/images/GreatHall.png"
 aliases: ["Level 151 - \"The Dollhouse\"", "level-151"]
 ---
 
@@ -24,10 +24,10 @@ aliases: ["Level 151 - \"The Dollhouse\"", "level-151"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4**
 >
-> - Monkey chased the weasel .
-> - Monkey stopped to pull up his sock .
-> - Pop! Goes the weasel! .
-![[media/images/GreatHall]]
+> - Monkey chased the weasel.
+> - Monkey stopped to pull up his sock.
+> - Pop! Goes the weasel!.
+![[media/images/GreatHall.png]]
 
 *One of the rooms in Level 151, where we put our toys.*
 

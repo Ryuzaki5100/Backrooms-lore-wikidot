@@ -8,7 +8,7 @@ rating: 26
 revision: 12
 updated: "26 Aug 2026 19:50"
 word_count: 6209
-image: "media/pnn-wepm/Duck Slippers1"
+image: "media/pnn-wepm/Duck Slippers1.jpg"
 aliases: ["Object 63 - \"Don't you hate it when you go missing for a year, then you return wearing a pair of slippers that won't shut up?\"", "object-63"]
 ---
 
@@ -298,7 +298,7 @@ Mustering up the energy to speak properly, Jared replies, "What?! Dude, that was
 
 Ignoring the urge to go back to sleep, Jared gets out of bed and quietly exits his room, careful not to wake the other operatives. To help him see, he uses a shortcut on his phone to activate the built-in flashlight. He proceeds to tiptoe through Base Omega until he reaches Storage-12, but when he gets there, he realises that William was right.
 
-![[media/pnn-wepm/Storage12|Storage12]]
+![[media/pnn-wepm/Storage12.jpg|Storage12]]
 
 Still being on the call, Jared whispers to William, "They aren't there."
 
@@ -495,7 +495,7 @@ so u bought duck slippers
 **GoatFing98**  11:14
 yeah
 
-![[media/pnn-wepm/Duck%20Slippers2|Duck%20Slippers2]]
+![[media/pnn-wepm/Duck%20Slippers2.jpg|Duck%20Slippers2]]
 
 
 **GoatFing98**  11:15
@@ -655,7 +655,7 @@ It was time. Finally, it's time for Dave to rid himself of these little brats. T
 
 To be cautious, he stuffed the numbskulls into his backpack. If he can't rest well for one fucking night, neither can they rest on their way there.
 
-![[media/pnn-wepm/Duck%20Slippers3|Duck%20Slippers3]]
+![[media/pnn-wepm/Duck%20Slippers3.jpg|Duck%20Slippers3]]
 
 They fortunately did not move. Good. Zipping the bag up became easy. But then:
 
@@ -793,7 +793,7 @@ How about you ask Robert to deal with this shit instead? Cause I ain't.
 
 Andrew looks at them and says…
 
-![[media/pnn-wepm/Duck%20Slippers4]]
+![[media/pnn-wepm/Duck%20Slippers4.jpg]]
 
 *"How is that the face of a monster?"*
 

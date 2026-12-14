@@ -8,7 +8,7 @@ rating: 29
 revision: 74
 updated: "18 Jan 2026 15:50"
 level_class: "Class 4"
-word_count: 1230
+word_count: 1227
 image: "media/level-93/Level-93.jpg"
 aliases: ["Level 93 - \"The Summit\"", "level-93"]
 ---

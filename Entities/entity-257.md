@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "annual-feature", "church-of-the-vei
 rating: 71
 revision: 165
 updated: "02 Nov 2026 20:28"
-word_count: 19415
+word_count: 19414
 image: "media/entity-257/EEE.jpg"
 aliases: ["Entity 257 - \"The Sun over the Void\"", "entity-257"]
 ---
@@ -110,7 +110,7 @@ PYR
 
 ---
 
-FoldUnfold
+Fold
 
 Table of Contents
 

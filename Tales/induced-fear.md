@@ -8,7 +8,7 @@ rating: 26
 revision: 20
 updated: "08 Oct 2026 08:30"
 level_class: "Class ?"
-word_count: 940
+word_count: 937
 image: "media/induced-fear/InducedFear.jpg"
 aliases: ["Unnumbered Level - \"Induced Fear\"", "induced-fear"]
 ---

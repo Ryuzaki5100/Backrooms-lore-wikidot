@@ -8,7 +8,7 @@ rating: 77
 revision: 41
 updated: "30 May 2025 19:09"
 level_class: "Class 3"
-word_count: 2113
+word_count: 2107
 image: "media/level-97/lighthouse-1.jpg"
 aliases: ["Level 97 - \"Lighthouse\"", "level-97"]
 ---

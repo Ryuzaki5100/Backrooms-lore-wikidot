@@ -8,7 +8,7 @@ rating: 32
 revision: 100
 updated: "18 Oct 2026 05:03"
 level_class: "Class 3"
-word_count: 1914
+word_count: 1911
 image: "media/_external/live.staticflickr.com/f268539fb0-447458912_74e240cedc.jpg"
 aliases: ["Level 230 - \"The Port of Misgivings\"", "level-230"]
 ---

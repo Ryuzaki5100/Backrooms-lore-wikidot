@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "level", "m
 rating: 45
 revision: 11
 updated: "24 Aug 2026 12:42"
-word_count: 2433
+word_count: 2430
 aliases: ["Level 340 - \"The Worst Hoax Ever Organized\"", "level-340"]
 ---
 
@@ -52,9 +52,9 @@ Level 340 does not exist, never has, and never will. Many reading this will be u
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: n/a**
 >
-> - Likely Non-Existent .
-> - Untrusted Source Info .
-> - Impossible to Access .
+> - Likely Non-Existent.
+> - Untrusted Source Info.
+> - Impossible to Access.
 
 ## **Introduction**
 

@@ -8,7 +8,7 @@ rating: 29
 revision: 37
 updated: "28 Jun 2026 09:37"
 level_class: "Class 3"
-word_count: 3267
+word_count: 3264
 image: "media/_external/i.ibb.co/6a145ad81f-bookshop.jpg"
 aliases: ["Level 153 - \"Brock's Book Shop\"", "level-153"]
 ---

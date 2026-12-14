@@ -8,7 +8,7 @@ rating: 40
 revision: 50
 updated: "19 Nov 2026 16:46"
 level_class: "Class Psi"
-word_count: 14837
+word_count: 14834
 image: "media/_external/images.unsplash.com/f52207fb6e-photo-1451976426598-a7593bd6d0b2.jpg"
 aliases: ["Level 667 - \"DOMETOPIA\"", "level-667"]
 ---
@@ -50,9 +50,9 @@ Please wait for the thread detector to pop up…
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Ψ**
 >
-> - Unsafe .
-> - Mental Hazard .
-> - High Entity Count .
+> - Unsafe.
+> - Mental Hazard.
+> - High Entity Count.
 
 ## Description
 

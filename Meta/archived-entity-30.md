@@ -7,7 +7,7 @@ wiki_tags: ["_title", "archived", "entity", "rewritten"]
 rating: 3
 revision: 30
 updated: "09 Mar 2025 06:03"
-word_count: 556
+word_count: 555
 aliases: ["(ARCHIVED) Entity 30 - \"Mother\"", "archived:entity-30"]
 ---
 
@@ -31,7 +31,7 @@ aliases: ["(ARCHIVED) Entity 30 - \"Mother\"", "archived:entity-30"]
 
 </details>
 
-FoldUnfold
+Fold
 
 Table of Contents
 

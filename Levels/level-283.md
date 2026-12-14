@@ -8,7 +8,7 @@ rating: 82
 revision: 53
 updated: "09 Aug 2026 00:18"
 level_class: "Class 3"
-word_count: 2045
+word_count: 2042
 image: "media/level-283/TubesNew.jpg"
 aliases: ["Level 283 - \"PlayLand\"", "level-283"]
 ---

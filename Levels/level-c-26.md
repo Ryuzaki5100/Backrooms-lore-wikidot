@@ -8,7 +8,7 @@ rating: 10
 revision: 11
 updated: "28 Aug 2026 19:39"
 level_class: "Class 2"
-word_count: 523
+word_count: 520
 image: "media/level-c-26/Watermelon.jpg"
 aliases: ["Level C-26 - \"Melon Fields\"", "level-c-26"]
 ---

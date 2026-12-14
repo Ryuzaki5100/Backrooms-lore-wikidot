@@ -8,7 +8,7 @@ rating: 26
 revision: 38
 updated: "10 Oct 2026 04:16"
 level_class: "Class Other"
-word_count: 1390
+word_count: 1387
 image: "media/level-279/ABN1-medium.jpg"
 aliases: ["Level 279 - \"The Bloodcurdling Nightmare\"", "level-279"]
 ---
@@ -41,9 +41,9 @@ aliases: ["Level 279 - \"The Bloodcurdling Nightmare\"", "level-279"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Mirage**
 >
-> - Illusory Paradox .
-> - Reality-Warping Geometry .
-> - Deceptive Influences .
+> - Illusory Paradox.
+> - Reality-Warping Geometry.
+> - Deceptive Influences.
 
 **The Bloodcurdling Nightmare**, named after a brief note[^1] left by a wanderer who explored the level in early 2013, subjects wanderers to phantasms created in the mind. Visual and auditory hallucinations, ranging from mildly-disorienting to mind-shattering, are frequently described as psychological torture for those who dare to enter the level.
 

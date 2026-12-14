@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "exterior",
 rating: 32
 revision: 43
 updated: "05 Oct 2026 08:21"
-word_count: 1932
+word_count: 1929
 image: "media/level-603/535duofarm.jpg"
 aliases: ["Level 603 - \"Anglerfish\"", "level-603"]
 ---

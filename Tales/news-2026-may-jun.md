@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "news"]
 rating: 12
 revision: 10
 updated: "04 Sep 2026 03:56"
-word_count: 2678
+word_count: 2404
 image: "media/news-2025-05/banner_right.png"
 aliases: ["May & Jun 2026 Backrooms Report", "news-2026-may-jun"]
 ---
@@ -16,7 +16,7 @@ aliases: ["May & Jun 2026 Backrooms Report", "news-2026-may-jun"]
 
 > [!abstract] May & Jun 2026 Backrooms Report
 > **Type:** Tale · **Rating:** +12
-> Updated 04 Sep 2026 · rev 10 · 12 min read
+> Updated 04 Sep 2026 · rev 10 · 11 min read
 > **Tags:** `news`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/news-2026-may-jun)
 
@@ -35,127 +35,11 @@ Rate
 
 Discussion
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-Fold
-
-Thank you
-
-[Yesserning](https://www.wikidot.com/user:info/yesserning) 19 Jul 2026 14:00
-
-Thank you
-
-**Reply**
-Options
-
-Unfold
-Thank you by [Yesserning](https://www.wikidot.com/user:info/yesserning), 19 Jul 2026 14:00
-
-Fold
-
-Re: Thank you
-
-[pnn wepm](https://www.wikidot.com/user:info/pnn-wepm) 19 Jul 2026 16:52
-
-no
-
-**Reply**
-Options
-
-Unfold
-Re: Thank you by [pnn wepm](https://www.wikidot.com/user:info/pnn-wepm), 19 Jul 2026 16:52
-
-Fold
-
-Re: Thank you
-
-[xizhenfrog](https://www.wikidot.com/user:info/xizhenfrog) 20 Jul 2026 03:22
-
-Read yesserning
-
-**Reply**
-Options
-
-Unfold
-Re: Thank you by [xizhenfrog](https://www.wikidot.com/user:info/xizhenfrog), 20 Jul 2026 03:22
-
-Fold
-
-[Positive123](https://www.wikidot.com/user:info/positive123) 19 Jul 2026 14:33
-
-> Please do not edit pages that are not your own; this is considered **plagiarism.**
-
-Shouldn't it be vandalism instead?
-
-**Reply**
-Options
-
-Unfold
- by [Positive123](https://www.wikidot.com/user:info/positive123), 19 Jul 2026 14:33
-
-Fold
-
-[Endrew1](https://www.wikidot.com/user:info/endrew1) 19 Jul 2026 15:21
-
-Fixed
-
-**Reply**
-Options
-
-Unfold
- by [Endrew1](https://www.wikidot.com/user:info/endrew1), 19 Jul 2026 15:21
-
-Fold
-
-[jan Jejasa](https://www.wikidot.com/user:info/jan-jejasa) 19 Jul 2026 15:21
-
-Good catch, fixed it. Wait…
-
----
-
-"Goodbye," we said, thinking it was the last we'd see of each other. How cruel is it that our paths instead continued down the same hallway? And so we walked it wordlessly, but next to each other, not wanting to let go. Yet as our journey together finally came to its end, I could not escape my foolishness but shouted "See you tomorrow!" You just turned and smiled. I still think about it. Miss you.
-
-**Reply**
-Options
-
-Unfold
- by [jan Jejasa](https://www.wikidot.com/user:info/jan-jejasa), 19 Jul 2026 15:21
-
-Fold
-
-eeeeeeeeeeee
-
-[Endrew1](https://www.wikidot.com/user:info/endrew1) 19 Jul 2026 15:21
-
-An impostor pretending to be me was 'ere
-
-**Reply**
-Options
-
-Unfold
-eeeeeeeeeeee by [Endrew1](https://www.wikidot.com/user:info/endrew1), 19 Jul 2026 15:21
-
-Fold
-
-[Wynths](https://www.wikidot.com/user:info/wynths) 20 Jul 2026 15:07
-
-c-graph returm hell yeah
-
-**Reply**
-Options
-
-Unfold
- by [Wynths](https://www.wikidot.com/user:info/wynths), 20 Jul 2026 15:07
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 > [!quote] Excerpt
 > Hello beings from TS. It is I, [pnn wepm](https://www.wikidot.com/user:info/pnn-wepm), back with your once per two month site news. This time, I'm joined by [xizhenfrog](https://www.wikidot.com/user:info/xizhenfrog), [Endrew1](https://www.wikidot.com/user:info/endrew1), [LiminalDoctor](https://www.wikidot.com/user:info/liminaldoctor), [VivamusLudio](https://www.wikidot.com/user:info/vivamusludio), and an anonymous user so we can all feed you knowledge. 📰
@@ -171,7 +55,6 @@ Delete
 > # Rewrite Contest 2026
 >
 > ![[media/rewritecon/Lute.jpg]]
->
 >
 > And that's a wrap on [[rewritecon|Rewritecon]]!
 >

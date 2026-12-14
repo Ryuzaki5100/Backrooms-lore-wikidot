@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "_title", "bittersweet", "format-screw", "level", "ro
 rating: 13
 revision: 22
 updated: "13 Nov 2026 18:07"
-word_count: 766
+word_count: 763
 image: "media/level-638/638main.webp-medium.jpg"
 aliases: ["Level 638 - \"Remedy\"", "level-638"]
 ---
@@ -30,9 +30,9 @@ aliases: ["Level 638 - \"Remedy\"", "level-638"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Class Sheol**
 >
-> - Prevented Death .
-> - Obstructed Exits .
-> - Indefinite Isolation .
+> - Prevented Death.
+> - Obstructed Exits.
+> - Indefinite Isolation.
 
 ![[media/level-638/638main.webp-medium.jpg|A corner of a laundry room-like structure, cluttered with clothing and various objects for cleaning.]]
 

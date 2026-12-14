@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 15
 updated: "08 Oct 2026 12:00"
-word_count: 566
+word_count: 563
 image: "media/fragment-level-142-0/142-swings.jpg"
 aliases: ["Level 142 0", "fragment:level-142-0"]
 ---
@@ -22,9 +22,9 @@ aliases: ["Level 142 0", "fragment:level-142-0"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Earth**
 >
-> - Welcome .
-> - Home .
-> - Dear .
+> - Welcome.
+> - Home.
+> - Dear.
 ![[media/fragment-level-142-0/142-swings.jpg]]
 
 *One last swing before you forget this place forever.*

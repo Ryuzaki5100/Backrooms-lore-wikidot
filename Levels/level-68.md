@@ -8,7 +8,7 @@ rating: 38
 revision: 44
 updated: "26 Apr 2026 09:24"
 level_class: "Class 3"
-word_count: 585
+word_count: 582
 image: "media/level-68/theater.png"
 aliases: ["Level 68 - \"The Eater\"", "level-68"]
 ---

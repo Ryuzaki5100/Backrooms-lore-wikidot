@@ -8,7 +8,7 @@ rating: 60
 revision: 60
 updated: "02 Nov 2026 15:19"
 level_class: "Class 2"
-word_count: 1422
+word_count: 1419
 image: "media/images/Concrete1.png"
 aliases: ["Level 170 - \"Concrete Boxes\"", "level-170"]
 ---

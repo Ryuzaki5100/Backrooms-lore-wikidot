@@ -8,7 +8,7 @@ rating: 122
 revision: 50
 updated: "18 Aug 2026 14:13"
 level_class: "Class Other"
-word_count: 2490
+word_count: 2487
 image: "media/level-22/original22.jpg"
 aliases: ["Level 22 - \"Ruins Left Behind\"", "level-22"]
 ---

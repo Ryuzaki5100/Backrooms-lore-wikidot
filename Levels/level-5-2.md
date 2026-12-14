@@ -8,7 +8,7 @@ rating: 33
 revision: 25
 updated: "05 Oct 2026 22:25"
 level_class: "Class 3"
-word_count: 1386
+word_count: 1383
 image: "media/level-5-2/hotel1cropped.png"
 aliases: ["Level 5.2 - \"Scenic Views\"", "level-5-2"]
 ---

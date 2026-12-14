@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "dead-end", "desert", "format-screw"
 rating: 18
 revision: 4
 updated: "16 Jul 2026 15:27"
-word_count: 940
+word_count: 939
 image: "media/pnn-wepm/level-203.jpg"
 aliases: ["Level 203 - \"it's a dead end.\"", "level-203"]
 ---
@@ -25,7 +25,6 @@ aliases: ["Level 203 - \"it's a dead end.\"", "level-203"]
 ⚠️ Content Warnings ⤴
 
 ![[media/pnn-wepm/level-203.jpg]]
-
 
 The sky: clear as glass. The ground: dry as ash. This combo of sameness stretches indefinitely, with no end in sight. It's all just the sun high above and the cracked terrain beneath one's soles.
 

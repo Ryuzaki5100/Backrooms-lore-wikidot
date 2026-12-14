@@ -8,7 +8,7 @@ rating: 112
 revision: 179
 updated: "19 May 2026 05:30"
 level_class: "Class 3"
-word_count: 1431
+word_count: 1428
 image: "media/level-365/NowhereElevator.jpg"
 aliases: ["Level 365 - \"Your Worst Enemy\"", "level-365"]
 ---
@@ -17,7 +17,7 @@ aliases: ["Level 365 - \"Your Worst Enemy\"", "level-365"]
 
 > [!abstract] Level 365 - "Your Worst Enemy"
 > **Type:** Level · **Class 3** · **Rating:** +112
-> Updated 19 May 2026 · rev 179 · 7 min read
+> Updated 19 May 2026 · rev 179 · 6 min read
 > **Tags:** `featured` · `horror` · `interior` · `level` · `m.e.g.` · `multiverse-canon` · `nostalgia`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-365)
 

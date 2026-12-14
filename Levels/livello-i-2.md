@@ -8,7 +8,7 @@ rating: 19
 revision: 21
 updated: "12 Oct 2026 09:58"
 level_class: "Class Deadzone"
-word_count: 2680
+word_count: 2677
 image: "media/livello-i-2/train-medium.jpg"
 aliases: ["Level I-2 - \"Train Arriving at the Station\"", "livello-i-2"]
 ---

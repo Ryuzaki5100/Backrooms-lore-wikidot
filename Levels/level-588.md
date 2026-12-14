@@ -8,7 +8,7 @@ rating: 68
 revision: 28
 updated: "29 Jun 2026 21:38"
 level_class: "Class 0"
-word_count: 1441
+word_count: 1438
 image: "media/level-588/c588cloud.jpg"
 aliases: ["Level 588 - \"Obsession\"", "level-588"]
 ---

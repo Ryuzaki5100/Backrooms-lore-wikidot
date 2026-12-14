@@ -8,7 +8,7 @@ rating: 42
 revision: 47
 updated: "10 Jul 2026 17:49"
 level_class: "Class 2"
-word_count: 1179
+word_count: 1176
 image: "media/_external/i.ibb.co/8915cdfc79-unknown.jpg"
 aliases: ["(ARCHIVED) Level 147 - \"Such a familiar route\"", "archived:level-147"]
 ---

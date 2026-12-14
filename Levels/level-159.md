@@ -8,7 +8,7 @@ rating: 63
 revision: 34
 updated: "07 Oct 2026 14:11"
 level_class: "Class 3"
-word_count: 2503
+word_count: 2500
 image: "media/level-159/1.png"
 aliases: ["Level 159 - \"Beastland\"", "level-159"]
 ---
@@ -35,14 +35,14 @@ aliases: ["Level 159 - \"Beastland\"", "level-159"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Unsafe .
-> - Unsecure .
-> - Medium Entity Count .
+> - Unsafe.
+> - Unsecure.
+> - Medium Entity Count.
 ![[media/level-159/1.png]]
 
 *One of several roads located in the outskirts of Level 159.*
 
-![[media/level-159/2]]
+![[media/level-159/2.png]]
 
 *A gas station found in one of Level 159's more empty sections.*
 

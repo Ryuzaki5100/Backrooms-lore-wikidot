@@ -8,7 +8,7 @@ rating: 35
 revision: 75
 updated: "02 Nov 2026 15:18"
 level_class: "Class ?"
-word_count: 1211
+word_count: 1208
 image: "media/archived-level-52/cavern.jpg"
 aliases: ["(ARCHIVED) Level 52 - \"Eyes On You\"", "archived:level-52"]
 ---
@@ -17,7 +17,7 @@ aliases: ["(ARCHIVED) Level 52 - \"Eyes On You\"", "archived:level-52"]
 
 > [!abstract] (ARCHIVED) Level 52 - "Eyes On You"
 > **Type:** Meta · **Class ?** · **Rating:** +35
-> Updated 02 Nov 2026 · rev 75 · 6 min read
+> Updated 02 Nov 2026 · rev 75 · 5 min read
 > **Tags:** `archived` · `cavern` · `level` · `mystery` · `subcon2020` · `thriller` · `wonder`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/archived:level-52)
 

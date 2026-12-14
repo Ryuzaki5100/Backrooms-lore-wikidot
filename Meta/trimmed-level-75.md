@@ -8,7 +8,7 @@ rating: 81
 revision: 45
 updated: "02 Nov 2026 15:22"
 level_class: "Class 5"
-word_count: 1568
+word_count: 1565
 image: "media/trimmed-level-75/75Level.jpg"
 aliases: ["(TRIMMED) Level 75 - \"Gallium Caves\"", "trimmed:level-75"]
 ---
@@ -35,7 +35,7 @@ aliases: ["(TRIMMED) Level 75 - \"Gallium Caves\"", "trimmed:level-75"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Devoid of Entities .
+> - Devoid of Entities.
 ![[media/trimmed-level-75/75Level.jpg]]
 
 *The only known photo of Level 75 .*

@@ -8,7 +8,7 @@ rating: 34
 revision: 85
 updated: "19 Nov 2026 21:56"
 level_class: "Class ?"
-word_count: 3349
+word_count: 3340
 image: "media/level-304/Pan.jpg"
 aliases: ["Level 304 - \"Las Panaderias\"", "level-304"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 304 - \"Las Panaderias\"", "level-304"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Variable**
 >
-> - Varied Safety .
-> - Varied Security .
-> - Varied Entity Count .
+> - Varied Safety.
+> - Varied Security.
+> - Varied Entity Count.
 
 **This article was a joint effort between [[the-m-e-g|the M.E.G.]] and [Val](https://backrooms-wiki.wikidot.com/val).**
 

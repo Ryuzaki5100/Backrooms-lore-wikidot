@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "news"]
 rating: 10
 revision: 8
 updated: "13 Aug 2026 18:27"
-word_count: 1922
+word_count: 1758
 image: "media/news-2025-05/banner_right.png"
 aliases: ["Jan & Feb 2026 Backrooms Report", "news-2026-jan-feb"]
 ---
@@ -16,7 +16,7 @@ aliases: ["Jan & Feb 2026 Backrooms Report", "news-2026-jan-feb"]
 
 > [!abstract] Jan & Feb 2026 Backrooms Report
 > **Type:** Tale · **Rating:** +10
-> Updated 13 Aug 2026 · rev 8 · 9 min read
+> Updated 13 Aug 2026 · rev 8 · 8 min read
 > **Tags:** `news`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/news-2026-jan-feb)
 
@@ -35,68 +35,11 @@ Rate
 
 Discussion
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-Fold
-
-I didn't get featured 0/10 (/j)
-
-[DrJTC](https://www.wikidot.com/user:info/drjtc) 15 Mar 2026 21:09
-
-Fr tho this year has been a banger so far for the backrooms wikidot
-
-**Reply**
-Options
-
-Unfold
-I didn't get featured 0/10 (/j) by [DrJTC](https://www.wikidot.com/user:info/drjtc), 15 Mar 2026 21:09
-
-Fold
-
-[Wynths](https://www.wikidot.com/user:info/wynths) 16 Mar 2026 02:36
-
-only destiny was only 10 hours late because it was peak ong
-
-**Reply**
-Options
-
-Unfold
- by [Wynths](https://www.wikidot.com/user:info/wynths), 16 Mar 2026 02:36
-
-Fold
-
-haven't done anything... as usual
-
-[The_Lunariz](https://www.wikidot.com/user:info/the-lunariz) 07 Apr 2026 18:07
-
-always some obstacles appears and prevents me to concentrate on wikidot
-having lots of work but no time confuses me indeed
-
-gotta plan my work, or else way I may not proceed either
-
----
-
-<Failed> For an unknown reason, the "about me short" section could not be displayed, please try again later.
-
-Last edited on 07 Apr 2026 18:10
-by [The_Lunariz](https://www.wikidot.com/user:info/the-lunariz)
-Show more
-
-**Reply**
-Options
-
-Unfold
-haven't done anything... as usual by [The_Lunariz](https://www.wikidot.com/user:info/the-lunariz), 07 Apr 2026 18:07
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 > [!quote] Excerpt
 > Hello TS! [pnn wepm](https://www.wikidot.com/user:info/pnn-wepm) is here to bring you the site news for January and February. It's been a crazy start to the new year, so let's see what happened.

@@ -325,6 +325,15 @@ def prepare_content(page: dict, in_volume: set[str], link_map: dict[str, str]) -
         ):
             _unwrap(el)
 
+    # Remove unsubstituted Wikidot component placeholders.
+    for el in frag.iter():
+        if not isinstance(el.tag, str):
+            continue
+        if el.text and "{$" in el.text:
+            el.text = re.sub(r"\{\$[^}]*\}", "", el.text)
+        if el.tail and "{$" in el.tail:
+            el.tail = re.sub(r"\{\$[^}]*\}", "", el.tail)
+
     # Remove links whose fragment does not exist in this document.
     ids = {el.get("id") for el in frag.iter() if el.get("id")}
     for a in list(frag.iter("a")):
@@ -529,7 +538,7 @@ def entry_xhtml(page: dict, content: str, prev_page: dict | None, next_page: dic
 <header class="entry-head">
   <p class="kicker">{esc(" · ".join(bits))}</p>
   <h1>{esc(page['title'])}</h1>
-  <p class="entry-meta">{esc(page.get('updated', ''))} · {reading_time(page)} · {esc(', '.join(page.get('tags', [])[:8]))}</p>
+  <p class="entry-meta">{esc(page.get('updated', ''))} · {reading_time(page)} · {esc(', '.join([t for t in page.get('tags', []) if not t.startswith(("_", "sd-class-"))][:8]))}</p>
 </header>
 """
     lead_html = f'<p class="lead">{esc(lead)}</p>' if lead else ""

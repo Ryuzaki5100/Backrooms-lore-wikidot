@@ -8,7 +8,7 @@ rating: 11
 revision: 27
 updated: "08 Oct 2026 07:56"
 level_class: "Class 3"
-word_count: 314
+word_count: 311
 image: "media/level-c-148/Rock.png"
 aliases: ["Level C-148 - \"Dissolved in Water\"", "level-c-148"]
 ---
@@ -24,8 +24,8 @@ aliases: ["Level C-148 - \"Dissolved in Water\"", "level-c-148"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Environmental Hazards .
-> - Devoid of Entities .
+> - Environmental Hazards.
+> - Devoid of Entities.
 ![[media/level-c-148/Rock.png]]
 
 *A foothold.*

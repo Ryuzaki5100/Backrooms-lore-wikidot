@@ -8,7 +8,7 @@ rating: 44
 revision: 15
 updated: "26 Jun 2026 16:38"
 level_class: "Class 0"
-word_count: 1888
+word_count: 1885
 image: "media/level-290/multiplex.jpeg-medium.jpg"
 aliases: ["Level 290 - \"Multiplex\"", "level-290"]
 ---

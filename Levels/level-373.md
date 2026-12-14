@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "forested",
 rating: 20
 revision: 21
 updated: "02 Nov 2026 15:34"
-word_count: 1951
+word_count: 1948
 image: "media/fragment-adownhillman-0/20240801-093738.jpg"
 aliases: ["Level 373 - \"The Hazed River\"", "level-373"]
 ---
@@ -23,7 +23,7 @@ aliases: ["Level 373 - \"The Hazed River\"", "level-373"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Low Entity Count .
+> - Low Entity Count.
 ![[media/fragment-adownhillman-0/20240801-093738.jpg]]
 
 *First Image of level 373's river*

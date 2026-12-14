@@ -8,7 +8,7 @@ rating: 44
 revision: 30
 updated: "19 May 2026 17:38"
 level_class: "Class 0"
-word_count: 2959
+word_count: 2953
 image: "media/level-566/factory.png"
 aliases: ["Level 566 - \"Factory\"", "level-566"]
 ---

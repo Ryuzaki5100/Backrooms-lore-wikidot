@@ -8,7 +8,7 @@ rating: 121
 revision: 100
 updated: "07 Aug 2026 06:36"
 level_class: "Class 1"
-word_count: 3869
+word_count: 3866
 image: "media/level-6-1/vending_machine.png"
 aliases: ["Level 6.1 - \"The Snackrooms\"", "level-6-1"]
 ---

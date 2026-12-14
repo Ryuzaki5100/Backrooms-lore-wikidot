@@ -8,7 +8,7 @@ rating: 41
 revision: 80
 updated: "02 Nov 2026 15:18"
 level_class: "Class 5"
-word_count: 792
+word_count: 789
 image: "media/trimmed-level-4-4/level4-4.jpg"
 aliases: ["(TRIMMED) Level 4.4 - \"Crazed State\"", "trimmed:level-4-4"]
 ---
@@ -35,9 +35,9 @@ aliases: ["(TRIMMED) Level 4.4 - \"Crazed State\"", "trimmed:level-4-4"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5b**
 >
-> - Unsafe .
-> - Unsecure .
-> - Environmental Dangers .
+> - Unsafe.
+> - Unsecure.
+> - Environmental Dangers.
 ![[media/trimmed-level-4-4/level4-4.jpg]]
 
 *An interior room of Level 4.4.*

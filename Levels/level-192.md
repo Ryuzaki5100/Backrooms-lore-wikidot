@@ -8,7 +8,7 @@ rating: 42
 revision: 40
 updated: "18 Aug 2026 14:18"
 level_class: "Class Other"
-word_count: 842
+word_count: 839
 image: "media/level-192/face.jpg"
 aliases: ["Level 192 - \"Pareidolia\"", "level-192"]
 ---

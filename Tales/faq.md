@@ -6,7 +6,7 @@ type: "Tales"
 wiki_tags: ["guide"]
 revision: 21
 updated: "28 Sep 2026 23:25"
-word_count: 2404
+word_count: 2403
 aliases: ["FAQ", "faq"]
 ---
 
@@ -30,7 +30,7 @@ aliases: ["FAQ", "faq"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Basics to lore:  What are The Backrooms?  What is noclipping/no-clipping?  What are levels?  What are entities?  What are objects?  What are sub-sections, and why are some of them numbered?  When will you open Cluster 2?  Is there an exit to The Backrooms?  Real life  Where did The Backrooms originate from?  There are other Backrooms wikis online. What of them?  What external material can I use?  Is there a Backrooms video game?  I believe someone has broken the rules. What should I do?  Are The Backrooms real?  General misconceptions:  Is this site a database for an in-universe group?  Are components enforced, and can I make my own component?  Some pages don't coincide with each other. Why?  Can I edit an already existing article?  Writing and critique  How do I post an article on the site?  Where can I get a greenlight?  Why does my article take so long to get greenlit?  What tone should I strive for in my writing?  A page I liked/read before/see linked elsewhere was deleted. Why?  Is there a template for writing articles?  I have an idea, but I'm not so good at writing. Do I have any options?  Can I use someone else's onsite work in an article?  Is there anything I can't write?  Applying for positions  How can I apply to become a staff member?  How can I apply to become a greenlighter? |
+| Fold  Table of Contents  Basics to lore:  What are The Backrooms?  What is noclipping/no-clipping?  What are levels?  What are entities?  What are objects?  What are sub-sections, and why are some of them numbered?  When will you open Cluster 2?  Is there an exit to The Backrooms?  Real life  Where did The Backrooms originate from?  There are other Backrooms wikis online. What of them?  What external material can I use?  Is there a Backrooms video game?  I believe someone has broken the rules. What should I do?  Are The Backrooms real?  General misconceptions:  Is this site a database for an in-universe group?  Are components enforced, and can I make my own component?  Some pages don't coincide with each other. Why?  Can I edit an already existing article?  Writing and critique  How do I post an article on the site?  Where can I get a greenlight?  Why does my article take so long to get greenlit?  What tone should I strive for in my writing?  A page I liked/read before/see linked elsewhere was deleted. Why?  Is there a template for writing articles?  I have an idea, but I'm not so good at writing. Do I have any options?  Can I use someone else's onsite work in an article?  Is there anything I can't write?  Applying for positions  How can I apply to become a staff member?  How can I apply to become a greenlighter? |
 
 ## **Basics to lore:**
 

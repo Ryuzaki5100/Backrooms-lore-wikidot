@@ -8,7 +8,7 @@ rating: 46
 revision: 30
 updated: "07 Oct 2026 18:14"
 level_class: "Class Deadzone"
-word_count: 419
+word_count: 416
 aliases: ["Level 395 - \"Do you still remember?\"", "level-395"]
 ---
 

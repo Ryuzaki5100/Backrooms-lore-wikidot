@@ -8,7 +8,7 @@ rating: 58
 revision: 32
 updated: "02 Nov 2026 15:27"
 level_class: "Class 0"
-word_count: 1337
+word_count: 1334
 image: "media/level-714/graffiti.png"
 aliases: ["(TRIMMED) Level 714 - \"Future Funk Radio\"", "trimmed:level-714"]
 ---

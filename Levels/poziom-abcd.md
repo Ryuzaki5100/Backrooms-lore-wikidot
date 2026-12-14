@@ -8,7 +8,7 @@ rating: 10
 revision: 13
 updated: "02 Nov 2026 15:42"
 level_class: "Class Pending"
-word_count: 748
+word_count: 745
 aliases: ["Unnumbered Level PL - \"Level ABCD\"", "poziom-abcd"]
 ---
 

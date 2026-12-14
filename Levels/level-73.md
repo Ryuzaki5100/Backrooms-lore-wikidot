@@ -8,7 +8,7 @@ rating: 115
 revision: 38
 updated: "18 Aug 2026 11:58"
 level_class: "Class 5"
-word_count: 1962
+word_count: 1959
 image: "media/_external/i.postimg.cc/ebe38b9860-conancastle1.png"
 aliases: ["Level 73 - \"𝕿𝖍𝖊 𝕽𝖊𝖉𝖑𝖆𝖓𝖉𝖘\"", "level-73"]
 ---

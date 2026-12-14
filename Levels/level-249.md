@@ -65,7 +65,7 @@ The service draws to an end with the final words of each eulogy. There is no cal
 
 Of all the gravestones in the cemetery, only one is legible. The wanderer's name, date of birth, and status have been carefully carved onto it, with flowers placed at the foot of the gravestone. The space where the date of death should be is untouched. It is always absent, awaiting the true death of the wanderer. The open grave now has a coffin held above it, the wanderer’s coffin. The group huddles around. Each individual’s face dons a tearful expression, regardless of their relationship to the wanderer.
 
-![[media/gallery/2493|A foggy graveyard with a barely visible building in the background. This picture has a dark blue hue.]]
+![[media/gallery/2493.png|A foggy graveyard with a barely visible building in the background. This picture has a dark blue hue.]]
 
 *"The only grave I could understand was the one with my name on it."*
 

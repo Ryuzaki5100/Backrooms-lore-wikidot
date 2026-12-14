@@ -8,7 +8,7 @@ rating: 37
 revision: 32
 updated: "23 Nov 2025 02:39"
 level_class: "Class ?"
-word_count: 7688
+word_count: 7685
 image: "media/level-277/277-1.jpg"
 aliases: ["Level 277 - \"Securitus Site\"", "level-277"]
 ---

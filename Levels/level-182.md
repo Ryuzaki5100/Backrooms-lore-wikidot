@@ -8,7 +8,7 @@ rating: 62
 revision: 39
 updated: "17 Oct 2026 11:58"
 level_class: "Class 2"
-word_count: 3177
+word_count: 3174
 image: "media/level-182/NEWoutside.png"
 aliases: ["Level 182 - \"Aromatherapy\"", "level-182"]
 ---
@@ -215,7 +215,7 @@ The second variety of Mykitan Fungus is midnight blue and can be discovered in t
 >
 > ##### * Death (Rarely) by cardiac arrest
 
-![[media/start/182%20Red%20Mykitan%20Fungi]]
+![[media/start/182%20Red%20Mykitan%20Fungi.jpg]]
 
 *A picture was taken of a red Mykitan Fungus on an expedition through the Jungle Section.*
 

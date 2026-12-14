@@ -8,7 +8,7 @@ rating: 31
 revision: 39
 updated: "16 Jun 2026 06:04"
 level_class: "Class 4"
-word_count: 2875
+word_count: 2872
 image: "media/_external/upload.wikimedia.org/185622ceff-Pizza_35.jpg"
 aliases: ["(TRIMMED) Level 458 - \"Papa Pedro's Pizza Palace of Pleasantries\"", "trimmed:level-458"]
 ---

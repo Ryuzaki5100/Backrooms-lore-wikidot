@@ -8,7 +8,7 @@ rating: 31
 revision: 11
 updated: "26 Oct 2026 13:54"
 level_class: "Class 0"
-word_count: 1743
+word_count: 1739
 image: "media/level-911/cupbop.png"
 aliases: ["Level 911 - \"The Slynk\"", "level-911"]
 ---
@@ -124,7 +124,6 @@ Yet after looking to your side, and seeing her face, after all those years…
 You don't care.
 
 ![[media/level-911/graffiti.jpg|A picture of a bland brick wall, with the graffiti "Forget the dreppos / remember our love"]]
-
 
 <details>
 <summary>‡ Licensing / Citation</summary>

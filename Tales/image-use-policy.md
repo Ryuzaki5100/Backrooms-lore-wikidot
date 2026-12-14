@@ -6,7 +6,7 @@ type: "Tales"
 wiki_tags: ["guide"]
 revision: 36
 updated: "22 May 2025 02:28"
-word_count: 1419
+word_count: 1418
 aliases: ["Image Use Guide", "image-use-policy"]
 ---
 
@@ -18,7 +18,7 @@ aliases: ["Image Use Guide", "image-use-policy"]
 > **Tags:** `guide`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/image-use-policy)
 
-FoldUnfold
+Fold
 
 Table of Contents
 

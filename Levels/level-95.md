@@ -8,7 +8,7 @@ rating: 27
 revision: 21
 updated: "02 Dec 2026 04:35"
 level_class: "Class Other"
-word_count: 660
+word_count: 659
 image: "media/fileholder/domina.webp"
 aliases: ["Level 95 - \"Come, Sweet Agape\"", "level-95"]
 ---
@@ -22,10 +22,6 @@ aliases: ["Level 95 - \"Come, Sweet Agape\"", "level-95"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-95)
 
 > *Everything that rises must converge. (500 words.)*
-
-![[media/fileholder/domina.webp]]
-
-*Agape.*
 
 exotichive
 

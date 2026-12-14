@@ -8,7 +8,7 @@ rating: 40
 revision: 73
 updated: "08 Oct 2026 07:47"
 level_class: "Class 4"
-word_count: 1972
+word_count: 1969
 image: "media/level-910/Girl-medium.jpg"
 aliases: ["Level 910 - \"The End Of The F#c*ing World\"", "level-910"]
 ---

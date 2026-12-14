@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 5
 updated: "15 Mar 2025 05:50"
-word_count: 582
+word_count: 581
 image: "media/only-a-mirror-one/herne_sketch.png"
 aliases: ["Only A Mirror: Intro", "fragment:only-a-mirror-one-0"]
 ---
@@ -55,8 +55,6 @@ What the fuck am I going to do?
 
 
 ![[media/only-a-mirror-one/herne_sketch.png]]
-
-
 > [!quote] Excerpt
 > from: tsol.liamkcab.gtnb|4.dnammoc.eibbor#tsol.liamkcab.gtnb|4.dnammoc.eibbor
 > to: tsol.liamkcab.gtnb|rotanidrooc.mij#tsol.liamkcab.gtnb|rotanidrooc.mij

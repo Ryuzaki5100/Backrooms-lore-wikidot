@@ -6,7 +6,7 @@ type: "Levels"
 wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "comedy", "commercial", "level"]
 revision: 25
 updated: "02 Nov 2026 15:31"
-word_count: 949
+word_count: 948
 image: "media/level-408/info.jpg"
 aliases: ["Level 408 ⁠- \"The Info Room\"", "level-408"]
 ---

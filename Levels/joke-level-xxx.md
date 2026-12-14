@@ -8,7 +8,7 @@ rating: 95
 revision: 31
 updated: "02 Nov 2026 15:28"
 level_class: "Class 5"
-word_count: 592
+word_count: 589
 aliases: ["Joke Level XXX", "joke-level-xxx"]
 ---
 

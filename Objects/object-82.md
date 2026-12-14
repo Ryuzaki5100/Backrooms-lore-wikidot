@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "ariane-circle", "church-of-the-veil
 rating: 37
 revision: 32
 updated: "10 Oct 2026 04:19"
-word_count: 3085
+word_count: 3081
 image: "media/_external/upload.wikimedia.org/ce1dba7688-Quartz_Brésil.jpg"
 aliases: ["Object 82 - \"Sage Crystals\"", "object-82"]
 ---
@@ -68,8 +68,6 @@ UsefulnessDuration
 Exclusively at Level 8
 
 LocationIntensity
-
-
 
 ---
 
@@ -333,8 +331,6 @@ UsefulnessDuration
 Exclusively at Level 8
 
 LocationIntensity
-
-
 
 ---
 

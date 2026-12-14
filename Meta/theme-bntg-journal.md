@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox tag", "digital-theme", "theme"]
 rating: 31
 revision: 30
 updated: "02 Nov 2026 15:28"
-word_count: 5239
+word_count: 4761
 image: "media/cakelord114514-theme/the-ads-actual.png"
 aliases: ["BNTG Journal", "theme:bntg-journal"]
 ---
@@ -16,7 +16,7 @@ aliases: ["BNTG Journal", "theme:bntg-journal"]
 
 > [!abstract] BNTG Journal
 > **Type:** Meta · **Rating:** +31
-> Updated 02 Nov 2026 · rev 30 · 24 min read
+> Updated 02 Nov 2026 · rev 30 · 22 min read
 > **Tags:** `digital-theme` · `theme`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/theme:bntg-journal)
 
@@ -407,7 +407,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 
@@ -1504,244 +1503,11 @@ form#edit-page-form .wd-editor-toolbar-panel, form#edit-post-form .wd-editor-too
 
 </details>
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-page 1 of 212next »
-
-Fold
-
-Greetings from Cakelord114514
-
-[cakelord114514](https://www.wikidot.com/user:info/cakelord114514) 09 Jan 2024 20:36
-
-hello EN wiki! i am Cakelord114514 from CN wiki, first of all, thanks for [MyrandFox](http://www.wikidot.com/user:info/myrandfox) techlighting my theme.
-
-for those in Forum and not in Discord, i might seems to be unfamiliar, because i wasn't a site member until now, so, this is my greetings towards ya.
-
-once again, Hello EN.
-
-**Reply**
-Options
-
-Unfold
-Greetings from Cakelord114514 by [cakelord114514](https://www.wikidot.com/user:info/cakelord114514), 09 Jan 2024 20:36
-
-Fold
-
-Nice CN ad you got there buddy
-
-[Praetor3005](https://www.wikidot.com/user:info/praetor3005) 09 Jan 2024 20:43
-
-Very unique theme! It's great to see some diversity.
-
-**Reply**
-Options
-
-Unfold
-Nice CN ad you got there buddy by [Praetor3005](https://www.wikidot.com/user:info/praetor3005), 09 Jan 2024 20:43
-
-Fold
-
-Re: Greetings from Cakelord114514
-
-[cakelord114514](https://www.wikidot.com/user:info/cakelord114514) 10 Jan 2024 07:27
-
-I'd like to see some feedback and bug report so i can fix them real quick.
-
-**Reply**
-Options
-
-Unfold
-Re: Greetings from Cakelord114514 by [cakelord114514](https://www.wikidot.com/user:info/cakelord114514), 10 Jan 2024 07:27
-
-Fold
-
-[Awkey](https://www.wikidot.com/user:info/awkey) 09 Jan 2024 20:40
-
-E
-
-**Reply**
-Options
-
-Unfold
- by [Awkey](https://www.wikidot.com/user:info/awkey), 09 Jan 2024 20:40
-
-Fold
-
-[CamaradeAlbabar](https://www.wikidot.com/user:info/camaradealbabar) 09 Jan 2024 20:43
-
-E
-
-**Reply**
-Options
-
-Unfold
- by [CamaradeAlbabar](https://www.wikidot.com/user:info/camaradealbabar), 09 Jan 2024 20:43
-
-Fold
-
-[Univ - Wise Explorer](https://www.wikidot.com/user:info/univ-wise-explorer) 09 Jan 2024 20:43
-
-E
-
----
-
-- Univ
-
-**Reply**
-Options
-
-Unfold
- by [Univ - Wise Explorer](https://www.wikidot.com/user:info/univ-wise-explorer), 09 Jan 2024 20:43
-
-Fold
-
-[Error012](https://www.wikidot.com/user:info/error012) 19 Sep 2024 22:25
-
-E
-
-**Reply**
-Options
-
-Unfold
- by [Error012](https://www.wikidot.com/user:info/error012), 19 Sep 2024 22:25
-
-Fold
-
-Yooooo
-
-[Guy777](https://www.wikidot.com/user:info/guy777) 09 Jan 2024 20:41
-
-I'm here lol
-
-**Reply**
-Options
-
-Unfold
-Yooooo by [Guy777](https://www.wikidot.com/user:info/guy777), 09 Jan 2024 20:41
-
-Fold
-
-+1
-
-[Univ - Wise Explorer](https://www.wikidot.com/user:info/univ-wise-explorer) 09 Jan 2024 20:42
-
-This theme is extremely unique and very classy. I like it!
-
----
-
-- Univ
-
-**Reply**
-Options
-
-Unfold
-+1 by [Univ - Wise Explorer](https://www.wikidot.com/user:info/univ-wise-explorer), 09 Jan 2024 20:42
-
-Fold
-
-[Nikuchan](https://www.wikidot.com/user:info/nikuchan) 09 Jan 2024 20:42
-
-Niku post weeee
-
-**Reply**
-Options
-
-Unfold
- by [Nikuchan](https://www.wikidot.com/user:info/nikuchan), 09 Jan 2024 20:42
-
-Fold
-
-wot
-
-[Iamalemon](https://www.wikidot.com/user:info/iamalemon) 09 Jan 2024 20:44
-
-wha
-
----
-
-I exist for the sole purpose of writing this
-
-**Reply**
-Options
-
-Unfold
-wot by [Iamalemon](https://www.wikidot.com/user:info/iamalemon), 09 Jan 2024 20:44
-
-Fold
-
-ok
-
-[Anime_Roar](https://www.wikidot.com/user:info/anime-roar) 09 Jan 2024 20:55
-
-ok
-
-**Reply**
-Options
-
-Unfold
-ok by [Anime_Roar](https://www.wikidot.com/user:info/anime-roar), 09 Jan 2024 20:55
-
-Fold
-
-Nice
-
-[DivineAtlas](https://www.wikidot.com/user:info/divineatlas) 09 Jan 2024 21:00
-
-This theme is really clean
-
-**Reply**
-Options
-
-Unfold
-Nice by [DivineAtlas](https://www.wikidot.com/user:info/divineatlas), 09 Jan 2024 21:00
-
-Fold
-
-woah
-
-[DrBobtail](https://www.wikidot.com/user:info/drbobtail) 09 Jan 2024 22:12
-
-the comments embedded into the page is really cool
-really good stuff cakelord
-
-Last edited on 09 Jan 2024 22:12
-by [DrBobtail](https://www.wikidot.com/user:info/drbobtail)
-Show more
-
-**Reply**
-Options
-
-Unfold
-woah by [DrBobtail](https://www.wikidot.com/user:info/drbobtail), 09 Jan 2024 22:12
-
-Fold
-
-Woah! I love this
-
-[BlueSignet](https://www.wikidot.com/user:info/bluesignet) 09 Jan 2024 23:32
-
-:D
-
-Also glad you're finally a site member after lurking in the Discord. :3
-
-**Reply**
-Options
-
-Unfold
-Woah! I love this by [BlueSignet](https://www.wikidot.com/user:info/bluesignet), 09 Jan 2024 23:32
-
-page 1 of 212next »
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 ### Footnotes
 

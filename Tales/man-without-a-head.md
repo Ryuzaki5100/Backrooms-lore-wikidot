@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "comedy", "person-of-interest", "surrealism", "the-re
 rating: 20
 revision: 18
 updated: "21 Nov 2026 03:20"
-word_count: 4708
+word_count: 4707
 image: "media/man-without-a-head/man_without_a_head.jpg"
 aliases: ["POI - Man Without A Head (Death And...)", "man-without-a-head"]
 ---
@@ -148,7 +148,6 @@ aliases: ["POI - Man Without A Head (Death And...)", "man-without-a-head"]
 > ---
 >
 > ![[media/man-without-a-head/man_without_a_head.jpg|Man without a head.]]
->
 >
 > One day, a man without a head woke up. Well. Let's be honest with ourselves here: "man" is not a strictly accurate term. More like "man-shaped thing." And neither is "without a head." It would be more correct to state: "without a *human* head." The writhing mass of beaks and feathers, a ratking of doves, served as a head well enough. Strange bird eyes and strange bird ears atop twitching bird necks, not well controlled, heard enough and saw enough, and with a number of bird faces facing every which way, it was bound that one eye or two would be looking the desired direction most of the time. And although conversation is sometimes hard to hear over the squawking, it got easier with practice. His talking did not require such grotesquity. To inhabit the symbolic role of "Manager," one must be capable of speech, so, it seems, the universe had allowed such interlocution via paranatural means.
 >

@@ -8,8 +8,8 @@ rating: 10
 revision: 16
 updated: "21 Oct 2025 16:17"
 level_class: "Class 1"
-word_count: 942
-image: "media/light-nate-6/Stary obraz"
+word_count: 939
+image: "media/light-nate-6/Stary obraz.png"
 aliases: ["Unnumbered Level PL - \"Post Office\"", "poczta"]
 ---
 
@@ -24,9 +24,9 @@ aliases: ["Unnumbered Level PL - \"Post Office\"", "poczta"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Secure .
-> - No dangerous beings .![[media/light-nate-6/Stary%20obraz]]
+> - Safe.
+> - Secure.
+> - No dangerous beings.![[media/light-nate-6/Stary%20obraz.png]]
 
 *Photo taken by an old camera of the "Post Office" .*
 
@@ -55,7 +55,7 @@ Faceling will take a box, display case, etc., that you give it and use its devic
 
 ---
 
-![[media/light-nate-6/Pok%C3%B3j%201|Pok%C3%B3j%201]]
+![[media/light-nate-6/Pok%C3%B3j%201.png|Pok%C3%B3j%201]]
 
 ---
 
@@ -156,7 +156,7 @@ Cite this page as:
 > **Name:IMG.2**
 > **Author:sludgegulper**
 > **License:CC BY-SA 2.0**
-> **Source Link:[http://backrooms-sandbox-2.wikidot.com/local--files/light-nate-6/Stary%20obraz](media/light-nate-6/Stary%20obraz)
+> **Source Link:[http://backrooms-sandbox-2.wikidot.com/local--files/light-nate-6/Stary%20obraz](media/light-nate-6/Stary%20obraz.png)
 
 > **Name:obrazek2**
 > **Author:Light_Nate**
@@ -166,7 +166,7 @@ Cite this page as:
 > **Name:obrazek1**
 > **Author:Light_Nate**
 > **License:CC BY-SA 3.0**
-> **Source Link:[http://backrooms-sandbox-2.wikidot.com/local--files/light-nate-6/Pok%C3%B3j%201](media/light-nate-6/Pok%C3%B3j%201)
+> **Source Link:[http://backrooms-sandbox-2.wikidot.com/local--files/light-nate-6/Pok%C3%B3j%201](media/light-nate-6/Pok%C3%B3j%201.png)
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

@@ -7,8 +7,8 @@ wiki_tags: ["_cc", "_licensebox", "bittersweet", "fantasy", "level-78", "surreal
 rating: 22
 revision: 18
 updated: "25 Oct 2026 09:10"
-word_count: 1087
-image: "media/scp-anthology-2025/pillars.jpg"
+word_count: 1086
+image: "media/_external/en.wikipedia.org/1137591d44-File-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg"
 aliases: ["The Love That Moved the Sun", "the-love-that-moved-the-sun"]
 ---
 
@@ -21,10 +21,6 @@ aliases: ["The Love That Moved the Sun", "the-love-that-moved-the-sun"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/the-love-that-moved-the-sun)
 
 > *The sun shone, having no alternative, on the nothing new. (923 words.)*
-
-![[media/scp-anthology-2025/pillars.jpg]]
-
-*Paradiso.*
 
 exotichive
 

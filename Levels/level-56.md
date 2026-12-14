@@ -8,7 +8,7 @@ rating: 52
 revision: 25
 updated: "25 May 2026 05:38"
 level_class: "Class Other"
-word_count: 2208
+word_count: 2205
 image: "media/_external/live.staticflickr.com/951ed96b5a-10856649976_4ce22d286f_b.jpg"
 aliases: ["Level 56 - \"Frostbite\"", "level-56"]
 ---
@@ -37,9 +37,9 @@ aliases: ["Level 56 - \"Frostbite\"", "level-56"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5e**
 >
-> - Unsafe, Entity Adaptation .
-> - Unsecure .
-> - Climate Hazard, Medium Entity Count .
+> - Unsafe, Entity Adaptation.
+> - Unsecure.
+> - Climate Hazard, Medium Entity Count.
 ![[media/_external/live.staticflickr.com/951ed96b5a-10856649976_4ce22d286f_b.jpg]]
 
 *One of many pictures taken within Level 56 .*

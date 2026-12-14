@@ -8,7 +8,7 @@ rating: 15
 revision: 33
 updated: "02 Nov 2026 20:54"
 level_class: "Class Other"
-word_count: 987
+word_count: 984
 image: "media/level-229/insideHouse.jpg"
 aliases: ["Level 229 - \"Sands of Time\"", "level-229"]
 ---

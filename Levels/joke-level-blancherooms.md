@@ -8,7 +8,7 @@ rating: 47
 revision: 15
 updated: "29 Sep 2025 23:16"
 level_class: "Class 1"
-word_count: 1943
+word_count: 1940
 image: "media/joke-level-blancherooms/cygnuts.jpg"
 aliases: ["Joke Level The Blancherooms", "joke-level-blancherooms"]
 ---
@@ -24,8 +24,8 @@ aliases: ["Joke Level The Blancherooms", "joke-level-blancherooms"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Unstable Topology .
-> - Non-Hostile Entities .
+> - Unstable Topology.
+> - Non-Hostile Entities.
 
 ![[media/joke-level-blancherooms/cygnuts.jpg]]
 

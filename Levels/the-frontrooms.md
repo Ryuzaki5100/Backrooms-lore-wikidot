@@ -8,7 +8,7 @@ rating: 214
 revision: 34
 updated: "15 Aug 2026 16:03"
 level_class: "Class 0"
-word_count: 900
+word_count: 897
 image: "media/the-frontrooms/city.jpg"
 aliases: ["Unnumbered Level - \"The Frontrooms\"", "the-frontrooms"]
 ---

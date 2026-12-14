@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 10
 updated: "16 Aug 2026 11:11"
-word_count: 1421
+word_count: 1418
 image: "media/level-0-7/Basement.jpg"
 aliases: ["Level 0.7 - \"The Reminiscence District\"", "fragment:level-0-7-0"]
 ---

@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 0
 revision: 68
 updated: "02 Nov 2026 20:31"
-word_count: 4277
+word_count: 4271
 image: "media/_external/live.staticflickr.com/bf64b667e2-53874632615_04210dd3ce_b.jpg"
 aliases: ["Mount Seela", "fragment:level-770-1"]
 ---
@@ -39,9 +39,9 @@ Paradise 770: "Mount Seela"
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Sacred Land .
-> - Sacred Entities .
-> - Sacred Nature .
+> - Sacred Land.
+> - Sacred Entities.
+> - Sacred Nature.
 
 ## The Ascent
 
@@ -563,9 +563,9 @@ Falling in the pit in the sacred chamber will lead you to ***the other side***.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Eternal Punishment .
-> - Demonic Entities .
-> - Hellscape .
+> - Eternal Punishment.
+> - Demonic Entities.
+> - Hellscape.
 
 [Embedded media](https://backrooms-wiki.wikidot.com/fragment:level-770-1/html/318302d4736cee4f72af47a5f827bb9851eac6d8-16126820971449257452)
 

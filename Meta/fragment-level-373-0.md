@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 18
 updated: "02 Nov 2026 15:36"
-word_count: 1817
+word_count: 1814
 image: "media/fragment-adownhillman-0/20240801-093738.jpg"
 aliases: ["Level 373", "fragment:level-373-0"]
 ---
@@ -22,7 +22,7 @@ aliases: ["Level 373", "fragment:level-373-0"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Low Entity Count .
+> - Low Entity Count.
 ![[media/fragment-adownhillman-0/20240801-093738.jpg]]
 
 *First Image of level 373's river*

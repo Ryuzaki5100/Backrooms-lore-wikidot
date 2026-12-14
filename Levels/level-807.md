@@ -8,7 +8,7 @@ rating: 28
 revision: 30
 updated: "10 Oct 2026 04:21"
 level_class: "Class 3"
-word_count: 1241
+word_count: 1238
 image: "media/fragment-collab-pogsitive-0/799px-R'as_Al-matn_pine_forest-Lebanon.jpg"
 aliases: ["Level 807 - \"Polluted Wasteland\"", "level-807"]
 ---

@@ -8,7 +8,7 @@ rating: 20
 revision: 63
 updated: "04 Apr 2026 17:05"
 level_class: "Class 4"
-word_count: 1941
+word_count: 1938
 image: "media/archived-level-321/paintroom-medium.jpg"
 aliases: ["(ARCHIVED) Level 321 - \"Infinite Art Studio\"", "archived:level-321"]
 ---

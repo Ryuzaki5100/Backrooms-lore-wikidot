@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 9
 updated: "25 Jul 2026 17:24"
-word_count: 2251
+word_count: 2249
 image: "media/niveau-17-fr/clinical-corridor-cropped.png"
 aliases: ["Level 248 (Prologue)", "fragment:level-248-0"]
 ---
@@ -135,7 +135,6 @@ Yes… Sir…
 
 ![[media/niveau-17-fr/clinical-corridor.jpg|A hotel corridor with white walls, grey carpet, and some doors on the sides.]]
 
-
 It had been barely ten minutes since he entered the pristine white-grey corridors of PA52, but Rey was already dragging his feet, displaying obvious bad faith. He knew this place all too well already, and if there was something the previous two days of explorations told him, it was that this new mission would be purely useless.
 
 > PA52 is a sprawling, endless complex of white and grey hotel corridors, its monotony sometimes broken by the occasional brown wooden door, although these cannot be opened by any mean.
@@ -152,7 +151,6 @@ Rey knew about these lifts far too well already. Pushing a random button, the te
 With a faint bell sound, the metallic cage stopped its course, finally opening its doors. To Rey's surprise, however, the corridor in front of him looked… Different. Eroded hall colors and weak light panels replaced the pristine corridors he left just a minute ago.
 
 ![[media/niveau-17-fr/decrepit-corridor.jpg|A decrepit corridor with concrete floor and brown walls.]]
-
 
 [[phenomene-2-fr|Numberation]] confirmed it was still the same level, yet the change in aesthetics wasn't something he witnessed last time. Rey rolled his eyes, already thinking of the irritating smirk "His Honor" would display, all too happy about showing the operative how wrong his assurance was. Yet, all he could do was write it down. At least it wasn't that big of a deal.
 

@@ -8,7 +8,7 @@ rating: 20
 revision: 11
 updated: "07 Oct 2026 18:13"
 level_class: "Class Habitable"
-word_count: 679
+word_count: 676
 image: "media/drjtclevel-375/Potato_field_in_Ghughu-danga,Dinajpur.jpg"
 aliases: ["Level 375 - \"The Potato Fields\"", "level-375"]
 ---

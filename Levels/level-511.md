@@ -8,7 +8,7 @@ rating: 32
 revision: 35
 updated: "15 Jun 2026 04:42"
 level_class: "Class 5"
-word_count: 1697
+word_count: 1694
 image: "media/_external/upload.wikimedia.org/c8d946f254-Corridor_on_the_second_level_-_NÄL_hospital_3.jpg"
 aliases: ["Level 511 - \"Epidemic Epicentre\"", "level-511"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 511 - \"Epidemic Epicentre\"", "level-511"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Constant Potential Threat .
+> - Constant Potential Threat.
 
 ## **Description**
 

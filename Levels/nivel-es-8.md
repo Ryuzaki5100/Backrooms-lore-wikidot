@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "commercial", "es", "level", "transl
 rating: 14
 revision: 21
 updated: "08 Oct 2026 08:31"
-word_count: 523
+word_count: 520
 image: "media/nivel-es-8/Restaurant.jpg"
 aliases: ["Level ES-8 - \"A Dinner At Night\"", "nivel-es-8"]
 ---

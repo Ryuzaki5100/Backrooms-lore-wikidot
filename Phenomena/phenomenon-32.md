@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "blue-channel", "environ
 rating: 42
 revision: 16
 updated: "19 May 2026 16:02"
-word_count: 2167
+word_count: 2164
 aliases: ["Phenomenon 32 - \"Level Velocity\"", "phenomenon-32"]
 ---
 
@@ -21,7 +21,7 @@ aliases: ["Phenomenon 32 - \"Level Velocity\"", "phenomenon-32"]
 
 > *Phenomenon 32, aka "Level Velocity", is the continuous level movements in The Blue Channel, and their resultant physical changes. While usually subtle, it could cause major damage.*
 
-FoldUnfold
+Fold
 
 Table of Contents
 
@@ -58,8 +58,6 @@ Non-Stopping
 
 
 Variable Intensity
-
-
 
 
 ## Description:

@@ -8,7 +8,7 @@ rating: 37
 revision: 23
 updated: "15 May 2026 12:25"
 level_class: "Class Deadzone"
-word_count: 1319
+word_count: 1316
 image: "media/_external/upload.wikimedia.org/50d3d7d8be-Former_Commonwealth_Railways_employee_houses_at_Loongana,_on_the_Trans-Australian_Railway,_2006.jpg"
 aliases: ["Level 237 - \"The Company Town\"", "level-237"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 237 - \"The Company Town\"", "level-237"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Potential for Emotional Damage .
+> - Potential for Emotional Damage.
 ![[media/_external/upload.wikimedia.org/50d3d7d8be-Former_Commonwealth_Railways_employee_houses_at_Loongana,_on_the_Trans-Australian_Railway,_2006.jpg]]
 
 *Some of the weatherboard housing in Campbellville.*

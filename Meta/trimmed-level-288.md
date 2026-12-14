@@ -8,7 +8,7 @@ rating: 16
 revision: 51
 updated: "22 May 2026 14:27"
 level_class: "Class ?"
-word_count: 824
+word_count: 821
 image: "media/gallery/Well2.jpg"
 aliases: ["(TRIMMED) Level 288 - \"The Well\"", "trimmed:level-288"]
 ---

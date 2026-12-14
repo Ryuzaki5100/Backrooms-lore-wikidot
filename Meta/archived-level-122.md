@@ -8,7 +8,7 @@ rating: 35
 revision: 195
 updated: "16 Jul 2026 16:05"
 level_class: "Class Pending"
-word_count: 1712
+word_count: 1709
 image: "media/level-122/122purple.jpg"
 aliases: ["(ARCHIVED) Level 122 - \"Janitor's Lit Up Mall\"", "archived:level-122"]
 ---

@@ -8,7 +8,7 @@ rating: 44
 revision: 24
 updated: "10 Oct 2026 04:29"
 level_class: "Class Variable"
-word_count: 4229
+word_count: 4214
 image: "media/fragment-level-772-0/lamp.png"
 aliases: ["Level 772 - \"Origins\"", "level-772"]
 ---
@@ -37,9 +37,9 @@ Paradise 772: "Origins"
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Variable**
 >
-> - Infohazardous Properties .
-> - Extremly Unstable .
-> - Sudden Changes in Environment .
+> - Infohazardous Properties.
+> - Extremly Unstable.
+> - Sudden Changes in Environment.
 
 It is highly likely that Paradise 772 possesses some kind of infohazardous[^1] properties, as I fail to recall certain memories and information regarding the level. In fact, when I was writing this article, certain memories seemed obvious to me, but they were all erased just as I was about to write the information, leaving me empty-headed, immobilized in front of my keyboard, knowing while not knowing what to say; as if some kind of phenomenon had erased or altered my thoughts at the last moment. And this effect seems to grow stronger the deeper I go into my memories of Paradise 772. What's more, when I tried to persist, I almost ended up hurting myself, so there's no point in trying to overcome this effect, it's not worth it.
 
@@ -328,9 +328,9 @@ Submerge in the Ocean of Grief of Paradise 772.
   > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: pending**
 >
-> - ??? .
-> - ??? .
-> - ??? .
+> - ???.
+> - ???.
+> - ???.
 
   ## Description
 

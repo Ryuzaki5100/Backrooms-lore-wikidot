@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 12
 updated: "02 Nov 2026 15:43"
-word_count: 384
+word_count: 381
 image: "media/fragment-collab-pogsitive-3/Tree_Stumps_-_geograph.org.uk_-_5575384.jpg"
 aliases: ["Destruction Section", "fragment:level-807-3"]
 ---

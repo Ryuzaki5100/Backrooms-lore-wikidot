@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "_metatag", "_non-cc-pixabay", "_title", "contest-win
 rating: 108
 revision: 107
 updated: "26 Nov 2026 23:13"
-word_count: 1616
+word_count: 1614
 image: "media/phenomenon-7/level283.jpg"
 aliases: ["Phenomenon 7 - \"Liminal Echo\"", "phenomenon-7"]
 ---
@@ -44,8 +44,6 @@ Variable
 
 
 Random
-
-
 
 
 #### Description:

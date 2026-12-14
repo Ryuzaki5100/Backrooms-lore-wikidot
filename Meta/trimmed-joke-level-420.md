@@ -8,7 +8,7 @@ rating: 60
 revision: 62
 updated: "07 Aug 2026 06:41"
 level_class: "Class 5"
-word_count: 999
+word_count: 996
 aliases: ["(TRIMMED) Joke Level 420", "trimmed:joke-level-420"]
 ---
 

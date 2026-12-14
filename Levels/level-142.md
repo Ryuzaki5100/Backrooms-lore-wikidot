@@ -8,7 +8,7 @@ rating: 81
 revision: 23
 updated: "20 Aug 2026 22:25"
 level_class: "Class 0"
-word_count: 705
+word_count: 702
 image: "media/fragment-level-142-0/142-swings.jpg"
 aliases: ["Level 142 - \"Earth Earthjump Studios™\"", "level-142"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 142 - \"Earth Earthjump Studios™\"", "level-142"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Earth**
 >
-> - Welcome .
-> - Home .
-> - Dear .
+> - Welcome.
+> - Home.
+> - Dear.
 ![[media/fragment-level-142-0/142-swings.jpg]]
 
 *One last swing before you forget this place forever.*

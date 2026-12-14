@@ -8,7 +8,7 @@ rating: 28
 revision: 21
 updated: "26 Jul 2026 13:01"
 level_class: "Class Other"
-word_count: 987
+word_count: 984
 image: "media/samedo07-2/Boom Town.jpg"
 aliases: ["Level 325 - \"Boom Town\"", "level-325"]
 ---
@@ -28,9 +28,9 @@ aliases: ["Level 325 - \"Boom Town\"", "level-325"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3e**
 >
-> - Unsafe .
-> - Unsecure .
-> - Non-Entity Hazards .
+> - Unsafe.
+> - Unsecure.
+> - Non-Entity Hazards.
 
 ---
 

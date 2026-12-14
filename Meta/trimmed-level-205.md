@@ -8,7 +8,7 @@ rating: 13
 revision: 49
 updated: "22 May 2026 14:26"
 level_class: "Class 1"
-word_count: 823
+word_count: 820
 image: "media/level-205/Level-205.jpg"
 aliases: ["(TRIMMED) Level 205", "trimmed:level-205"]
 ---

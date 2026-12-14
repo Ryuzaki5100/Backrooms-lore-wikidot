@@ -8,7 +8,7 @@ rating: 21
 revision: 56
 updated: "12 Jul 2026 15:59"
 level_class: "Class ?"
-word_count: 598
+word_count: 595
 image: "media/level-243/·-·.jpg"
 aliases: ["Level 243 - \"Nothing At All\"", "level-243"]
 ---

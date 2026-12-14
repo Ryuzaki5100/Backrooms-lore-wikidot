@@ -8,7 +8,7 @@ rating: 7
 revision: 15
 updated: "02 Nov 2026 15:40"
 level_class: "Class ?"
-word_count: 751
+word_count: 748
 image: "media/new-img/Level 913.jpg"
 aliases: ["Level 913 - \"The Endless White\"", "level-913"]
 ---

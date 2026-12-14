@@ -8,7 +8,7 @@ rating: 52
 revision: 13
 updated: "10 Oct 2026 04:36"
 level_class: "Class Other"
-word_count: 3065
+word_count: 3059
 image: "media/color-terminal/Terminal Entrance.jpg"
 aliases: ["Level 903.1 - \"Tunnel Vision\"", "level-903-1"]
 ---
@@ -26,7 +26,6 @@ aliases: ["Level 903.1 - \"Tunnel Vision\"", "level-903-1"]
 
 
 ![[media/color-terminal/Terminal%20Entrance.jpg|A bright sky bluelit tubelike tunnel with escalators surrounded by unknown people around]]
-
 
 You seem to be lost in the metro, but don't worry, you can always come back to where you came from. The exit is right behind you after all. I would know; there's no other logical conclusion.
 
@@ -59,7 +58,6 @@ If it helps, I'm here.
 
 
 ![[media/color-terminal/Panelv2%201.png|A Train map showing all of the levels and the 5 main color lines Blue, Teal, Purple, Yellow and Orange. But there seems to be a white line that is disconected from the rest.]]
-
 
 | Lines | Stops |
 | --- | --- |
@@ -258,7 +256,6 @@ I'm keeping it a surprise for now. Unless… you remember what else was on the i
 
 ![[media/color-terminal/panelv2%202.png|A twist version of the train map, all 5 lines eventually converges into the white line, starting the convergence]]
 
-
 Guess there's no hiding it now.
 
 
@@ -284,9 +281,9 @@ Guess there's no hiding it now.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Convergence**
 >
-> - All Colors Converge To White .
-> - Our Love Turns Into One .
-> - Buried Together, Forever .
+> - All Colors Converge To White.
+> - Our Love Turns Into One.
+> - Buried Together, Forever.
 
 ---
 

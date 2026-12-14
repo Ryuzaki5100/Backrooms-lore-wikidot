@@ -8,7 +8,7 @@ rating: 45
 revision: 19
 updated: "02 Jun 2026 16:55"
 level_class: "Class 1"
-word_count: 2278
+word_count: 2275
 image: "media/level-167/baseball.jpg"
 aliases: ["Level 167 - \"America's Favorite Pastime\"", "level-167"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 167 - \"America's Favorite Pastime\"", "level-167"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Unfriendly Human Communities .
+> - Unfriendly Human Communities.
 ![[media/level-167/baseball.jpg]]
 
 *The stadium at the center of Level 167, taken during a game.*

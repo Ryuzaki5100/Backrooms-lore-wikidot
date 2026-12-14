@@ -38,7 +38,7 @@ I went out to sea one day with every member of my crew. We hadn't earned enough 
 
 ---
 
-![[media/light-nate-2/Stilt%20Houses%202.0]]
+![[media/light-nate-2/Stilt%20Houses%202.png]]
 
 *Stilt houses usually differ from each other, but there are anomalies such as the one shown in the photo where several dozen identical structures appeared next to each other.*
 
@@ -65,7 +65,7 @@ We came to understand that we were in a strange, unknown, and unexplainable plac
 <details>
 <summary>Stilt Villages and Houses</summary>
 
-![[media/light-nate-2/Stilt%20house%203.0]]
+![[media/light-nate-2/Stilt%20house%203.png]]
 
 *Large house on stilts found at sea by wanderers.*
 
@@ -89,7 +89,7 @@ At some point, for reasons unknown to us, the ground had subsided throughout the
 <details>
 <summary>Grand Colony</summary>
 
-![[media/light-nate-2/Stilt%20Houses%204.0]]
+![[media/light-nate-2/Stilt%20Houses%204.png]]
 
 *What a beautiful village.*
 
@@ -237,12 +237,12 @@ Cite this page as:
 > **Name:Impaled 2.0**
 > **Author:Light_Nate**
 > **License:CC BY-SA 3.0**
-> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/light-nate-2/Stilt%20house%203.0](media/light-nate-2/Stilt%20house%203.0)
+> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/light-nate-2/Stilt%20house%203.0](media/light-nate-2/Stilt%20house%203.png)
 
 > **Name:Impaled 3.0**
 > **Author:Light_Nate**
 > **License:CC BY-SA 3.0**
-> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/light-nate-2/Stilt%20Houses%202.0](media/light-nate-2/Stilt%20Houses%202.0)
+> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/light-nate-2/Stilt%20Houses%202.0](media/light-nate-2/Stilt%20Houses%202.png)
 
 > **Name:Impaled 4.0**
 > **Author:Light_Nate**

@@ -8,7 +8,7 @@ rating: 44
 revision: 36
 updated: "15 May 2026 11:33"
 level_class: "Class 4"
-word_count: 1032
+word_count: 1029
 image: "media/level-850/minus10.jpg"
 aliases: ["Level 850 - \"Interconnected Playgrounds\"", "level-850"]
 ---

@@ -8,7 +8,7 @@ rating: 28
 revision: 26
 updated: "02 Nov 2026 15:30"
 level_class: "Class Other"
-word_count: 1007
+word_count: 1004
 image: "media/the-profane-burial-site/burial%20site-medium.jpg"
 aliases: ["The Profane Burial Site", "the-profane-burial-site"]
 ---
@@ -24,9 +24,9 @@ aliases: ["The Profane Burial Site", "the-profane-burial-site"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Peccatum**
 >
-> - Profane .
-> - Major Danger .
-> - Abundance of Creatures .
+> - Profane.
+> - Major Danger.
+> - Abundance of Creatures.
 
 ## Description
 

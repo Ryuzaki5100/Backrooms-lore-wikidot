@@ -7,7 +7,7 @@ wiki_tags: ["digital-theme", "goi-theme", "theme"]
 rating: 16
 revision: 4
 updated: "16 Jul 2026 00:14"
-word_count: 1955
+word_count: 1954
 image: "media/level-0/cc_lvl0.jpg"
 aliases: ["Lost Documentation", "theme:lost-documentation"]
 ---
@@ -22,7 +22,7 @@ aliases: ["Lost Documentation", "theme:lost-documentation"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Examples  First Title  Second Title  Third Title  Fourth Title  Fifth Title  Sixth Title  Some  Example Headers  To make  The  Table of Contents  On the side of the top header panel thing  Make sense  Yeah! |
+| Fold  Table of Contents  Examples  First Title  Second Title  Third Title  Fourth Title  Fifth Title  Sixth Title  Some  Example Headers  To make  The  Table of Contents  On the side of the top header panel thing  Make sense  Yeah! |
 
 This theme was created by [scutoid studios](https://www.wikidot.com/user:info/scutoid-studios). It is based on the Black Highlighter theme by [Woedenaz](https://www.wikidot.com/user:info/woedenaz) and [Croquembouche](https://www.wikidot.com/user:info/croquembouche)[^1], licensed under [CC-BY-SA-3.0](http://creativecommons.org/licenses/by-sa/3.0/).
 

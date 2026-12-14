@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 0
 revision: 6
 updated: "02 Nov 2026 15:51"
-word_count: 1021
+word_count: 1017
 image: "media/object-94/draw-back-demo.png"
 aliases: ["Lost Media", "fragment:object-94-7"]
 ---

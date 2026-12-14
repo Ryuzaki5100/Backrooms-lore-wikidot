@@ -8,7 +8,7 @@ rating: 30
 revision: 40
 updated: "17 Feb 2026 23:53"
 level_class: "Class 3"
-word_count: 3528
+word_count: 3527
 image: "media/vitrum-madness/level13-1.png"
 aliases: ["Level 313 - \"Vitrum Madness\"", "level-313"]
 ---
@@ -91,7 +91,6 @@ Abstrusity―a component far too familiar within the minds of explorers―is the
 The greenhouse is amongst one of the Backrooms' physical embodiments; it is connected with other physical embodiments, either physically or emotionally linked within memories. In a physical sense, the greenhouse can be said to be connected with others: the madness of mono-yellow of [[level-0|the Lobby]]; the shadowy realm of the [[level-6|Concrete Halls]]; and the ceramic corridors and calming nature of [[level-37|the Poolrooms]]. A characteristic found among them is their remoteness, not to mention the sheer magnitude of size most may possess. Though their monumental scale is noteworthy, they are certainly merely minuscule, deserted islands. They are one of the infinite quantity of other islands that are distinctive, yet similar that are sited within an ocean of innumerable sizes―waiting for an unlucky, naive fisherman to be stranded among one of them.
 
 ![[media/vitrum-madness/metaphorical-island.png]]
-
 
 These spaces provoke a subconscious fear within everyone which developed throughout childhood―it is the fear of being eternally confined inside of a space with no knowledge of anyone towards your whereabouts. Shall one encounter a transitional space in normal reality, they are finite and temporary in a physical manner; it is the memories that cause them to be eternal. While a certain memory within a single individual cannot be perpetual as they fade away when the person perishes―the inherent characteristics of the Backrooms prove otherwise. In whatever manner these spaces remain everlasting, the memories of these spaces must remain likewise; given that persons may bear memories that are correlated with one another, perhaps a space within the memory shall persist to survive for long enough, the Backrooms would state its permanency within its compounds, evolving to become one of its physical embodiments.
 

@@ -8,7 +8,7 @@ rating: 28
 revision: 6
 updated: "25 May 2025 18:16"
 level_class: "Class 0"
-word_count: 800
+word_count: 797
 image: "media/level-126/L126.png"
 aliases: ["Level 126 - \"A Picture's Worth\"", "level-126"]
 ---

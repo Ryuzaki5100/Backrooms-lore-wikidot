@@ -8,7 +8,7 @@ rating: 38
 revision: 44
 updated: "21 Jul 2026 22:48"
 level_class: "Class 0"
-word_count: 890
+word_count: 887
 image: "media/radio-backrooms-studio/Radio Backrooms Studio.jpg"
 aliases: ["Radio Backrooms' Studio", "radio-backrooms-studio"]
 ---

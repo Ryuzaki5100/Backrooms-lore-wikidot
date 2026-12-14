@@ -8,7 +8,7 @@ rating: 44
 revision: 22
 updated: "02 Nov 2026 15:33"
 level_class: "Class 2"
-word_count: 738
+word_count: 735
 image: "media/level-298/playpark.jpg"
 aliases: ["Level 298 - \"Winter Playpark\"", "level-298"]
 ---
@@ -35,9 +35,9 @@ Remember how your lungs itched for crisp cold air? How your gloved hands longed 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Secure .
-> - Entity Dominance .
-> - Imminent Confrontation .
+> - Secure.
+> - Entity Dominance.
+> - Imminent Confrontation.
 
 ## Description:
 

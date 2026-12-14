@@ -8,7 +8,7 @@ rating: 17
 revision: 32
 updated: "01 Apr 2026 15:25"
 level_class: "Class 4"
-word_count: 1555
+word_count: 1552
 image: "media/level-571/Hospital-medium.jpg"
 aliases: ["Level 571 - \"Scribe's Trauma\"", "level-571"]
 ---

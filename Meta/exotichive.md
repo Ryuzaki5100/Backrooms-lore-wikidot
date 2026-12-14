@@ -7,7 +7,7 @@ wiki_tags: ["author-page"]
 rating: 20
 revision: 32
 updated: "01 Dec 2026 20:35"
-word_count: 537
+word_count: 536
 aliases: ["exotichive (musical project)", "exotichive"]
 ---
 
@@ -20,9 +20,6 @@ aliases: ["exotichive (musical project)", "exotichive"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/exotichive)
 
 > *An eponymous solo post-rock music project.*
-
-Empyrean.
-
 
 ## exotichive (musical project)
 

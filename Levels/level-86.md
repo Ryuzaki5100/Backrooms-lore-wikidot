@@ -8,7 +8,7 @@ rating: 10
 revision: 37
 updated: "09 Dec 2025 17:38"
 level_class: "Class 0"
-word_count: 913
+word_count: 910
 image: "media/_external/i.imgur.com/dc8c08bfa8-c4fUsT6.jpg"
 aliases: ["Level 86 - \"Rivergate Tower\"", "level-86"]
 ---

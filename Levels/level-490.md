@@ -8,7 +8,7 @@ rating: 14
 revision: 20
 updated: "30 Nov 2026 17:53"
 level_class: "Class 0"
-word_count: 2248
+word_count: 2245
 image: "media/level-490/bluelight.jpg"
 aliases: ["Level 490 - \"Zion\"", "level-490"]
 ---

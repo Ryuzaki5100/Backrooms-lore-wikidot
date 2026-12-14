@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "featured",
 rating: 66
 revision: 33
 updated: "24 Aug 2026 11:13"
-word_count: 3031
+word_count: 3027
 image: "media/level-1-2/garden 1.png"
 aliases: ["Level 1.2 - \"Concrete Garden\"", "level-1-2"]
 ---
@@ -72,7 +72,6 @@ aliases: ["Level 1.2 - \"Concrete Garden\"", "level-1-2"]
 ---
 
 ![[media/level-1-2/garden%201.png|Tight corridors with grey pillars overgrown by plants.]]
-
 
 ---
 
@@ -183,7 +182,6 @@ Focused on her map and her thoughts, Olivia suddenly felt the hard concrete floo
 
 ![[media/level-1-2/Garden%203.png|A hallway overgrown from top to bottom by various plants.]]
 
-
 Finally in her element, Olivia ventured deeper with excitement. As she expected, the interior looked just like the picture on the Leaders' database: blooming with life. Even decades after its last recording, the garden was thriving just as much. Theories started to flow in her mind as she looked around, taking notes in her journal. Could it be [[phenomenon-12|Botanicancer]] covering the remnants of a former settlement? Or perhaps an outdoor level clipped into the [[level-1|Habitable Zone]]?
 
 Whatever their origin was, the plants in the Concrete Garden showed a diversity that surprised Olivia. She recognized specimens from both [[the-frontrooms|the Frontrooms]] and the Backrooms, all of them from different countries or levels. All required contradicting climates, yet were growing together in a dimension devoid of sun and soil. How was this possible?
@@ -198,7 +196,6 @@ As she was taking notes and samples, a batch of sunflowers in the distance caugh
 ![[media/level-1-2/-medium.jpg]]
 ![[media/level-1-2/sun-flower-3546383_1280.jpg|Sunflowers, with more plants in the background.]]
 
-
 She shook her head, trying to get rid of her soulmate's thought. This place could hold botanical secrets that could save hundreds of people. Plants with curing effects, food sources, repellents… The possibilities were endless. The risks were worth it. She couldn't afford to give up. Taking a deep breath, she started walking forward, trying to focus back on her mission.
 
 ## . . .
@@ -211,7 +208,6 @@ As untamed as it looked near the entrance, the Concrete Garden hosted many ruins
 Starting to feel her stamina wear out, Olivia took the opportunity to rest on one of the stone fences. Her break was cut short, however, as the clumsy structure broke down not long after. Unprepared, she fell down onto a patch of bluebonnets, the shock releasing their pollen into the air.
 
 ![[media/level-1-2/lilacs-1451676_1280.jpg|Lilacs, with more plants in the background.]]
-
 
 Disoriented by the fall, the botanist started to cough, trying to eject the pollen getting in her lungs. As she did, however, her mind started to blur, flowing with yet another memory. Humans in togas running around. A [[entity-37|Curabitur Bird]] devouring a child. Then more fleeing people and more hungry birds. Fear was all she could feel from those thoughts, but none of those were hers. None of this was anything she lived through. Yet, it felt like she had always held them.
 

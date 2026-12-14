@@ -7,8 +7,8 @@ wiki_tags: ["_cc", "_licensebox", "featured", "group", "hub", "john-rhinehart", 
 rating: 64
 revision: 37
 updated: "05 Nov 2026 04:43"
-word_count: 15064
-image: "media/level-1/poster"
+word_count: 15063
+image: "media/level-1/poster.png"
 aliases: ["The M.E.G.", "the-m-e-g"]
 ---
 
@@ -20,7 +20,7 @@ aliases: ["The M.E.G.", "the-m-e-g"]
 > **Tags:** `featured` · `group` · `hub` · `john-rhinehart` · `m.e.g.` · `olivia-bellerose` · `overseer-andrew` · `overseer-justin` · `overseer-kat` · `underseer-tomas-verne`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/the-m-e-g)
 
-FoldUnfold
+Fold
 
 Table of Contents
 
@@ -66,7 +66,7 @@ Database
 
 The Major Explorer Group is currently the most widespread hegemonic group[^1] in the Backrooms. Since its creation in 2012, its goals have been to explore and document this reality in order to protect the people living there, and ultimately, find an exit.
 
-![[media/level-1/poster|a M.E.G. poster showcasing two people helping a third one get across a hole.]]
+![[media/level-1/poster.png|a M.E.G. poster showcasing two people helping a third one get across a hole.]]
 
 *A M.E.G. recruitment poster from Base Alpha.*
 
@@ -755,7 +755,7 @@ Letters and packages are dropped in M.E.G. mailboxes that are periodically visit
 
 ## Overseer Andrew Donovan
 
-![[media/collab-meg-rewrite-for-real/Andrew.PNG|Andrew.PNG]]
+![[media/collab-meg-rewrite-for-real/Andrew.jpg|Andrew.PNG]]
 
 ###### Aliases: Overseer C
 
@@ -773,7 +773,7 @@ Although these controversies and his impulsive nature have severely tainted his 
 
 ## Asher River
 
-![[media/collab-meg-rewrite-for-real/river|river]]
+![[media/collab-meg-rewrite-for-real/river.png|river]]
 
 ###### Aliases: A. River, Aelita River
 
@@ -793,7 +793,7 @@ The [[iets|Indexed Entity Threat Score]] has been put in place in hir memory, as
 
 ## Eden Gardenhigh
 
-![[media/eden-g/True|True]]
+![[media/eden-g/True.jpg|True]]
 
 ###### Aliases: Eden, Eden G.
 

@@ -8,7 +8,7 @@ rating: 22
 revision: 36
 updated: "12 Apr 2026 09:38"
 level_class: "Class 4"
-word_count: 2082
+word_count: 2079
 image: "media/level-540/Main-medium.jpg"
 aliases: ["Level 540 - \"Really Wild Complex\"", "level-540"]
 ---

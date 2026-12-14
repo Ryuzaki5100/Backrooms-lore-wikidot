@@ -8,7 +8,7 @@ rating: 34
 revision: 98
 updated: "07 Aug 2026 13:29"
 level_class: "Class 0"
-word_count: 5496
+word_count: 5493
 aliases: ["(ARCHIVED) Level 272 - \"Level Achromatopsia\"", "archived:level-272"]
 ---
 

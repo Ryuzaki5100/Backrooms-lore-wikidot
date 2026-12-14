@@ -76,7 +76,7 @@ We at Backrooms Robotics are proud to announce our latest product: **RoboPets**!
 >
 > ---
 >
-> ![[media/object-33/Dog]]
+> ![[media/object-33/Dog.jpg]]
 >
 > *Dog RoboPet*
 >
@@ -91,7 +91,7 @@ We at Backrooms Robotics are proud to announce our latest product: **RoboPets**!
 >
 > ---
 >
-> ![[media/object-33/Gecko]]
+> ![[media/object-33/Gecko.jpg]]
 >
 > *Gecko RoboPet*
 >

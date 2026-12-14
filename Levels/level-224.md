@@ -8,7 +8,7 @@ rating: 23
 revision: 39
 updated: "30 Nov 2026 17:56"
 level_class: "Class 1"
-word_count: 2204
+word_count: 2201
 image: "media/level-224/avelon.png"
 aliases: ["Level 224 - \"Avelon\"", "level-224"]
 ---

@@ -8,7 +8,7 @@ rating: 26
 revision: 50
 updated: "30 Nov 2026 15:00"
 level_class: "Class Other"
-word_count: 1391
+word_count: 1385
 image: "media/trimmed-level-972/sky.jpg"
 aliases: ["(TRIMMED) Level 972 - \"Let's See Your Sins.\"", "trimmed:level-972"]
 ---
@@ -35,9 +35,9 @@ aliases: ["(TRIMMED) Level 972 - \"Let's See Your Sins.\"", "trimmed:level-972"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Atlas**
 >
-> - Unsafe .
-> - Confirmed Presence of Deities .
-> - Considerable Religious Presence .
+> - Unsafe.
+> - Confirmed Presence of Deities.
+> - Considerable Religious Presence.
 ![[media/trimmed-level-972/sky.jpg]]
 
 *An unknown wanderer being judged on Level 972 Adult Facelings dematerialize after a certain amount of time.*

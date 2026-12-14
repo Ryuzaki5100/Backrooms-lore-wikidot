@@ -8,7 +8,7 @@ rating: 22
 revision: 14
 updated: "02 Nov 2026 15:42"
 level_class: "Class 0"
-word_count: 2756
+word_count: 2753
 aliases: ["Level 827 - \"Momentary Respite\"", "level-827"]
 ---
 

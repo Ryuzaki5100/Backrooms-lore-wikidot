@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "_trim", "exterior", "in-rewrite", "
 rating: 33
 revision: 32
 updated: "10 Oct 2026 04:21"
-word_count: 1443
+word_count: 1440
 image: "media/level-270/Level270.jpg"
 aliases: ["Level 270 - \"Red World\"", "level-270"]
 ---

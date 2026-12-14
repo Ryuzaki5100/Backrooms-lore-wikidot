@@ -8,7 +8,7 @@ rating: 8
 revision: 36
 updated: "20 Sep 2025 16:16"
 level_class: "Class 1"
-word_count: 523
+word_count: 520
 image: "media/trimmed-level-4-3/4.3New-medium.jpg"
 aliases: ["(TRIMMED) Level 4.3- \"Decayed\"", "trimmed:level-4-3"]
 ---

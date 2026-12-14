@@ -8,7 +8,7 @@ rating: 68
 revision: 77
 updated: "08 Oct 2025 08:11"
 level_class: "Class 3"
-word_count: 866
+word_count: 863
 image: "media/_external/i.imgur.com/087276bce9-Hhb9zKT.jpg"
 aliases: ["Level 46 - \"Arabian Desert\"", "level-46"]
 ---

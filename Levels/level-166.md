@@ -8,7 +8,7 @@ rating: 58
 revision: 48
 updated: "02 Nov 2026 15:22"
 level_class: "Class Other"
-word_count: 1135
+word_count: 1132
 image: "media/level-166/mainpath.png"
 aliases: ["Level 166 - \"130 SINKHOLE ST.\"", "level-166"]
 ---

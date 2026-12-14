@@ -8,7 +8,7 @@ rating: 105
 revision: 47
 updated: "20 Nov 2026 11:25"
 level_class: "Class Other"
-word_count: 1479
+word_count: 1470
 image: "media/level-30/Level30-medium.jpg"
 aliases: ["Level 30 - \"Shifted Beyond Reality\"", "level-30"]
 ---
@@ -137,9 +137,9 @@ the truth was in my eyes
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Aleph**
 >
-> - Unsafe .
-> - Time Dialation .
-> - Undocumented Entities .
+> - Unsafe.
+> - Time Dialation.
+> - Undocumented Entities.
 > # **M.E.G. NOTICE:**
 >
 > ---

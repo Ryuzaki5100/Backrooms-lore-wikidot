@@ -8,7 +8,7 @@ rating: 18
 revision: 20
 updated: "08 Oct 2026 07:36"
 level_class: "Class 0"
-word_count: 992
+word_count: 989
 image: "media/_external/i.imgur.com/9502514820-fkgIkEm.jpg"
 aliases: ["Level 7-ID - \"Gloomy Library\"", "level-7-id"]
 ---
@@ -17,14 +17,14 @@ aliases: ["Level 7-ID - \"Gloomy Library\"", "level-7-id"]
 
 > [!abstract] Level 7-ID - "Gloomy Library"
 > **Type:** Level · **Class 0** · **Rating:** +18
-> Updated 08 Oct 2026 · rev 20 · 5 min read
+> Updated 08 Oct 2026 · rev 20 · 4 min read
 > **Tags:** `id` · `infinite` · `interior` · `level` · `translation`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-7-id)
 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Not Fit for Living .
+> - Not Fit for Living.
 ![[media/_external/i.imgur.com/9502514820-fkgIkEm.jpg]]
 
 *Gloomy Library*

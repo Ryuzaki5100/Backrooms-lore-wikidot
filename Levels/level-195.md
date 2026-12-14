@@ -8,7 +8,7 @@ rating: 38
 revision: 24
 updated: "19 May 2026 05:18"
 level_class: "Class Other"
-word_count: 2130
+word_count: 2127
 image: "media/metal-forest/7310716326_7fc79a530f_o.jpg"
 aliases: ["Level 195 - \"Titanium Timbers\"", "level-195"]
 ---
@@ -41,9 +41,9 @@ Credentials Accepted
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: omega**
 >
-> - Hidden Documentation .
-> - Classified Properties .
-> - Protected Entities .![[media/metal-forest/7310716326_7fc79a530f_o.jpg]]
+> - Hidden Documentation.
+> - Classified Properties.
+> - Protected Entities.![[media/metal-forest/7310716326_7fc79a530f_o.jpg]]
 
 *Branches of a tree made of Zinc.*
 

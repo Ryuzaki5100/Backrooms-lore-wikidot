@@ -8,7 +8,7 @@ rating: 33
 revision: 31
 updated: "02 Oct 2026 11:59"
 level_class: "Class 3"
-word_count: 1492
+word_count: 1489
 image: "media/level-a-11/11_11-1.jpg"
 aliases: ["(TRIMMED) Level 225 - \"Dazzling Purity\"", "trimmed:level-225"]
 ---

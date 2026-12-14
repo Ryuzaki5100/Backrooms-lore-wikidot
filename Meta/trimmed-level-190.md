@@ -8,7 +8,7 @@ rating: 15
 revision: 55
 updated: "22 May 2026 14:25"
 level_class: "Class 2"
-word_count: 970
+word_count: 967
 image: "media/trimmed-level-190/Hallway.jpg"
 aliases: ["(TRIMMED) Level 190 - \"School Detention\"", "trimmed:level-190"]
 ---

@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "horror", "interior", "level", "m.e.
 rating: 19
 revision: 22
 updated: "17 Oct 2026 12:57"
-word_count: 2255
+word_count: 2252
 image: "media/dr-andrew-pie-2/Entrance.jpg"
 aliases: ["Level 360 - \"Halls of Past Screams\"", "level-360"]
 ---
@@ -33,9 +33,9 @@ Level 360 - "Halls of Past Screams"
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Class Timebreak**
 >
-> - Temporal Anomalies .
-> - Grandfather Paradox .
-> - Time Loops .
+> - Temporal Anomalies.
+> - Grandfather Paradox.
+> - Time Loops.
 
 ---
 

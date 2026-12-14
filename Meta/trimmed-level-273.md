@@ -8,7 +8,7 @@ rating: 22
 revision: 78
 updated: "22 May 2026 14:27"
 level_class: "Class ?"
-word_count: 1198
+word_count: 1195
 aliases: ["(TRIMMED) Level 273 - \"Riddle Shafts\"", "trimmed:level-273"]
 ---
 

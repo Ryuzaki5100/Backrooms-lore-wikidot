@@ -8,7 +8,7 @@ rating: 33
 revision: 62
 updated: "10 Oct 2026 04:03"
 level_class: "Class Habitable"
-word_count: 4304
+word_count: 4301
 image: "media/level-771/Sacred-Domain.jpg"
 aliases: ["Level 771 - \"The Sacred Domain\"", "level-771"]
 ---
@@ -37,9 +37,9 @@ Paradise 771: "The Sacred Domain"
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Sacred Land .
-> - Sacred Entities .
-> - Sacred Nature .
+> - Sacred Land.
+> - Sacred Entities.
+> - Sacred Nature.
 ![[media/level-771/Sacred-Domain.jpg|Sacred-Domain]]
 
 Paradise 771 consists of a large island of approximately 10 kilometers radius. The island is shaped as a funnel, although the center is mostly a vast plain with various flora and fauna. An imposing floating piece of land is also flying over the center of the island.

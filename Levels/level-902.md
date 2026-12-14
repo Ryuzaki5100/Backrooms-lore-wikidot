@@ -8,7 +8,7 @@ rating: 26
 revision: 12
 updated: "02 Nov 2026 15:44"
 level_class: "Class 5"
-word_count: 1559
+word_count: 1556
 aliases: ["Level 902 - \"Conveyor Conundrum\"", "level-902"]
 ---
 

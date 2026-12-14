@@ -8,7 +8,7 @@ rating: 40
 revision: 37
 updated: "17 Oct 2026 11:48"
 level_class: "Class Other"
-word_count: 796
+word_count: 793
 image: "media/_external/i.imgur.com/46733efce6-y8feL9d.jpg"
 aliases: ["The Headquarters", "the-headquarters"]
 ---
@@ -35,9 +35,9 @@ aliases: ["The Headquarters", "the-headquarters"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Argos**
 >
-> - Unsafe .
-> - Unsecure .
-> - Eyes of Argos presence .
+> - Unsafe.
+> - Unsecure.
+> - Eyes of Argos presence.
 ![[media/_external/i.imgur.com/46733efce6-y8feL9d.jpg|A seven-story, grey office building at a street corner with rows of tall windows and arched entrances.]]
 
 *Photo of The Headquarters taken by an unknown wanderer.*

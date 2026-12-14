@@ -6,7 +6,7 @@ type: "Hubs"
 wiki_tags: ["ar", "cn", "fr", "de", "id", "it", "ko", "pl", "pt-br", "ru", "es", "th", "tok", "vn", "uli", "hub"]
 revision: 81
 updated: "28 Aug 2026 15:51"
-word_count: 3009
+word_count: 3007
 image: "media/_external/i.postimg.cc/ce73f12c9e-Backrooms-Wiki-Int.png"
 aliases: ["Translations Hub", "translations-hub"]
 ---
@@ -25,7 +25,7 @@ aliases: ["Translations Hub", "translations-hub"]
 
 ---
 
-FoldUnfold
+Fold
 
 Table of Contents
 
@@ -81,7 +81,6 @@ Any Backrooms site held in another language **that bases itself on, uses or expa
 The language hub list can be found below. Please keep this list in alphabetical order.
 
 ![[media/_external/i.postimg.cc/ce73f12c9e-Backrooms-Wiki-Int.png]]
-
 
 ## Language hub list
 

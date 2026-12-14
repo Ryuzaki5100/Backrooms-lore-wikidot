@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "_metatag", "_non-cc-pixabay", "_title", "_wikiwalk",
 rating: 113
 revision: 68
 updated: "27 Nov 2026 01:47"
-word_count: 2942
+word_count: 2939
 image: "media/level-26/Adventure.jpg"
 aliases: ["Level 26 - \"The SS Fun =)\"", "level-26"]
 ---
@@ -61,9 +61,9 @@ Ted Kowalski
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Unsafe .
-> - Unsecure .
-> - Entity Infestation .
+> - Unsafe.
+> - Unsecure.
+> - Entity Infestation.
 
 NOTE: Much of the information here has been obtained from partygoer websites and confirmed by our lone witness and scrutiny on our behalf.
 

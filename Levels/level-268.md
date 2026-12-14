@@ -8,7 +8,7 @@ rating: 36
 revision: 13
 updated: "19 May 2026 05:55"
 level_class: "Class ?"
-word_count: 457
+word_count: 454
 image: "media/vivroom/room.jpg"
 aliases: ["Level 268 - \"The Bath Room\"", "level-268"]
 ---

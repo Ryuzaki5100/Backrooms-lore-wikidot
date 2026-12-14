@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "action", "co-authored", "comedy", "
 rating: 15
 revision: 16
 updated: "28 Jul 2026 00:49"
-word_count: 2312
+word_count: 2311
 image: "media/object-92/JimRoth.jpg"
 aliases: ["Object 92 - \"Mimiclothes\"", "object-92"]
 ---
@@ -122,7 +122,6 @@ Coroners say that the shirt Roth was wearing when he passed away had somehow fus
 > Father MacKenzie
 
 ![[media/object-92/PurpleShirt.jpg|A purple dress shirt hanging on a hanger in a laundry room.]]
-
 
 The shirt that caused all of the devastation today is currently being studied. The photo above of the shirt was taken at a local dry cleaner's in Level 11. It took 170 washes to just get the blood out. As of now, Jim Roth's skin is still bound to the shirt. For the latest updates on the case, make sure to stay subscribed to **Dailyrooms**.
 

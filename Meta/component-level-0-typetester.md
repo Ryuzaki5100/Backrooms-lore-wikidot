@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["_licensebox tag", "component", "dont-show"]
 rating: 3
 level_class: "0"
-word_count: 3905
+word_count: 3895
 image: "media/component-preview/Testing.jpg"
 aliases: ["Level 0 Typetester", "component:level-0-typetester"]
 ---
@@ -57,9 +57,9 @@ This MUST be at the top of the page, or else it will not work. And that’s it! 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Safe .
-> - Secure .
-> - Unconfirmed Entities .
+> - Safe.
+> - Secure.
+> - Unconfirmed Entities.
 
 ---
 
@@ -133,9 +133,9 @@ And this is how it looks like:
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: My Custom Class**
 >
-> - Maybe Safe .
-> - What .
-> - No it's NOT SAFE .
+> - Maybe Safe.
+> - What.
+> - No it's NOT SAFE.
 
 Additionally, use |white=enabled to make the text and symbol white. This would be very helpful if you choose a dark color.
 
@@ -148,9 +148,9 @@ Additionally, use |white=enabled to make the text and symbol white. This would b
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Secure .
-> - Unconfirmed Entities .
+> - Safe.
+> - Secure.
+> - Unconfirmed Entities.
 
 ### Further Customize
 
@@ -449,7 +449,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

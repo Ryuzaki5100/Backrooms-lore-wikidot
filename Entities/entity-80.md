@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "entity", "folklorecon2025", "friend
 rating: 31
 revision: 81
 updated: "02 Nov 2026 19:39"
-word_count: 3527
+word_count: 3526
 image: "media/entity-80/Angel Entity.jpg"
 aliases: ["Entity 80 - \"Before Eternal Sleep\"", "entity-80"]
 ---
@@ -358,7 +358,6 @@ Lucy even took me to [[level-57|the art gallery]] to relax and look at some art
 And look at the first damn painting that I saw
 
 ![[media/entity-80/P.jpg|Painting of a grim reaper following a man and a woman.]]
-
 
 I haven't slept in days because I fear seeing its face
 

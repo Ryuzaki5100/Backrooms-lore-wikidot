@@ -8,7 +8,7 @@ rating: 32
 revision: 21
 updated: "20 Sep 2026 22:24"
 level_class: "Class 1"
-word_count: 1214
+word_count: 1211
 image: "media/level-241/brighter.jpg"
 aliases: ["Level 241 - \"All Dogs Go To...\"", "level-241"]
 ---

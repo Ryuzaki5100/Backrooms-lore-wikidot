@@ -8,7 +8,7 @@ rating: 51
 revision: 38
 updated: "31 Mar 2026 12:19"
 level_class: "Class 2"
-word_count: 538
+word_count: 535
 image: "media/gallery/Garage1.jpg"
 aliases: ["Level 35 - \"An Empty Car Park\"", "level-35"]
 ---

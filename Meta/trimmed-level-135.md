@@ -8,7 +8,7 @@ rating: 10
 revision: 56
 updated: "22 May 2026 14:23"
 level_class: "Class ?"
-word_count: 772
+word_count: 769
 image: "media/trimmed-level-135/135-medium.jpg"
 aliases: ["(TRIMMED) Level 135", "trimmed:level-135"]
 ---
@@ -17,7 +17,7 @@ aliases: ["(TRIMMED) Level 135", "trimmed:level-135"]
 
 > [!abstract] (TRIMMED) Level 135
 > **Type:** Meta · **Class ?** · **Rating:** +10
-> Updated 22 May 2026 · rev 56 · 4 min read
+> Updated 22 May 2026 · rev 56 · 3 min read
 > **Tags:** `forested` · `level` · `mystery` · `nostalgia` · `settlement` · `trimmed`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/trimmed:level-135)
 

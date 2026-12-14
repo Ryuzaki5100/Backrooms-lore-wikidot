@@ -8,7 +8,7 @@ rating: 33
 revision: 27
 updated: "18 Aug 2026 14:28"
 level_class: "Class Other"
-word_count: 875
+word_count: 872
 image: "media/_external/upload.wikimedia.org/03b832b4c2-800px-Béryl_var._émeraude_(Carnaiba_Mine,_Bahia_-_Brésil)_4.jpg"
 aliases: ["Level 181 - \"Protected Caverns\"", "level-181"]
 ---
@@ -35,9 +35,9 @@ aliases: ["Level 181 - \"Protected Caverns\"", "level-181"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Integral**
 >
-> - Important Files .
-> - Varied Reality .
-> - Documented Phenomena .
+> - Important Files.
+> - Varied Reality.
+> - Documented Phenomena.
 ![[media/_external/upload.wikimedia.org/03b832b4c2-800px-B%C3%A9ryl_var._%C3%A9meraude_(Carnaiba_Mine,_Bahia_-_Br%C3%A9sil)_4.jpg]]
 
 *Mined-out chunk of gems.*

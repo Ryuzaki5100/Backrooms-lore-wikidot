@@ -8,7 +8,7 @@ rating: 43
 revision: 30
 updated: "07 Aug 2026 06:50"
 level_class: "Class 3"
-word_count: 1521
+word_count: 1518
 image: "media/level-64/Level-64.jpg"
 aliases: ["Level 64 - \"The Lurking Darkness\"", "level-64"]
 ---

@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 5
 updated: "16 Mar 2025 00:04"
-word_count: 2085
+word_count: 2084
 image: "media/only-a-mirror-one/birch_sketch.png"
 aliases: ["Only A Mirror: Page 3", "fragment:only-a-mirror-one-3"]
 ---
@@ -177,7 +177,6 @@ There’s also something funny about the trees, that I want to look at. And the 
 
 
 ![[media/only-a-mirror-one/birch_sketch.png]]
-
 
 ### End of Part I
 

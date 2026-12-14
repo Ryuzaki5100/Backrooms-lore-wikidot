@@ -8,7 +8,7 @@ rating: 58
 revision: 29
 updated: "08 Oct 2026 07:37"
 level_class: "Class 4"
-word_count: 1582
+word_count: 1579
 image: "media/level-8-1/Level8.jpg"
 aliases: ["Level 8.1 - \"The Dead Caverns\"", "level-8-1"]
 ---
@@ -46,7 +46,7 @@ Last changed: 12-15-2017
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4**
 >
-> - Devoid of Entities .
+> - Devoid of Entities.
 
 Level 8.1 was a conglomerate sublayer of [[level-8|Level 8]]. This level was often described by wanderers to be a complex amalgamation of claustrophobic halls resembling tight cave systems; however, it was susceptible to multiple changes.
 

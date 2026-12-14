@@ -8,7 +8,7 @@ rating: 10
 revision: 12
 updated: "07 Oct 2026 14:10"
 level_class: "Class 2"
-word_count: 763
+word_count: 760
 image: "media/level-10-id/IMG_20220417_040838.jpg"
 aliases: ["Level 10-ID - \"Industrial Suburbia\"", "level-10-id"]
 ---

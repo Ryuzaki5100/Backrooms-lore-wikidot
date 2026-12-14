@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 2
 revision: 22
 updated: "15 Oct 2025 17:13"
-word_count: 4921
+word_count: 4918
 image: "media/level-206/206headhallway.jpg"
 aliases: ["Level 206 1", "fragment:level-206-1"]
 ---

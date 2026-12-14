@@ -8,7 +8,7 @@ rating: 95
 revision: 36
 updated: "07 Aug 2026 11:50"
 level_class: "Class 0"
-word_count: 394
+word_count: 391
 image: "media/level-90/mcmansion.jpg"
 aliases: ["Level 90 - \"Newly Renovated Home\"", "level-90"]
 ---

@@ -8,7 +8,7 @@ rating: 22
 revision: 36
 updated: "30 Aug 2025 20:26"
 level_class: "Class 2"
-word_count: 6872
+word_count: 6869
 image: "media/ampingno174/28_08_2015.jpg"
 aliases: ["Level 327 - \"Joint Operation\"", "level-327"]
 ---

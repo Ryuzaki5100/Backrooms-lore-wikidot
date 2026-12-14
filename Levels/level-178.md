@@ -8,7 +8,7 @@ rating: 64
 revision: 53
 updated: "02 Nov 2026 15:21"
 level_class: "Class 0"
-word_count: 1992
+word_count: 1989
 image: "media/level-178/8809822272_44fe6d5d59_c.jpg"
 aliases: ["Level 178 - \"Kyoto Dreams\"", "level-178"]
 ---

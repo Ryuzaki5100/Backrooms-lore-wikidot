@@ -8,7 +8,7 @@ rating: 44
 revision: 62
 updated: "03 Aug 2026 02:44"
 level_class: "Class 1"
-word_count: 901
+word_count: 898
 image: "media/archived-level-31/level31.jpg"
 aliases: ["(ARCHIVED) Level 31 - \"Roller Rink\"", "archived:level-31"]
 ---

@@ -8,7 +8,7 @@ rating: 30
 revision: 17
 updated: "09 Jul 2026 15:28"
 level_class: "Class Habitable"
-word_count: 1051
+word_count: 1048
 image: "media/level-381/dungeon.jpg"
 aliases: ["Level 381 - \"Comfy Cellar\"", "level-381"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 381 - \"Comfy Cellar\"", "level-381"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Could Have a Community (Like You!) .
+> - Could Have a Community (Like You!).
 ![[media/level-381/dungeon.jpg|a stone room dimly lit up by a blue lightbulb]]
 
 *Entrance room outside the apartments.*

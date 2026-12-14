@@ -8,7 +8,7 @@ rating: 34
 revision: 39
 updated: "22 May 2026 14:33"
 level_class: "Class 0"
-word_count: 475
+word_count: 472
 image: "media/trimmed-level-63-3/Nighttime-medium.jpg"
 aliases: ["(TRIMMED) Level 63.3 - \"Sleeping Paradise\"", "trimmed:level-63-3"]
 ---

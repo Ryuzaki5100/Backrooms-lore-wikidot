@@ -8,7 +8,7 @@ rating: 148
 revision: 31
 updated: "13 Nov 2026 13:44"
 level_class: "Class 0"
-word_count: 2267
+word_count: 2264
 image: "media/level-0-1/zenith-station.jpg"
 aliases: ["Level 0.1 - \"Zenith Station\"", "level-0-1"]
 ---

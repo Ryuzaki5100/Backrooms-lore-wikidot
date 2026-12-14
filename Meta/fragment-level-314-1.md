@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 9
 updated: "16 Oct 2026 10:36"
-word_count: 852
+word_count: 849
 image: "media/level-314/8.webp"
 aliases: ["fragment:level-314-1"]
 ---
@@ -21,9 +21,9 @@ aliases: ["fragment:level-314-1"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Artificial**
 >
-> - Safe .
-> - Devoid of Harmful Entities .
-> - Established Human Presence .
+> - Safe.
+> - Devoid of Harmful Entities.
+> - Established Human Presence.
 ![[media/level-314/8.webp|staircase]]
 
 *Staircase in the first floor*

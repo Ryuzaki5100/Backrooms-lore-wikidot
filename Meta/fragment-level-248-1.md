@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 6
 updated: "25 Jul 2026 19:10"
-word_count: 2873
+word_count: 2872
 image: "media/niveau-17-fr/angle.PNG"
 aliases: ["Level 248 (Chapter 1)", "fragment:level-248-1"]
 ---
@@ -96,7 +96,6 @@ For almost half an hour, the group walked in single file, with Rey leading the m
 **"Hey, kid, we shouldn't walk so fast. Did you see the environment? Rushing in tight corridors like this is the best way to get ambushed by an entity. [[object-101|Frvyo jade]] is only helpful if you take the time to check its light variations, after all."**
 
 ![[media/niveau-17-fr/angle.PNG|A turn in a hotel corridor, with an open door on the left.]]
-
 
 Rey rolled his eyes as Katya mentioned being careful. **"Yeah sure, I'm curious to hear how you're planning to check every angle before going in. Wanna play peek-a-boo with the imaginary monsters?"** The teen taunted, annoyed by her remark.
 

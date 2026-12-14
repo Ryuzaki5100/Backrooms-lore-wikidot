@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 6
 updated: "17 Feb 2025 01:44"
-word_count: 1096
+word_count: 1094
 image: "media/fragment-phenomenon-31-0/10-1comparison.jpg"
 aliases: ["The Backrooms", "fragment:phenomenon-31-0"]
 ---
@@ -33,8 +33,6 @@ Permanent
 
 
 Sudden & Lethal
-
-
 
 
 ---

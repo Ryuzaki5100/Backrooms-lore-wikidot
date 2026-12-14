@@ -8,7 +8,7 @@ rating: 52
 revision: 41
 updated: "22 May 2026 14:32"
 level_class: "Class 2"
-word_count: 2532
+word_count: 2529
 image: "media/level-55/image.jpg"
 aliases: ["(TRIMMED) Level 55 - \"Land of Ice\"", "trimmed:level-55"]
 ---
@@ -17,7 +17,7 @@ aliases: ["(TRIMMED) Level 55 - \"Land of Ice\"", "trimmed:level-55"]
 
 > [!abstract] (TRIMMED) Level 55 - "Land of Ice"
 > **Type:** Meta · **Class 2** · **Rating:** +52
-> Updated 22 May 2026 · rev 41 · 12 min read
+> Updated 22 May 2026 · rev 41 · 11 min read
 > **Tags:** `commercial` · `horror` · `level` · `meg-settlement` · `nostalgia` · `settlement` · `trimmed`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/trimmed:level-55)
 

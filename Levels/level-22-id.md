@@ -8,7 +8,7 @@ rating: 8
 revision: 11
 updated: "16 Feb 2026 09:38"
 level_class: "Class 1"
-word_count: 1017
+word_count: 1014
 image: "media/level-22-id/IMG_20220502_184201.jpg"
 aliases: ["Level 22-ID - \"Fashion Store\"", "level-22-id"]
 ---

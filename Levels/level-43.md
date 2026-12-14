@@ -8,7 +8,7 @@ rating: 54
 revision: 62
 updated: "17 Sep 2026 15:49"
 level_class: "Class 3"
-word_count: 1667
+word_count: 1664
 image: "media/level-43/level-43-cc.jpg"
 aliases: ["Level 43 - \"Water World\"", "level-43"]
 ---

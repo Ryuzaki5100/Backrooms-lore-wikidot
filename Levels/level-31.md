@@ -8,7 +8,7 @@ rating: 41
 revision: 16
 updated: "13 Sep 2026 19:04"
 level_class: "Class 0"
-word_count: 4890
+word_count: 4887
 image: "media/level-31/level31.jpg"
 aliases: ["Level 31 - \"The Roller Rink\"", "level-31"]
 ---
@@ -27,7 +27,7 @@ The lights, the sounds, the smells… they draw you in… That feeling of famili
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Devoid of Harmful Entities .
+> - Devoid of Harmful Entities.
 ![[media/level-31/level31.jpg|Picture of a roller rink with a TV in the back.]]
 
 *A rink inside of Level 31 connected to the Cinema.*

@@ -8,7 +8,7 @@ rating: 36
 revision: 9
 updated: "29 Jul 2026 01:25"
 level_class: "Manufactured object"
-word_count: 1501
+word_count: 1500
 image: "media/object-83/robovac1.png"
 aliases: ["Object 83 - \"Robovacs\"", "object-83"]
 ---
@@ -38,7 +38,7 @@ From the General Public Database, the free Backrooms encyclopedia
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Behaviour  Design  History  Do's and Dont's  Do  Don't  Close File? |
+| Fold  Table of Contents  Behaviour  Design  History  Do's and Dont's  Do  Don't  Close File? |
 
 ## Behaviour
 

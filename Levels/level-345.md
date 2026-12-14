@@ -8,7 +8,7 @@ rating: 64
 revision: 116
 updated: "25 May 2026 20:00"
 level_class: "Class 1"
-word_count: 1409
+word_count: 1406
 image: "media/level-345/Billboard-medium.jpg"
 aliases: ["Level 345 - \"Liminal Forest\"", "level-345"]
 ---

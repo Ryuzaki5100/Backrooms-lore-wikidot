@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 12
 updated: "28 Jun 2026 18:41"
-word_count: 720
+word_count: 718
 image: "media/dragon-images/38-1.png"
 aliases: ["Phenomenon 38-1", "fragment:phenomenon-38-1"]
 ---
@@ -34,8 +34,6 @@ Indefinite
 
 
 Benign
-
-
 
 
 > [!quote] Excerpt

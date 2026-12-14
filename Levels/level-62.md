@@ -8,7 +8,7 @@ rating: 42
 revision: 49
 updated: "07 Oct 2026 18:24"
 level_class: "Class 2"
-word_count: 1073
+word_count: 1070
 image: "media/level-62/Level62-medium.jpg"
 aliases: ["Level 62 - \"Jungle Backyard\"", "level-62"]
 ---

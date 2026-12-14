@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "animalistic", "bittersweet", "entit
 rating: 21
 revision: 15
 updated: "03 Dec 2026 20:48"
-word_count: 1569
+word_count: 1557
 image: "media/entity-23/mambo.webp"
 aliases: ["Entity 23 - \"Kicking Horse on Broken Hill\"", "entity-23"]
 ---
@@ -21,19 +21,6 @@ aliases: ["Entity 23 - \"Kicking Horse on Broken Hill\"", "entity-23"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/entity-23)
 
 > *I can't beat it. I can't beat it. I'm sorry.*
-
-<details>
-<summary>Details</summary>
-
----
-
-
----
-
-
-[F.A.Q.](https://scp-wiki.wikidot.com/component:info-ayers)
-
-</details>
 
 <details>
 <summary>Details</summary>

@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 2
 updated: "15 Mar 2025 14:29"
-word_count: 2890
+word_count: 2889
 image: "media/knights-gambit/snoogles"
 aliases: ["White’s Move", "fragment:knights-gambit-0"]
 ---

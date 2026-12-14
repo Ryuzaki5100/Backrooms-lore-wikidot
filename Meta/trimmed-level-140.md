@@ -8,7 +8,7 @@ rating: 44
 revision: 67
 updated: "02 Nov 2026 15:19"
 level_class: "Class 1"
-word_count: 2088
+word_count: 2085
 image: "media/gallery/hill1.jpg"
 aliases: ["(TRIMMED) Level 140 - \"The Dry Hill\"", "trimmed:level-140"]
 ---

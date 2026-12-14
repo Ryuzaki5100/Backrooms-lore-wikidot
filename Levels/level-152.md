@@ -466,7 +466,7 @@ Cite this page as:
 > **Name:** shapeshifterslogoline
 > **Author:** [Kitty Rika](https://www.wikidot.com/user:info/kitty-rika)
 > **License:** CC BY-SA 2.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-152/shapeshifterslogoline.png](media/level-152/shapeshifterslogoline.png)
+> **Source Link:** [[media/level-152/shapeshifterslogoline.png|https://backrooms-wiki.wdfiles.com/local--files/level-152/shapeshifterslogoline.png]]
 
 > **Name:** shapeshifterslogotransparent
 > **Author:** [Kitty Rika](https://www.wikidot.com/user:info/kitty-rika)

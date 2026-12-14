@@ -8,7 +8,7 @@ rating: 359
 revision: 139
 updated: "05 Jun 2025 12:37"
 level_class: "Class 1"
-word_count: 792
+word_count: 789
 image: "media/archived-level-1/artistlivesinme.jpg"
 aliases: ["(ARCHIVED) Level 1 - \"Habitable Zone\"", "archived:level-1"]
 ---

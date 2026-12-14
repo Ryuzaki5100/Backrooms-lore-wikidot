@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 8
 updated: "02 Nov 2026 15:48"
-word_count: 1728
+word_count: 1727
 image: "media/silver5/Male_Tree.jpg"
 aliases: ["Entity 56 2", "fragment:entity-56-2"]
 ---
@@ -72,7 +72,7 @@ TXC
 
 PYR
 
-FoldUnfold
+Fold
 
 Table of Contents
 

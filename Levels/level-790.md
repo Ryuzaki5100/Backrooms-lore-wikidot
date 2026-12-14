@@ -8,7 +8,7 @@ rating: 100
 revision: 52
 updated: "05 Oct 2026 11:47"
 level_class: "Class Deadzone"
-word_count: 1191
+word_count: 1188
 image: "media/level-790/level790.png"
 aliases: ["Level 790 - \"Ultimate Fate\"", "level-790"]
 ---

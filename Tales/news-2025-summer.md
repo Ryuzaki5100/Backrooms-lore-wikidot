@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "news"]
 rating: 15
 revision: 4
 updated: "09 Sep 2025 00:56"
-word_count: 1263
+word_count: 890
 image: "media/news-2025-05/banner_right.png"
 aliases: ["Summer 2025 Backrooms Report", "news-2025-summer"]
 ---
@@ -16,7 +16,7 @@ aliases: ["Summer 2025 Backrooms Report", "news-2025-summer"]
 
 > [!abstract] Summer 2025 Backrooms Report
 > **Type:** Tale · **Rating:** +15
-> Updated 09 Sep 2025 · rev 4 · 6 min read
+> Updated 09 Sep 2025 · rev 4 · 4 min read
 > **Tags:** `news`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/news-2025-summer)
 
@@ -35,167 +35,11 @@ Rate
 
 Discussion
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-Fold
-
-[calf-0](https://www.wikidot.com/user:info/calf-0) 09 Sep 2025 03:52
-
-cool
-
----
-
-签名档签名档签名档签名档签名档。
-
-**Reply**
-Options
-
-Unfold
- by [calf-0](https://www.wikidot.com/user:info/calf-0), 09 Sep 2025 03:52
-
-Fold
-
-[Yesserning](https://www.wikidot.com/user:info/yesserning) 09 Sep 2025 04:24
-
-Momma I'm features
-
-**Reply**
-Options
-
-Unfold
- by [Yesserning](https://www.wikidot.com/user:info/yesserning), 09 Sep 2025 04:24
-
-Fold
-
-[Rhauniel Strange](https://www.wikidot.com/user:info/rhauniel-strange) 09 Sep 2025 04:55
-
-*Oh, my God. I love the news too much! It was a dream come true that a news system will be created from the wikidot Backrooms website. Great idea, aki.*
-
-*As always. ^^*
-
----
-
-Rhauniel Strange-(Yilda Dagger) "Author of Horroria"
-
-**Reply**
-Options
-
-Unfold
- by [Rhauniel Strange](https://www.wikidot.com/user:info/rhauniel-strange), 09 Sep 2025 04:55
-
-Fold
-
-[ReyDay](https://www.wikidot.com/user:info/reyday) 09 Sep 2025 23:17
-
-We’ve had the news for a while, this was just postponed for a bit
-
-**Reply**
-Options
-
-Unfold
- by [ReyDay](https://www.wikidot.com/user:info/reyday), 09 Sep 2025 23:17
-
-Fold
-
-[Rhauniel Strange](https://www.wikidot.com/user:info/rhauniel-strange) 10 Sep 2025 00:05
-
-*Oh my! I'm so absent-minded as usual.*
-
----
-
-Rhauniel Strange-(Yilda Dagger) "Author of Horroria"
-
-**Reply**
-Options
-
-Unfold
- by [Rhauniel Strange](https://www.wikidot.com/user:info/rhauniel-strange), 10 Sep 2025 00:05
-
-Fold
-
-Blipped back into existence :D
-
-[EX_xu](https://www.wikidot.com/user:info/ex-xu) 10 Sep 2025 09:53
-
-Don’t know when the new banner was added but I like it
-
----
-
-Hey fellas watch me do this awesome backflip
-…
-I got nervous :(
-
-**Reply**
-Options
-
-Unfold
-Blipped back into existence :D by [EX_xu](https://www.wikidot.com/user:info/ex-xu), 10 Sep 2025 09:53
-
-Fold
-
-[Robert Goerman](https://www.wikidot.com/user:info/robert-goerman) 14 Sep 2025 00:31
-
-## +10 from the Goerman!
-
----
-
-Your friend and colleague,
-Goerman
-[[goerman|http://backrooms-wiki.wikidot.com/goerman]]
-
-**Reply**
-Options
-
-Unfold
- by [Robert Goerman](https://www.wikidot.com/user:info/robert-goerman), 14 Sep 2025 00:31
-
-Fold
-
-New Issue of Magazine
-
-[The_Lunariz](https://www.wikidot.com/user:info/the-lunariz) 20 Sep 2025 17:19
-
-I love this series of magazines(or newspaper whatever you say). But after reading, i figured out i already know almost all of it.
-So we can do some improvements to magazine? But idk what we can do aswell, maybe adding something more interesting?
-
-But this might change sprit of magazine so maybe just i have to change my mind?
-Idk why i wrote this stupid comment
-
----
-
-<Failed> For an unknown reason, the "about me short" section could not be displayed, please try again later.
-
-**Reply**
-Options
-
-Unfold
-New Issue of Magazine by [The_Lunariz](https://www.wikidot.com/user:info/the-lunariz), 20 Sep 2025 17:19
-
-Fold
-
-[Stixiiee](https://www.wikidot.com/user:info/stixiiee) 15 Oct 2025 00:21
-
-reading this like reading the local news fr
-
----
-
-stix
-
-**Reply**
-Options
-
-Unfold
- by [Stixiiee](https://www.wikidot.com/user:info/stixiiee), 15 Oct 2025 00:21
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 > [!quote] Excerpt
 > Hello folks!

@@ -8,7 +8,7 @@ rating: 34
 revision: 32
 updated: "10 Oct 2026 04:20"
 level_class: "Class Other"
-word_count: 3764
+word_count: 3761
 image: "media/level-174/228explosion.jpg"
 aliases: ["Level 174 - \"Eternal Gamma\"", "level-174"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 174 - \"Eternal Gamma\"", "level-174"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Delta**
 >
-> - Extremely Radioactive .
-> - Unsecure .
-> - Strictly Uninhabitable .
+> - Extremely Radioactive.
+> - Unsecure.
+> - Strictly Uninhabitable.
 
 ## **Description**
 

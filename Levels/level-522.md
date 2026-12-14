@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "backrooms-robotics", "featured", "i
 rating: 26
 revision: 9
 updated: "13 Jul 2026 09:05"
-word_count: 1644
+word_count: 1640
 image: "media/level-522/522-1.8.png"
 aliases: ["Level 522 - \"The Backrooms Robotics Headquarters\"", "level-522"]
 ---
@@ -24,7 +24,6 @@ aliases: ["Level 522 - \"The Backrooms Robotics Headquarters\"", "level-522"]
 
 ![[media/level-522/522-1.8.png|A dark engine room filled with various mechanical fixtures.]]
 
-
 There's an echo in the steel above.
 
 Under the confines of a bleeding reality, it's rather difficult to keep footing upon the masses that plague the conscious world. Marred between the dead and the ravaged, those who make it out aren't any more alive than those who don't. Flesh buckles underneath the strain of what it is; purpose is a fickle thing, after all. But perhaps a shift in perspective is all that's needed for something different. A pulsing sheath crawls up your form, for it knows how to be more. More than the wild and the mundane. More than dreams.
@@ -40,7 +39,7 @@ The wires beneath your feet don't seem so alien anymore.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Presence of Entities Undetermined .
+> - Presence of Entities Undetermined.
 
 Hello there, wanderer, we at the [[backrooms-robotics|Backrooms Robotics]] send our regards for your upcoming visit. For whatever reason you are here — be it business arrangements, customer interest, or simple curiosity — we are happily willing to show you around the mechanical labyrinth that we have made our abode. Perhaps we'll even sneak you a peek of the activities here at our company. Don't forget to log your visit in at the receptionist's desk ([[entity-82|Koko]] appreciates the data), and make sure to have a wonderful time.
 

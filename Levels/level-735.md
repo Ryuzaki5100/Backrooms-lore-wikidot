@@ -8,7 +8,7 @@ rating: 34
 revision: 20
 updated: "10 Oct 2026 04:32"
 level_class: "Class ?"
-word_count: 1857
+word_count: 1854
 image: "media/riemannthesis/LiminalWaterfall.jpg"
 aliases: ["Level 735 - \"The Silent Ocean\"", "level-735"]
 ---

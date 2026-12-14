@@ -8,7 +8,7 @@ rating: 39
 revision: 27
 updated: "02 Nov 2026 15:30"
 level_class: "Class 2"
-word_count: 1493
+word_count: 1490
 image: "media/_external/i.ibb.co/c9f8d9b42c-iwhofefew.jpg"
 aliases: ["(TRIMMED) Level 96 - \"The Ductwork\"", "trimmed:level-96"]
 ---
@@ -35,9 +35,9 @@ aliases: ["(TRIMMED) Level 96 - \"The Ductwork\"", "trimmed:level-96"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Safe .
-> - Unsecure .
-> - Significantly Varying Entity Count .
+> - Safe.
+> - Unsecure.
+> - Significantly Varying Entity Count.
 
 ##### **Level 96** is the 97th Level of the Backrooms.
 

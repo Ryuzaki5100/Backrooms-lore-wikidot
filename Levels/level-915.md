@@ -8,7 +8,7 @@ rating: 30
 revision: 16
 updated: "08 Oct 2026 07:48"
 level_class: "Class Other"
-word_count: 4690
+word_count: 4684
 image: "media/level-915/barbershop1.jpg"
 aliases: ["Level 915 - \"The Hair-bringer of Pareidolia\"", "level-915"]
 ---

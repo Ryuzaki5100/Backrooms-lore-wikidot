@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 17
 updated: "02 Nov 2026 15:38"
-word_count: 1038
+word_count: 1035
 image: "media/fragment-level-142-1/reality0.jpg"
 aliases: ["Level 142 1", "fragment:level-142-1"]
 ---

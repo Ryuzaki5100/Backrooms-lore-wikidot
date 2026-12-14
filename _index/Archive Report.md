@@ -1,15 +1,15 @@
 # Archive Report
 
-Built 2026-12-14 03:06 UTC
+Built 2026-12-14 11:30 UTC
 
 | Metric | Value |
 |---|---|
 | Pages archived | 3,305 |
-| Words | 5,531,415 |
-| Media references | 9,645 |
-| Internal links | 83,565 |
-| Media on disk | 4115.2 MB |
-| Unresolved internal links | 6,269 |
+| Words | 5,062,693 |
+| Media references | 9,593 |
+| Internal links | 82,938 |
+| Media on disk | 4407.5 MB |
+| Unresolved internal links | 6,251 |
 
 ## Unresolved links
 
@@ -394,10 +394,6 @@ namespaces). They are kept as external Wikidot links in the notes.
 - `component:license-box` → `system:page-tags/tag/_licensebox` (https://backrooms-wiki.wikidot.com/system:page-tags/tag/_licensebox)
 - `component:listpages-table-alt` → `cell]][[cell` (https://backrooms-wiki.wikidot.com/cell]][[cell)
 - `component:listpages-table-alt` → `cell]][[cell` (https://backrooms-wiki.wikidot.com/cell]][[cell)
-- `component:parallax-engine` → `anomaly-classification-system-guide` (https://backrooms-wiki.wikidot.com/anomaly-classification-system-guide)
-- `component:parallax-engine` → `scp-5935` (https://backrooms-wiki.wikidot.com/scp-5935)
-- `component:parallax-engine` → `component:fade-in` (https://backrooms-wiki.wikidot.com/component:fade-in)
-- `component:parallax-engine` → `component:acs-peppo-lite` (https://backrooms-wiki.wikidot.com/component:acs-peppo-lite)
 - `component:poi-block` → `poi-link` (https://backrooms-wiki.wikidot.com/poi-link)
 - `component:theme` → `theme-guide` (https://backrooms-wiki.wikidot.com/theme-guide)
 - `component:theme` → `local--code/theme:hallprint/1` (https://backrooms-wiki.wdfiles.com/local--code/theme%3Ahallprint/1)
@@ -516,5 +512,9 @@ namespaces). They are kept as external Wikidot links in the notes.
 - `de:_404` → `de:_404/html/3cbc6de8755bd2e3c3c3a1651d1f67aa80838a28-505269552438978867` (https://backrooms-wiki.wikidot.com/de:_404/html/3cbc6de8755bd2e3c3c3a1651d1f67aa80838a28-505269552438978867)
 - `death-death-death-death-life` → `kalag-backrooms-div-senior-archivist-s-office` (https://backrooms-wiki.wikidot.com/kalag-backrooms-div-senior-archivist-s-office)
 - `death-death-death-death-life` → `last-call-part1` (https://backrooms-wiki.wikidot.com/last-call-part1)
+- `death-death-death-death-life` → `level-324` (http://backrooms-wiki.wikidot.com/level-324)
+- `death-death-death-death-life` → `level-372` (http://backrooms-wiki.wikidot.com/level-372)
+- `death-death-death-death-life` → `entity-165` (http://backrooms-wiki.wikidot.com/entity-165)
+- `death-death-death-death-life` → `entity-91` (http://backrooms-wiki.wikidot.com/entity-91)
 
-*…and 5769 more; see `data/broken_links.json`.*
+*…and 5751 more; see `data/broken_links.json`.*

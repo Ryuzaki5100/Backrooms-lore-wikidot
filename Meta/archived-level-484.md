@@ -8,7 +8,7 @@ rating: 57
 revision: 80
 updated: "31 May 2025 12:44"
 level_class: "Class 0"
-word_count: 698
+word_count: 695
 image: "media/level-484/whiteout.jpeg"
 aliases: ["(ARCHIVED) Level 484 - \"The Witheout\"", "archived:level-484"]
 ---

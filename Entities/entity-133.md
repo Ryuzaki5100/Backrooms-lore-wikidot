@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "_trim", "blanche", "entity", "frien
 rating: 27
 revision: 25
 updated: "02 Nov 2026 15:31"
-word_count: 5308
+word_count: 5307
 image: "media/entity-133/mail.png"
 aliases: ["Entity 133 - \"The Mail Carrier\"", "entity-133"]
 ---
@@ -46,7 +46,7 @@ aliases: ["Entity 133 - \"The Mail Carrier\"", "entity-133"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  This article is outdated!  Habitat(s): Majority  Description:  Behaviors:  Biology:  Within the Backrooms:  In the Frontrooms:  Discovery:  Casualties caused by The Mail Carrier:  Sightings:  The "Mail":  Motives/Objectives:  The Cycle Theory:  Possible Masters?:  Do's:  Don't: |
+| Fold  Table of Contents  This article is outdated!  Habitat(s): Majority  Description:  Behaviors:  Biology:  Within the Backrooms:  In the Frontrooms:  Discovery:  Casualties caused by The Mail Carrier:  Sightings:  The "Mail":  Motives/Objectives:  The Cycle Theory:  Possible Masters?:  Do's:  Don't: |
 
 ---
 
@@ -666,7 +666,7 @@ Cite this page as:
 > **Name:** mail
 > **Author:** [Starnest](https://www.wikidot.com/user:info/starnest)
 > **License:** CC-BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/entity-133/mail.png](media/entity-133/mail.png)
+> **Source Link:** [[media/entity-133/mail.png|https://backrooms-wiki.wdfiles.com/local--files/entity-133/mail.png]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

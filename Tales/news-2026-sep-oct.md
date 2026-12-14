@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "news"]
 rating: 7
 revision: 2
 updated: "12 Nov 2026 13:57"
-word_count: 2068
+word_count: 2033
 image: "media/news-2025-05/banner_right.png"
 aliases: ["Sep & Oct 2026 Backrooms Report", "news-2026-sep-oct"]
 ---
@@ -35,31 +35,11 @@ Rate
 
 Discussion
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-Fold
-
-Thank you
-
-[Yesserning](https://www.wikidot.com/user:info/yesserning) 12 Nov 2026 15:49
-
-Thank you for your hard work as always
-
-**Reply**
-Options
-
-Unfold
-Thank you by [Yesserning](https://www.wikidot.com/user:info/yesserning), 12 Nov 2026 15:49
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 > [!quote] Excerpt
 > Hello TS, you know the drill, it's time for your 2-month dosage of the latest and greatest in site news. Presented by yours truly, [pnn wepm](https://www.wikidot.com/user:info/pnn-wepm), who is accompanied this month by [Reondesu](https://www.wikidot.com/user:info/reondesu)[^1], [DrAkimoto](https://www.wikidot.com/user:info/drakimoto)[^2], and [Sinnamire](https://www.wikidot.com/user:info/sinnamire)[^3].
@@ -68,7 +48,6 @@ Delete
 > # Wish Contest 2026
 >
 > ![[media/wishcon2026/Tessstar.png|Tess is making a wish.]]
->
 >
 > Have you ever had an idea that you thought was so damn awesome but just couldn’t put it on paper, or maybe you just want certain concepts to be written about? Well you are in luck! This "[[wishcon2026|Wishcon]]" allowed for anyone to submit up to three wishes, and participants to pick up these wishes to write about: a creative paradise.
 >

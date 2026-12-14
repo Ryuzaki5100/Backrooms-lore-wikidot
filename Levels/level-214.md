@@ -8,7 +8,7 @@ rating: 33
 revision: 19
 updated: "31 May 2025 12:35"
 level_class: "Class 1"
-word_count: 2317
+word_count: 2314
 image: "media/level-214/confession.jpg"
 aliases: ["Level 214 - \"The Garden of Confession\"", "level-214"]
 ---
@@ -138,7 +138,7 @@ Cite this page as:
 > **Name:** confession
 > **Author:** RoseMonsignor
 > **License:** CC-BY-SA 3.0.
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-214/confession.jpg](media/level-214/confession.jpg)
+> **Source Link:** [[media/level-214/confession.jpg|https://backrooms-wiki.wdfiles.com/local--files/level-214/confession.jpg]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

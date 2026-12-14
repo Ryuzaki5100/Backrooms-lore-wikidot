@@ -8,7 +8,7 @@ rating: 30
 revision: 23
 updated: "02 Nov 2026 15:33"
 word_count: 2763
-image: "media/storage-unit-2/Books"
+image: "media/storage-unit-2/Books.jpg"
 aliases: ["Cracks", "cracks"]
 ---
 
@@ -23,7 +23,7 @@ aliases: ["Cracks", "cracks"]
 ---
 
 Cracks
-![[media/storage-unit-2/Books|Books]]
+![[media/storage-unit-2/Books.jpg|Books]]
 
 
 ---

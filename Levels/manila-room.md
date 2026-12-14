@@ -8,7 +8,7 @@ rating: 53
 revision: 34
 updated: "31 Oct 2026 04:36"
 level_class: "Class 0"
-word_count: 4613
+word_count: 4612
 image: "media/manila-room/The_Backrooms_-_Digitally_Rendered.png"
 aliases: ["The Manila Room", "manila-room"]
 ---
@@ -209,7 +209,6 @@ In 2017, Phoenix Casey, a staff member of the I.M.B.H. who is well known on the 
 > I am proud to announce that I am founding the Manila Mary Foundation.
 >
 > ![[media/manila-room/Manila%20Mary%20Foundation%20Logo%20Fixed.png|Manila Mary Foundation Logo]]
->
 >
 > With a team of volunteers, we will periodically visit the Manila Room, place documents explaining how to survive the Backrooms, bottles of [[object-1|Almond Water]], and resources necessary to help thousands of people persevere.
 >

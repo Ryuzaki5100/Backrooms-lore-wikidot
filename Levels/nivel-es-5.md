@@ -8,7 +8,7 @@ rating: 9
 revision: 14
 updated: "09 Jul 2026 15:27"
 level_class: "Class 2"
-word_count: 617
+word_count: 614
 image: "media/nivel-es-5/Level5-medium.jpg"
 aliases: ["Level ES-5 - \"City in the Gloom\"", "nivel-es-5"]
 ---

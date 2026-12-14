@@ -8,7 +8,7 @@ rating: 54
 revision: 31
 updated: "02 Nov 2026 15:27"
 level_class: "Class 3"
-word_count: 1740
+word_count: 1737
 image: "media/level-852/liminalaf.jpg"
 aliases: ["Level 852 - \"Retail Therapy\"", "level-852"]
 ---

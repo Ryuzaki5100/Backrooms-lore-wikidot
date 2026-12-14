@@ -8,7 +8,7 @@ rating: 250
 revision: 190
 updated: "07 Aug 2026 06:33"
 level_class: "Class 1"
-word_count: 2438
+word_count: 2435
 image: "media/archived-level-11/Level-11.jpg"
 aliases: ["(ARCHIVED) Level 11 - \"The Endless City\"", "archived:level-11"]
 ---

@@ -8,7 +8,7 @@ rating: 30
 revision: 12
 updated: "02 Nov 2026 15:44"
 level_class: "Class 0"
-word_count: 4323
+word_count: 4320
 image: "media/fragment-level-608-0/smolmeod.png"
 aliases: ["Level 608 - \"The Trove of Their Hobby\"", "level-608"]
 ---
@@ -47,7 +47,7 @@ It is important to note that this article has been heavily modified by forces ou
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Singular, Harmless Entity Presence .
+> - Singular, Harmless Entity Presence.
 
 ## **Description**
 

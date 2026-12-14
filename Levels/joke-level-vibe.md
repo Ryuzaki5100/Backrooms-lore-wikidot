@@ -8,7 +8,7 @@ rating: 230
 revision: 34
 updated: "10 Oct 2026 04:19"
 level_class: "Class Other"
-word_count: 357
+word_count: 354
 image: "media/drbobtail3/vibe.jpg"
 aliases: ["Joke Level 𝙫𝙞𝙗𝙚", "joke-level-vibe"]
 ---
@@ -27,9 +27,9 @@ aliases: ["Joke Level 𝙫𝙞𝙗𝙚", "joke-level-vibe"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Class vibe**
 >
-> - chillin .
-> - what the kids would call a mood .
-> - daydreaming .
+> - chillin.
+> - what the kids would call a mood.
+> - daydreaming.
 ![[media/drbobtail3/vibe.jpg]]
 
 *still chill 𝘴𝘵𝘪𝘭𝘭 𝘤𝘩𝘪𝘭𝘭*

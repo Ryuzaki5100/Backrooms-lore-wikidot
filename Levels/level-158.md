@@ -8,7 +8,7 @@ rating: 94
 revision: 57
 updated: "02 Nov 2026 15:20"
 level_class: "Class Other"
-word_count: 3162
+word_count: 3159
 image: "media/level-158/ONSLAUGHT_STATION_BABEY.png"
 aliases: ["Level 158 - \"ONSLAUGHT STATION\"", "level-158"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 158 - \"ONSLAUGHT STATION\"", "level-158"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: CLASS WICKED**
 >
-> - CHILLAX WITH OTHERS .
-> - RACK UP SOME WICKED SCOREZ .
-> - PREPARE TO FEEL THE ONSLAUGHT .
+> - CHILLAX WITH OTHERS.
+> - RACK UP SOME WICKED SCOREZ.
+> - PREPARE TO FEEL THE ONSLAUGHT.
 ![[media/level-158/ONSLAUGHT_STATION_BABEY.png]]
 
 *One of the many posters scattered across the level.*
@@ -196,7 +196,7 @@ Cite this page as:
 > **Name:** ONSLAUGHT STATION BABEY
 > **Author:** [GhostlyGlyphs](https://www.wikidot.com/user:info/ghostlyglyphs)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [http://backrooms-wiki.wikidot.com/local--files/level-158/ONSLAUGHT_STATION_BABEY.png](media/level-158/ONSLAUGHT_STATION_BABEY.png)
+> **Source Link:** [[media/level-158/ONSLAUGHT_STATION_BABEY.png|http://backrooms-wiki.wikidot.com/local--files/level-158/ONSLAUGHT_STATION_BABEY.png]]
 
 > **Name:** OS TOP 10 LEADERBOARD
 > **Author:** [GhostlyGlyphs](https://www.wikidot.com/user:info/ghostlyglyphs)

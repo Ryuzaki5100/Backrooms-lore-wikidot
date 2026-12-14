@@ -8,7 +8,7 @@ rating: 169
 revision: 61
 updated: "17 Oct 2026 11:55"
 level_class: "Class 3"
-word_count: 2041
+word_count: 2038
 image: "media/blue-channel/unfinishedarea.jpg"
 aliases: ["Unnumbered Level - \"The Blue Channel\"", "blue-channel"]
 ---

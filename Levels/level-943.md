@@ -8,7 +8,7 @@ rating: 26
 revision: 20
 updated: "08 Oct 2026 07:51"
 level_class: "Class Deadzone"
-word_count: 7454
+word_count: 7450
 image: "media/_external/live.staticflickr.com/5894c995ad-49701409958_37f64980da_z.jpg"
 aliases: ["Level 943 - \"The Rotting Folk\"", "level-943"]
 ---
@@ -24,8 +24,8 @@ aliases: ["Level 943 - \"The Rotting Folk\"", "level-943"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Quarantined .
-> - Entity Infestation .
+> - Quarantined.
+> - Entity Infestation.
 > ---
 >
 > The following mix of notes and footage are from Marie Reyes, an epidemiologist who was stationed within [[level-9|Level 9]] to watch, study, research, and potentially contain or destroy the entrance to **Level 943**. The level's exterior has since been burnt to the ground, but we have decided to display this information in the case another entrance exists.
@@ -40,7 +40,7 @@ aliases: ["Level 943 - \"The Rotting Folk\"", "level-943"]
 >
 > ---
 
-FoldUnfold
+Fold
 
 Table of Contents
 

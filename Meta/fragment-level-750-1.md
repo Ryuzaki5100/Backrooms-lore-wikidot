@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 14
 updated: "20 Nov 2026 11:14"
-word_count: 911
+word_count: 908
 image: "media/fragment-level-750-1/bar2.jpg"
 aliases: ["The Backrooms", "fragment:level-750-1"]
 ---
@@ -21,9 +21,9 @@ aliases: ["The Backrooms", "fragment:level-750-1"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Ψ**
 >
-> - Safe .
-> - Unsecure .
-> - Psychological Hazard .
+> - Safe.
+> - Unsecure.
+> - Psychological Hazard.
 
 **The Infinite Nightclub** is a massive, modern nightclub complex. Although classified into three areas, every no-clip into level 750 leads directly to the Bar.
 

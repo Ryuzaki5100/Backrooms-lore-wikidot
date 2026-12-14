@@ -8,7 +8,7 @@ rating: 42
 revision: 27
 updated: "20 May 2026 19:14"
 level_class: "Class Pending"
-word_count: 847
+word_count: 844
 image: "media/level-831/level831.jpg"
 aliases: ["Level 831 - \"Destroyed Laboratory\"", "level-831"]
 ---

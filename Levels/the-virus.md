@@ -8,7 +8,7 @@ rating: 22
 revision: 12
 updated: "08 Oct 2026 08:04"
 level_class: "Class ?"
-word_count: 2664
+word_count: 2661
 image: "media/the-virus/virus.png"
 aliases: ["Unnumbered Level - \"The Virus Beyond the Door\"", "the-virus"]
 ---
@@ -26,9 +26,9 @@ aliases: ["Unnumbered Level - \"The Virus Beyond the Door\"", "the-virus"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: n/a**
 >
-> - Contagion Hazard .
-> - Reality Hazard .
-> - Cessation of Existence .
+> - Contagion Hazard.
+> - Reality Hazard.
+> - Cessation of Existence.
 
 This place, if it is one, is the M.E.G.'s folly.
 

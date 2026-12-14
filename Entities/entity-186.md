@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "comedy", "entity", "entity-18", "fe
 rating: 35
 revision: 10
 updated: "15 May 2026 18:11"
-word_count: 1077
+word_count: 1076
 image: "media/the-rockstar/It's Me Roachie.jpg"
 aliases: ["Entity 186 - \"The Rockstar\"", "entity-186"]
 ---
@@ -219,7 +219,6 @@ To: moc.liamkcab|ecivresremotsucletohrorret#moc.liamkcab|ecivresremotsucletohror
 ---
 
 ![[media/the-rockstar/Rockstar's%20Invitation%202.png|A drawing of an rock show invitation The Rockstar personally drew for the beast, featuring other terror hotel entities]]
-
 
 Would love to see you there, Mr. Beastman!
 - Yours truly

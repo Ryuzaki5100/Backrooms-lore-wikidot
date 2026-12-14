@@ -8,7 +8,7 @@ rating: 68
 revision: 62
 updated: "08 Oct 2026 10:57"
 level_class: "Class Other"
-word_count: 1189
+word_count: 1186
 image: "media/the-crypt-reality/Level-9982.jpg"
 aliases: ["Unnumbered Level - \"The Crypt Reality\"", "the-crypt-reality"]
 ---
@@ -48,9 +48,9 @@ aliases: ["Unnumbered Level - \"The Crypt Reality\"", "the-crypt-reality"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Contested [non-human]**
 >
-> - Entity Superiority .
-> - Unsecure .
-> - Unsafe Conditions for Humanity .
+> - Entity Superiority.
+> - Unsecure.
+> - Unsafe Conditions for Humanity.
 > **NOTE**
 > The following information for The Crypt Reality has been discovered by high-tech drones made by the M.E.G.. The conditions of this level are almost impossible to survive in. The Crypt Reality is controlled and ruled by Entity 100, who has agreed to let us send in the drone into the level for a limited amount of time.
 > **Keep this with an open mind.**

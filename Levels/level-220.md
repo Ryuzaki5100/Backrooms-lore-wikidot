@@ -8,7 +8,7 @@ rating: 9
 revision: 31
 updated: "07 Oct 2026 14:16"
 level_class: "Class 4"
-word_count: 1957
+word_count: 1954
 image: "media/level-220/Cave3-medium.jpg"
 aliases: ["Level 220 - \"The Dirt Laboratory\"", "level-220"]
 ---

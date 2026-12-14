@@ -8,7 +8,7 @@ rating: 32
 revision: 29
 updated: "10 Nov 2026 01:01"
 level_class: "Class ?"
-word_count: 762
+word_count: 759
 image: "media/_external/live.staticflickr.com/ea5a521044-3442714108_d968afca5e_b.jpg"
 aliases: ["Level 550 - \"The Video\"", "archived:level-550"]
 ---

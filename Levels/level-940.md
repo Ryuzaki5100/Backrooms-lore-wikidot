@@ -8,7 +8,7 @@ rating: 67
 revision: 47
 updated: "08 Oct 2026 07:51"
 level_class: "Class ?"
-word_count: 2955
+word_count: 2952
 image: "media/level-940/red-lights.jpg"
 aliases: ["Level 940 - \"Lost and Forgotten\"", "level-940"]
 ---

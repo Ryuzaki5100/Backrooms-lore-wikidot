@@ -8,7 +8,7 @@ rating: 20
 revision: 30
 updated: "02 Nov 2026 15:28"
 level_class: "Class 0"
-word_count: 855
+word_count: 852
 image: "media/level-281/Field.jpg"
 aliases: ["Level 281 - \"To Keep Loneliness at Bay\"", "level-281"]
 ---
@@ -50,7 +50,7 @@ Listen, dear friend, I have a proposal for you.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Minimal Entity Count .
+> - Minimal Entity Count.
 ![[media/level-281/Field.jpg]]
 
 *The landscape of Level 281.*

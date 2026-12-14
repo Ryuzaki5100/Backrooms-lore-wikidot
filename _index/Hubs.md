@@ -14,7 +14,6 @@ Guides, lists and community portals.
 | [[backrooms-remodeling-co|Backrooms Remodeling Co]] | 91 |
 | [[backrooms-robotics|Backrooms Robotics]] | 29 |
 | [[bannercon2025|Bannercon 2025]] | 13 |
-| [[black-knights|Black Knights]] | 35 |
 | [[blurbcon|Blurbcon]] | 24 |
 | [[canonicon2024|Canonicon2024]] | 33 |
 | [[canons|Canons]] |  |
@@ -28,11 +27,8 @@ Guides, lists and community portals.
 | [[contest-entity-1-2020|Contest Entity-1 2020]] |  |
 | [[contest-sub-layer-2020|Contest Sub Layer 2020]] |  |
 | [[contest-survival-difficulty-2020|Contest Survival Difficulty 2020]] |  |
-| [[cov-canon-hub|Cov Canon Hub]] | 33 |
 | [[search-site|CROM Search]] |  |
 | [[dark-theme|Dark Theme]] |  |
-| [[decay-canon-hub|Decay Canon Hub]] | 40 |
-| [[desolation-canon-hub|Desolation Canon Hub]] | 39 |
 | [[distorted-apotheosis|Distorted Apotheosis Hub]] | 23 |
 | [[dream-gate-hub|Dream Gate Hub]] | 14 |
 | [[duelcon2025|Duelcon2025]] |  |
@@ -43,7 +39,6 @@ Guides, lists and community portals.
 | [[followers-of-jerry|Followers of Jerry]] | 59 |
 | [[font-vote|Font Vote]] | 28 |
 | [[french-hub|French Hub]] |  |
-| [[frontrooms-canon|Frontrooms Canon]] | 34 |
 | [[german-hub|German Hub]] |  |
 | [[giftbash|GiftBash: The Secret Santa Mini-Event!]] | 15 |
 | [[glossary|Glossary Event 2026]] |  |
@@ -54,7 +49,6 @@ Guides, lists and community portals.
 | [[how-many-pages|How Many Pages?]] |  |
 | [[staff-image-replacements|Image Replacements]] |  |
 | [[indonesian-hub|Indonesian Hub]] | 14 |
-| [[industrialization-canon-hub|INDUSTRIALIZATION CANON]] | 50 |
 | [[italian-hub|Italian Hub]] |  |
 | [[joke-entries|Joke Entries]] |  |
 | [[level-c-1|Level C-1]] | 5 |
@@ -67,15 +61,11 @@ Guides, lists and community portals.
 | [[meet-the-staff|Meet The Staff]] |  |
 | [[minimalism-contest-2021|Minimalism Contest 2021]] |  |
 | [[most-recently-created|Most Recently Created]] |  |
-| [[multiverse-canon|Multiverse Canon]] | 37 |
 | [[news-archive|News Archive]] |  |
 | [[no-laughing-matter|No Laughing Matter]] | 31 |
 | [[objectcon2022|Object Contest 2022]] |  |
 | [[objects|Objects]] |  |
-| [[origins|Origins]] | 28 |
 | [[page-of-the-week-archive|Page of the Week Archive]] |  |
-| [[system-page-tags|Page Tags]] |  |
-| [[pantheon-hub|Pantheon Hub]] | 43 |
 | [[poi-s|Persons of Interest]] |  |
 | [[phenomena|Phenomena]] |  |
 | [[phenomecon2023|Phenomena Contest 2023]] |  |
@@ -90,17 +80,14 @@ Guides, lists and community portals.
 | [[scrapcon2022|Scrap Contest 2022]] |  |
 | [[secret-santa-2024|Secret Santa 2024]] |  |
 | [[series-and-subclusters-hub|Series and Subclusters Hub]] |  |
-| [[simulation-canon|Simulation Canon]] | 24 |
 | [[spanish-hub|Spanish Hub]] |  |
 | [[spooky-contest-2021|Spooky Contest 2021]] |  |
 | [[slcon2024|Sub-Layer Writing Contest 2024]] | 38 |
 | [[sca|Supplying and Communications Agency]] | 32 |
-| [[tag-guide|Tag Guide]] |  |
 | [[tag-search|Tag Search]] |  |
 | [[tales|Tales]] |  |
 | [[tales-by-date|Tales By Date]] |  |
 | [[tales-by-title|Tales By Title]] |  |
-| [[terror-hotel|Terror Hotel Canon Hub]] | 43 |
 | [[thai-hub|Thai Hub]] |  |
 | [[b-n-t-g|The B.N.T.G.]] | 58 |
 | [[the-b-n-t-g|The B.N.T.G.]] | 58 |
@@ -108,7 +95,6 @@ Guides, lists and community portals.
 | [[start|The Backrooms Wiki]] |  |
 | [[pride-2025|The Backrooms Wiki Pride 2025 Showcase]] |  |
 | [[the-completionists|The Completionists]] | 36 |
-| [[the-council|The Council]] | 12 |
 | [[the-eternal-repository|The Eternal Repository]] | 36 |
 | [[the-eyes-of-argos|The Eyes Of Argos]] | 85 |
 | [[the-kalag-institute|The Kalag Institute]] | 42 |
@@ -124,7 +110,6 @@ Guides, lists and community portals.
 | [[translation-hub|Translations Hub]] |  |
 | [[translations-hub|Translations Hub]] |  |
 | [[underread-and-underrated|Underread and Underrated]] |  |
-| [[un-masked-canon-hub|UnMasked Canon Hub]] | 36 |
 | [[unnumbered-entities|Unnumbered Entities]] |  |
 | [[unnumbered-levels|Unnumbered Levels]] |  |
 | [[valentine2026|Valentine Blitz 2026]] | 24 |

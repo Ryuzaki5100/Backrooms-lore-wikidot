@@ -8,7 +8,7 @@ rating: 46
 revision: 36
 updated: "16 Jul 2026 16:31"
 level_class: "Class 1"
-word_count: 770
+word_count: 767
 image: "media/archived-level-241/Brighter-medium.jpg"
 aliases: ["(ARCHIVED) Level 241 - \"All Dogs Go To...\"", "archived:level-241"]
 ---
@@ -17,7 +17,7 @@ aliases: ["(ARCHIVED) Level 241 - \"All Dogs Go To...\"", "archived:level-241"]
 
 > [!abstract] (ARCHIVED) Level 241 - "All Dogs Go To..."
 > **Type:** Meta · **Class 1** · **Rating:** +46
-> Updated 16 Jul 2026 · rev 36 · 4 min read
+> Updated 16 Jul 2026 · rev 36 · 3 min read
 > **Tags:** `archived` · `commercial` · `level` · `nostalgia`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/archived:level-241)
 

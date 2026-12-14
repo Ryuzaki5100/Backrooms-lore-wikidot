@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "jam2025", "level", "roadway"]
 rating: 24
 revision: 7
 updated: "25 May 2025 10:54"
-word_count: 658
+word_count: 655
 image: "media/level-471/471image-medium.jpg"
 aliases: ["Level 471 - \"Webbed Highways\"", "level-471"]
 ---

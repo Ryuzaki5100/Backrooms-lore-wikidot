@@ -202,7 +202,7 @@ Francisque Alberici, also known by his alias, "Father Pigeon", is a high-ranking
 
 ##### Profile: [[fogel|FOGEL]] STATUS: ACTIVE ⬤
 
-![[media/poi-s/FOGEL|FOGEL]]
+![[media/poi-s/FOGEL.png|FOGEL]]
 
 #### Alias(es): Viktor Valentin, The Master Administrator
 

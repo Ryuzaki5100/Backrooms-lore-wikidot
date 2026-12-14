@@ -328,7 +328,7 @@ Image: An image which was added to the General Public Database before the upload
 **[[level-191|Level 191]]**
 Featured author: [The Son of Man](https://www.wikidot.com/user:info/the-son-of-man)
 
-![[media/level-191/191-1|191-1]]
+![[media/level-191/191-1.png|191-1]]
 
 *Level 191 is a large underground complex. While superficially similar to a hydroelectric plant, the level is incapable of actually generating energy. Regardless of how you got here, remember: **there are no rules of engagement**.*
 Image: Section of Level 191. Note the shaft descending into the Lower Quarters.

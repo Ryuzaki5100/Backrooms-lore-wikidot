@@ -8,7 +8,7 @@ rating: 41
 revision: 61
 updated: "07 May 2026 20:48"
 level_class: "Rarity: Common"
-word_count: 5648
+word_count: 5647
 image: "media/object-94/backos-logo.png"
 aliases: ["Object 94: \"Back OS™\"", "object-94"]
 ---
@@ -107,7 +107,7 @@ Name: Where Everything Originates From
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Description and Characteristics  Features and Default Applications  Back OS™ Source Code  Network and Cybersecurity  Operation Yellow Wire  The "Liminal Echo" Theory  Easter Eggs |
+| Fold  Table of Contents  Description and Characteristics  Features and Default Applications  Back OS™ Source Code  Network and Cybersecurity  Operation Yellow Wire  The "Liminal Echo" Theory  Easter Eggs |
 
 *"Frozen in time, a vestige of a bygone era, yet still anchored in our minds."*
 
@@ -763,7 +763,7 @@ Cite this page as:
 > **Name:** Backos Ads 4
 > **Author:** [Charles Delameuh](https://www.wikidot.com/user:info/charles-delameuh)
 > **License:** [CC BY 4.0](https://creativecommons.org/licenses/3.0/)
-> **Source Link:** [http://delameuh.wikidot.com/local--files/gallery4/Backos-ad-4](media/gallery4/Backos-ad-4)
+> **Source Link:** [[media/gallery4/Backos-ad-4.png|http://delameuh.wikidot.com/local--files/gallery4/Backos-ad-4]]
 > **Additional Information:** The Penrose triangle is licensed under CC-BY-SA 4.0 ([https://commons.wikimedia.org/wiki/File:Penrose_Triangle.png](media/_external/commons.wikimedia.org/6d23c4bd4a-File-Penrose_Triangle.png))
 
 > **Filename: LEVEL FUN**

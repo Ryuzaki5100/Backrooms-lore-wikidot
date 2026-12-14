@@ -8,7 +8,7 @@ rating: 42
 revision: 22
 updated: "29 Jun 2026 21:27"
 level_class: "Class Habitable"
-word_count: 2505
+word_count: 2502
 image: "media/level-213/dining.jpeg-medium.jpg"
 aliases: ["Level 213 - \"Ollie's\"", "level-213"]
 ---
@@ -184,7 +184,7 @@ Cite this page as:
 > **Filename:** logo.jpeg
 > **Author:** [RoseMonsignor](https://www.wikidot.com/user:info/rosemonsignor)
 > **License:** CC-BY-SA 3.0
-> **Source Link:** [http://backrooms-wiki.wikidot.com/local--files/level-213/logo.jpeg](media/level-213/logo.jpeg)
+> **Source Link:** [[media/level-213/logo.jpeg|http://backrooms-wiki.wikidot.com/local--files/level-213/logo.jpeg]]
 
 > **Filename:** menu.jpeg
 > **Author:** [RoseMonsignor](https://www.wikidot.com/user:info/rosemonsignor)

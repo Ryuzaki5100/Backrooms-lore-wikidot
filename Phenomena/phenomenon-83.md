@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "_title", "contest-winner", "featured", "john-rhineha
 rating: 29
 revision: 18
 updated: "08 Dec 2026 19:47"
-word_count: 1642
+word_count: 1640
 image: "media/phenomenon-83/partygoerdarla.jpg"
 aliases: ["Phenomenon 83 - \"Cupid's Arrow\"", "phenomenon-83"]
 ---
@@ -48,8 +48,6 @@ Weeks
 
 
 Severe to lethal
-
-
 
 
 #### Description:

@@ -8,7 +8,7 @@ rating: 27
 revision: 14
 updated: "25 Sep 2026 18:22"
 level_class: "Class Other"
-word_count: 2031
+word_count: 2025
 image: "media/level-42/Pier (Exo).webp"
 aliases: ["Level 42 - \"a place of interest\"", "level-42"]
 ---
@@ -59,7 +59,6 @@ Level XXX is a place that has been discovered.
 This is an unfinisheddraft. more text to be added
 
 ![[media/level-42/Pier%20(Exo).webp|Black and white image of a foggy pier.]]
-
 
 Level XXX houses several structures. They do not follow conventional laws of human architecture. They come in a range of sizes and appearances, though none are particularly notable. Their foundations are submerged under each other, stacking atop one another in a manner akin to the branching of trees.[^3] The ground appears difficult to tread on despite no outwardly noticeable features. Level XXX appears structurally distressed by them.
 
@@ -123,7 +122,6 @@ i dont feel like me
 
 ![[media/level-42/Pier2.png|Black and white image of a dark, foggy pier with heavy noise]]
 
-
 There is a pier.
 
 
@@ -161,7 +159,6 @@ There's something. Under my feet. Like a puddle I can feel in my bones.
 </details>
 
 ![[media/level-42/Pier3.png|Extremely distorted and noisy image of a dark, foggy pier.]]
-
 
 What makes a pier? This can and cannot be determined. That is not a distinct category. There is understanding.
 

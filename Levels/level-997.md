@@ -8,7 +8,7 @@ rating: 49
 revision: 59
 updated: "10 Oct 2026 04:09"
 level_class: "Class Other"
-word_count: 5185
+word_count: 5181
 image: "media/_external/live.staticflickr.com/4f0d5e44cb-53797113711_6cb9719d42_m.jpg"
 aliases: ["Level 997 - \"The Gates of Heaven\"", "level-997"]
 ---
@@ -23,7 +23,7 @@ aliases: ["Level 997 - \"The Gates of Heaven\"", "level-997"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Introduction  Description  Sector 1 - A Derelict Space Station  Sector 2 - Party Rooms  Sector 3 - A Quiet Space Station  Entity  Additional Documents  Operation Brightstar  Operation Dark Travel  Operation Liberation  Bases, Outposts and Communities  Entrances And Exits |
+| Fold  Table of Contents  Introduction  Description  Sector 1 - A Derelict Space Station  Sector 2 - Party Rooms  Sector 3 - A Quiet Space Station  Entity  Additional Documents  Operation Brightstar  Operation Dark Travel  Operation Liberation  Bases, Outposts and Communities  Entrances And Exits |
 
 Level 997: "Dark Travel"
 
@@ -65,9 +65,9 @@ Paradise 997: "The Gates of Heaven"
   > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: omega**
 >
-> - Classified Documentation .
-> - Covert Operations .
-> - Entity Domination .
+> - Classified Documentation.
+> - Covert Operations.
+> - Entity Domination.
 
   **Security Classification: SECRET**
 

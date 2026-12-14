@@ -8,7 +8,7 @@ rating: 29
 revision: 13
 updated: "02 Nov 2026 15:43"
 level_class: "Class 4"
-word_count: 2038
+word_count: 2035
 aliases: ["Level 451 - \"A Picture of The Past\"", "level-451"]
 ---
 

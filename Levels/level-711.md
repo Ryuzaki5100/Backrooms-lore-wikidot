@@ -8,7 +8,7 @@ rating: 34
 revision: 22
 updated: "02 Nov 2026 15:33"
 level_class: "Class Other"
-word_count: 2051
+word_count: 2048
 image: "media/level-711/shipwreck.jpeg-medium.jpg"
 aliases: ["Level 711 - \"Abandoned Isles\"", "level-711"]
 ---

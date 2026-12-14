@@ -8,7 +8,7 @@ rating: 30
 revision: 22
 updated: "09 Dec 2024 00:40"
 word_count: 426
-image: "media/the-lemonade-stand/lemo"
+image: "media/the-lemonade-stand/lemo.png"
 aliases: ["The Lemonade Stand", "the-lemonade-stand"]
 ---
 
@@ -28,7 +28,7 @@ aliases: ["The Lemonade Stand", "the-lemonade-stand"]
 
 ##### Does my lemon-colored text hurt your poor untrained eyes? Oh well.
 
-![[media/the-lemonade-stand/lemo]]
+![[media/the-lemonade-stand/lemo.png]]
 
 *Hey look! Its me!*
 

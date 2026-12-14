@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "_title", "_trim", "comedy", "entity", "friendly", "h
 rating: 34
 revision: 20
 updated: "07 Aug 2026 12:54"
-word_count: 1712
+word_count: 1711
 aliases: ["Entity 160 - \"Showcase presents the super-team supreme: The Backrooms Batallion!\"", "entity-160"]
 ---
 
@@ -19,7 +19,7 @@ aliases: ["Entity 160 - \"Showcase presents the super-team supreme: The Backroom
 > **Tags:** `comedy` · `entity` · `friendly` · `hostile` · `humanoid` · `sapient` · `wonder`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/entity-160)
 
-FoldUnfold
+Fold
 
 Table of Contents
 

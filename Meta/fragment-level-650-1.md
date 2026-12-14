@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 22
 updated: "16 Aug 2026 00:29"
-word_count: 1481
+word_count: 1478
 image: "media/level-650/Flag.png"
 aliases: ["fragment:level-650-1"]
 ---
@@ -21,9 +21,9 @@ aliases: ["fragment:level-650-1"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Capital**
 >
-> - Bovetan Central Government .
-> - Highly Established Infrastructure .
-> - Heart of the Nation .
+> - Bovetan Central Government.
+> - Highly Established Infrastructure.
+> - Heart of the Nation.
 
 Level 650 is the capital of the Republic of Boveta, named after a rumored nation that unites the Backrooms.
 

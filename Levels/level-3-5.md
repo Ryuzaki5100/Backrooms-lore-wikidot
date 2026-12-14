@@ -8,8 +8,8 @@ rating: 60
 revision: 42
 updated: "25 Oct 2026 09:17"
 level_class: "Class 4"
-word_count: 847
-image: "media/_external/upload.wikimedia.org/0e1880c019-Lightning_storm_over_Boston_-_NOAA.jpg"
+word_count: 846
+image: "media/level-3-5/theoldesthouse.jpg"
 aliases: ["Level 3.5 - \"Electropolis\"", "level-3-5"]
 ---
 
@@ -22,10 +22,6 @@ aliases: ["Level 3.5 - \"Electropolis\"", "level-3-5"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-3-5)
 
 > *If there were no thunder, men would have little fear of lightning.*
-
-![[media/_external/upload.wikimedia.org/0e1880c019-Lightning_storm_over_Boston_-_NOAA.jpg]]
-
-*Wrath.*
 
 exotichive
 

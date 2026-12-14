@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "essay"]
 rating: 45
 revision: 13
 updated: "02 Nov 2026 15:42"
-word_count: 4348
+word_count: 4347
 aliases: ["How To Make Your Draft More Interesting", "how-to-make-your-draft-more-interesting"]
 ---
 
@@ -37,7 +37,7 @@ Throughout this essay, I will be using many examples from articles that I've wri
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Asking Questions:  Connections:  Character:  Emotions:  Narrative:  Inspiration:  Know When To Try Something Else:  Common Pitfalls:  Details ≠ Lore:  Less Is More:  Exploration Logs & Interviews:  Format Screws:  Conclusion: |
+| Fold  Table of Contents  Asking Questions:  Connections:  Character:  Emotions:  Narrative:  Inspiration:  Know When To Try Something Else:  Common Pitfalls:  Details ≠ Lore:  Less Is More:  Exploration Logs & Interviews:  Format Screws:  Conclusion: |
 
 ## Asking Questions:
 

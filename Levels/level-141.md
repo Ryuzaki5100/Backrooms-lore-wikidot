@@ -8,7 +8,7 @@ rating: 21
 revision: 151
 updated: "19 Apr 2026 03:43"
 level_class: "Class 4"
-word_count: 3378
+word_count: 3375
 image: "media/level-141/BoilerNew.jpg"
 aliases: ["Level 141 - \"The Boiler Rooms\"", "level-141"]
 ---

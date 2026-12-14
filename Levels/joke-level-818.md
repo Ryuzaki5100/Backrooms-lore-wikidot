@@ -8,7 +8,7 @@ rating: 94
 revision: 24
 updated: "08 Oct 2026 11:12"
 level_class: "Class Other"
-word_count: 817
+word_count: 814
 image: "media/_external/api.openverse.engineering/1047fc96fd-file.jpg"
 aliases: ["Joke Level 818", "joke-level-818"]
 ---
@@ -45,9 +45,9 @@ Alright, next up… Level class… Eh, who cares?
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Epic**
 >
-> - Secured Article .
-> - Totally Greenlighted .
-> - Epic Level .
+> - Secured Article.
+> - Totally Greenlighted.
+> - Epic Level.
 
 Can't forget to photoshop in an image that slightly resembles something from the level.
 

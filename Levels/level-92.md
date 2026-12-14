@@ -8,7 +8,7 @@ rating: 25
 revision: 17
 updated: "10 Oct 2026 04:35"
 level_class: "Class 5"
-word_count: 2245
+word_count: 2242
 image: "media/_external/upload.wikimedia.org/b793d8faa1-1920px-NORADBlast-Doors.jpg"
 aliases: ["Level 92 - \"Fallout Shelter\"", "level-92"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 92 - \"Fallout Shelter\"", "level-92"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Active Conflict .
-> - Environmental Hazards .
-> - High Entity Count .
+> - Active Conflict.
+> - Environmental Hazards.
+> - High Entity Count.
 ![[media/_external/upload.wikimedia.org/b793d8faa1-1920px-NORADBlast-Doors.jpg]]
 
 *An area outside MEG Outpost "Nuke Warriors"*

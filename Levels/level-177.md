@@ -8,7 +8,7 @@ rating: 48
 revision: 27
 updated: "13 May 2025 20:01"
 level_class: "Class 2"
-word_count: 1702
+word_count: 1699
 image: "media/gallery/seats.png"
 aliases: ["Level 177 - \"Standing Ovation\"", "level-177"]
 ---

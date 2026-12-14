@@ -8,7 +8,7 @@ rating: 30
 revision: 29
 updated: "02 Nov 2026 15:29"
 level_class: "Class 0"
-word_count: 1386
+word_count: 1383
 image: "media/level-688/688-0.jpg"
 aliases: ["Level 688 - \"Calm Cacophony\"", "level-688"]
 ---

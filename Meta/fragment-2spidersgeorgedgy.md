@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 9
 updated: "29 Dec 2024 22:47"
-word_count: 1939
+word_count: 1938
 image: "media/fragment-2spidersgeorgedgy/Spider.jpg"
 aliases: ["2spidersgeorgedgy", "fragment:2spidersgeorgedgy"]
 ---
@@ -23,7 +23,7 @@ aliases: ["2spidersgeorgedgy", "fragment:2spidersgeorgedgy"]
 
 ---
 
-FoldUnfold
+Fold
 
 Table of Contents
 

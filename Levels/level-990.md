@@ -8,7 +8,7 @@ rating: 69
 revision: 54
 updated: "19 Nov 2026 18:01"
 level_class: "Class Variable"
-word_count: 3095
+word_count: 3092
 image: "media/level-990/Vegetation-medium.jpg"
 aliases: ["Level 990 - \"Overgrown City\"", "level-990"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 990 - \"Overgrown City\"", "level-990"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Variable**
 >
-> - Mysterious Properties .
-> - Scarce Information .
-> - Gradual Changes in Environment .
+> - Mysterious Properties.
+> - Scarce Information.
+> - Gradual Changes in Environment.
 
 ## **Description**
 

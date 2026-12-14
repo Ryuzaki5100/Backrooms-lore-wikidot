@@ -8,7 +8,7 @@ rating: 50
 revision: 30
 updated: "24 Aug 2026 12:12"
 level_class: "Class Habitable"
-word_count: 3288
+word_count: 3285
 image: "media/level-6-31/NEWwhite.png"
 aliases: ["Level 6.31 - \"Pierce the Veil\"", "level-6-31"]
 ---

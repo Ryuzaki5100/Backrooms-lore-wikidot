@@ -8,7 +8,7 @@ rating: 44
 revision: 118
 updated: "18 Oct 2026 05:03"
 level_class: "Class ?"
-word_count: 1579
+word_count: 1576
 image: "media/level-609/decayoriginal.jpg"
 aliases: ["Level 609 - \"The Decay Zone\"", "level-609"]
 ---

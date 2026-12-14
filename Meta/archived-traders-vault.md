@@ -8,7 +8,7 @@ rating: 41
 revision: 41
 updated: "15 Oct 2026 14:11"
 level_class: "Class 1"
-word_count: 473
+word_count: 470
 image: "media/gallery/storage.png"
 aliases: ["(ARCHIVED) Traders Vault", "archived:traders-vault"]
 ---

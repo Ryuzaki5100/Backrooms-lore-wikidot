@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 114
 updated: "12 Nov 2026 13:56"
-word_count: 356
+word_count: 351
 image: "media/wishcon2026/Tessstar.png"
 aliases: ["Announcements", "front-page:announcements"]
 ---
@@ -100,11 +100,6 @@ We are a **collaborative fiction project** that has been running **since 2020**,
 ![[media/front-page-announcements/none-medium.jpg]]
 
 ![[media/front-page-announcements/none-medium.jpg]]
-
-
-
-
-
 
 12345
 

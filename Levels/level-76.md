@@ -8,7 +8,7 @@ rating: 35
 revision: 40
 updated: "20 Aug 2026 12:49"
 level_class: "Class Habitable"
-word_count: 1794
+word_count: 1791
 image: "media/samedo07-1/Back from the Charwood Brink.jpg"
 aliases: ["Level 76 - \"Back from the Charwood Brink\"", "level-76"]
 ---
@@ -70,7 +70,7 @@ The famous hot tea found in this level is named Smoky Steep for the ashy aroma i
 
 #### Smoky Steep Farm
 
-![[media/samedo07-1/Charwood%20Hills|rolling hills with tear fields and grey clouds]]
+![[media/samedo07-1/Charwood%20Hills.jpg|rolling hills with tear fields and grey clouds]]
 
 *Photo of the Smoky Steep Farm area, taken on 09/07/20*
 

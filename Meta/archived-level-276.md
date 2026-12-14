@@ -8,7 +8,7 @@ rating: 47
 revision: 61
 updated: "06 Dec 2025 14:42"
 level_class: "Class 5"
-word_count: 640
+word_count: 637
 image: "media/archived-level-276/NewNewHivePic.png"
 aliases: ["(ARCHIVED) Level 276 - \"The Hive\"", "archived:level-276"]
 ---

@@ -8,7 +8,7 @@ rating: 29
 revision: 30
 updated: "07 Oct 2026 07:13"
 level_class: "Class Habitable"
-word_count: 2747
+word_count: 2738
 image: "media/_external/openclipart.org/6e60629de9-321834.png"
 aliases: ["Level 61 - \"The Backrooms Country Club\"", "level-61"]
 ---
@@ -45,7 +45,6 @@ I was in a level of good vibes, calm winds, and the lovely smell of fresh-cut gr
 >
 > ![[media/_external/openclipart.org/6e60629de9-321834.png|A logo of a man swinging a golf club]]
 >
->
 > *Fancy a holiday?*
 >
 > *Want to be relieved of that typical Backrooms stress?*
@@ -77,7 +76,6 @@ I was in a level of good vibes, calm winds, and the lovely smell of fresh-cut gr
 
 ![[media/level-61/entrance%20picture.jpg|picture of a golf course with a water hazard in the foreground.]]
 
-
 Kiosks began popping up at the start of every hole, colourful and playing annoying, ear-splitting music. Whenever I looked at it, the screen lit up with bubbly letters: 'Become a Member?' I didn't know what 'becoming a member' meant, but it was only a matter of time before I caved and pressed the little 'yes' box beneath the question.
 
 Eventually the marketing got more aggressive, speakers played from trees and shouted out all the 'benefits' of becoming a member.
@@ -103,7 +101,6 @@ He took me to a hand-crafted small town of wood from cut-down trees, built right
 
 ![[media/level-61/village.jpg|picture of log cabins built off the ground with stone steps leading to the entraces.]]
 
-
 Quite a friendly community really; they were dropping some lore of this place, which was pretty cool. They were one of three major communities: The Settled (Them), The Nomads, and The Course's Eye.
 
 The Nomads were a group of wanderers who were quite the opposite of The Settled. Whereas The Settled accepted that there was no way (that was worth it) to leave. And they began a new life… The Nomads could not. They dedicated themselves to finding anything, anything that could be a way out or point to one. They investigated all phenomena with excruciating detail and overthought anything slightly out of the ordinary that happened. Pete told me they set out to the far reaches of the level, trekking to see if they could even find a border or an end to the place. That was a few years ago[^5].
@@ -127,7 +124,6 @@ Adapting to my new life here was weird. Everything about this place is weird. Th
 
 ![[media/level-61/Snowy%20course.jpg|Image of a foggy and snowy golf course.]]
 
-
 The other members of The Settled always told me that there would come a day when I can't get to a new wanderer before they click 'yes', and I'll have to see them plummet to their death. I never truly understood the weight of their words until today. I squinted my eyes through a cluster of trees and saw a little girl. She wasn't accompanied by any adults or anything; she was just by herself… by herself walking up to the kiosk. It's funny. Well, it's not funny at all really, but I never actually drew the conclusion as to how appealing to children the kiosks look. Colourful and all big, bubbly writing, once you click yes— that's it, you fall down there; there's no: 'are you sure?' or a message asking for ID or credit card info. That's it, you're roped in forever. I ran, I shouted, I *screamed* for that little girl. But I wasn't quick enough; she didn't hear me. She tapped that big button and the ground's solid structure dissolved, then she fell through it like dropping a pin.
 
 I can't do this anymore. I can't just live the rest of my life here watching people just vanish before my eyes and knowing nothing good happened to them. I'm going to go down there, I'm going to find the exit, I'm going to save everyone here. I will come back with the M.E.G. and set up hundreds of outposts around the level to ensure nobody goes down there alone. Then I will *guide* them all through whatever purgatory lies down there and *lead* them back home.
@@ -138,26 +134,21 @@ I can't do this anymore. I can't just live the rest of my life here watching peo
 
 ![[media/level-61/final%201.jpg|Image of a bright and vibrant snowy golf course.]]
 
-
 *One obvious, but everyone seems to accept.*
 
 ![[media/level-61/final%202.jpg|Image of a hole's flag with a dark tree line in the background.]]
-
 
 *Festering.*
 
 ![[media/level-61/final%203.jpg|Dark and ominous clouds hanging over a golf course.]]
 
-
 *Spreading.*
 
 ![[media/level-61/final%204.jpg|A clear skied golf course.]]
 
-
 *Infecting.*
 
 ![[media/level-61/final%205.jpg|A blurry image of dark jagged trees.]]
-
 
 *The story found that Oakley wrote and left on their empty bed before disappearing.*
 

@@ -2,7 +2,8 @@
 
 pages parsed: 3305
 duplicate filenames: 0
-pages with almost no text: 93
+pages with almost no text: 104
+  - fragment:2024
   - fragment:aea
   - fragment:aesthetic
   - fragment:aimless-canon-fragment-2
@@ -10,6 +11,7 @@ pages with almost no text: 93
   - fragment:backrooms-remodeling-co
   - fragment:backrooms-robotics
   - fragment:basalt
+  - fragment:basic-black-white
   - fragment:biofell
   - fragment:bk
   - fragment:blankcolor
@@ -21,45 +23,41 @@ pages with almost no text: 93
   - fragment:cercle-ariane
   - fragment:con-entity-95-0
   - fragment:con-entity-95-1
-  - fragment:critical-status
-  - fragment:curiosity-killed-the-cat-comic-0
-unresolved internal link targets: 3826
+unresolved internal link targets: 3380
   - members-only:rewrite-policy (160)
   - level-324 (71)
   - entity-165 (71)
   - level-372 (70)
   - entity-91 (70)
-  - object-31|Super (67)
   - a-christoween-caron (67)
-  - level 203 (67)
-  - level 97 (67)
   - permission-overwritten (35)
   - including-links-that-do-not (22)
   - trimmed:entity-103 (20)
-  - system:page-tags/tag/_licensebox (20)
-  - spec/offset/4 (19)
+  - system:page-tags/tag/_licensebox (18)
   - hylius-m-personnel-file (17)
-  - entity-95/offset/1 (17)
   - the-leaders (16)
   - x (16)
   - deletions-guide (15)
-  - component:404-redirect/code/1 (15)
-media references: 9645, missing on disk: 2039
+  - crimson-forest (15)
+  - trimmed:phenomenon-10 (13)
+  - level-13-1 (13)
+  - level-503 (12)
+  - level-272 (11)
+  - saria (11)
+media references: 9593, missing on disk: 1683
 vault notes: 3305
 invalid vault filenames: 0
 EPUBs: 7
-  - backrooms-field-guide-omnibus.epub: 1391.2 MB
-  - backrooms-field-guide-volume-i.epub: 587.4 MB
-  - backrooms-field-guide-volume-ii.epub: 139.7 MB
-  - backrooms-field-guide-volume-iii.epub: 77.2 MB
-  - backrooms-field-guide-volume-iv.epub: 177.4 MB
-  - backrooms-field-guide-volume-v.epub: 162.0 MB
-  - backrooms-field-guide-volume-vi.epub: 521.0 MB
+  - backrooms-field-guide-omnibus.epub: 1465.6 MB
+  - backrooms-field-guide-volume-i.epub: 619.4 MB
+  - backrooms-field-guide-volume-ii.epub: 150.7 MB
+  - backrooms-field-guide-volume-iii.epub: 82.7 MB
+  - backrooms-field-guide-volume-iv.epub: 183.5 MB
+  - backrooms-field-guide-volume-v.epub: 174.8 MB
+  - backrooms-field-guide-volume-vi.epub: 546.2 MB
 
 ## epubcheck
 ### backrooms-field-guide-omnibus.epub (exit 0)
-  WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/philia-rewrite/Philia end.jpg" contains spaces, which may create interoperability issues with older reading systems.
-  WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/level-262/Soft Blue Christmas Lights.jpg" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/level-262/Soap Bubbles With Blue Backlight.jpg" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/papasnowy-s-author-page/snowys graveyard.gif" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/klammolt/map (1).jpg" contains spaces, which may create interoperability issues with older reading systems.
@@ -69,10 +67,10 @@ EPUBs: 7
   WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/new-img/Level C-912_1.jpg" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/fengari-god-of-thoughts/The great mind.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/entro-p-02/entity 1 monitor.jpg" contains spaces, which may create interoperability issues with older reading systems.
+  WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/samedo07-1/Back from the Charwood Brink.jpg" contains spaces, which may create interoperability issues with older reading systems.
+  WARNING(PKG-010): ./exports/backrooms-field-guide-omnibus.epub(-1,-1): The file name "OEBPS/media/samedo07-1/Charwood Hills.jpg" contains spaces, which may create interoperability issues with older reading systems.
   Check finished with warnings
 ### backrooms-field-guide-volume-i.epub (exit 0)
-  WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/mia-level-157/knight movement.png" contains spaces, which may create interoperability issues with older reading systems.
-  WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/mia-level-157/queen movement.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/mia-level-157/king movement.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/level-243/By Bergsrooms.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/level-262/Soft Blue Christmas Lights.jpg" contains spaces, which may create interoperability issues with older reading systems.
@@ -82,9 +80,10 @@ EPUBs: 7
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/new-img/Level C-912_2.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/new-img/Level 913.jpg" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/new-img/Level C-912_1.jpg" contains spaces, which may create interoperability issues with older reading systems.
+  WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/samedo07-1/Back from the Charwood Brink.jpg" contains spaces, which may create interoperability issues with older reading systems.
+  WARNING(PKG-010): ./exports/backrooms-field-guide-volume-i.epub(-1,-1): The file name "OEBPS/media/samedo07-1/Charwood Hills.jpg" contains spaces, which may create interoperability issues with older reading systems.
   Check finished with warnings
 ### backrooms-field-guide-volume-ii.epub (exit 0)
-  WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/collab-partypooper-rewrite/Frowning Husks.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-80/Angel Entity.jpg" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-80/Camera D.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-80/Camera A.jpg" contains spaces, which may create interoperability issues with older reading systems.
@@ -92,6 +91,7 @@ EPUBs: 7
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-80/Camera C.jpg" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-9/Child Faceling Alice.jpg" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-9/Polygonal Faceling.png" contains spaces, which may create interoperability issues with older reading systems.
+  WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-9/Evolved Faceling.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-9/Shadow Faceling.png" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entity-9/Adult Faceling.jpg" contains spaces, which may create interoperability issues with older reading systems.
   WARNING(PKG-010): ./exports/backrooms-field-guide-volume-ii.epub(-1,-1): The file name "OEBPS/media/entro-p-02/entity 1 monitor.jpg" contains spaces, which may create interoperability issues with older reading systems.

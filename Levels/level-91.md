@@ -8,7 +8,7 @@ rating: 38
 revision: 11
 updated: "09 Jul 2026 14:31"
 level_class: "Class 0"
-word_count: 582
+word_count: 579
 image: "media/_external/upload.wikimedia.org/9cb72595df-Ouessant,_maison_de_falaise_-_Flickr_-_pom'..jpg"
 aliases: ["Level 91 - \"But a Memory\"", "level-91"]
 ---

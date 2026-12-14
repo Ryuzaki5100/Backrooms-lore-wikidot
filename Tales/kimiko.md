@@ -437,7 +437,7 @@ Cite this page as:
 > **Name:** Kim 2
 > **Author:** ThisPersonDoesNotExist
 > **License:** Public Domain
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/fragment:kimiko-0/kim2.png](media/fragment-kimiko-0/kim2.png)
+> **Source Link:** [[media/fragment-kimiko-0/kim2.png|https://backrooms-wiki.wdfiles.com/local--files/fragment:kimiko-0/kim2.png]]
 
 > **Name:** Kim3
 > **Author:** ThisPersonDoesNotExist

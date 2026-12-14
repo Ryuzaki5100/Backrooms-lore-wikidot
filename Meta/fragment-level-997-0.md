@@ -7,7 +7,7 @@ wiki_tags: []
 rating: 0
 revision: 95
 updated: "02 Nov 2026 19:39"
-word_count: 4951
+word_count: 4947
 image: "media/_external/live.staticflickr.com/4f0d5e44cb-53797113711_6cb9719d42_m.jpg"
 aliases: ["The Gates of Heaven", "fragment:level-997-0"]
 ---
@@ -16,12 +16,12 @@ aliases: ["The Gates of Heaven", "fragment:level-997-0"]
 
 > [!abstract] The Gates of Heaven
 > **Type:** Meta · **Rating:** +0
-> Updated 02 Nov 2026 · rev 95 · 23 min read
+> Updated 02 Nov 2026 · rev 95 · 22 min read
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/fragment:level-997-0)
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Introduction  Description  Sector 1 - A Derelict Space Station  Sector 2 - Party Rooms  Sector 3 - A Quiet Space Station  Entity  Additional Documents  Operation Brightstar  Operation Dark Travel  Operation Liberation  Bases, Outposts and Communities  Entrances And Exits |
+| Fold  Table of Contents  Introduction  Description  Sector 1 - A Derelict Space Station  Sector 2 - Party Rooms  Sector 3 - A Quiet Space Station  Entity  Additional Documents  Operation Brightstar  Operation Dark Travel  Operation Liberation  Bases, Outposts and Communities  Entrances And Exits |
 
 Level 997: "Dark Travel"
 
@@ -63,9 +63,9 @@ Paradise 997: "The Gates of Heaven"
   > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: omega**
 >
-> - Classified Documentation .
-> - Covert Operations .
-> - Entity Domination .
+> - Classified Documentation.
+> - Covert Operations.
+> - Entity Domination.
 
   **Security Classification: SECRET**
 

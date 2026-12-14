@@ -6,7 +6,7 @@ type: "Tales"
 wiki_tags: ["_cc", "_licensebox", "guide"]
 revision: 29
 updated: "11 Nov 2026 15:48"
-word_count: 1474
+word_count: 1473
 aliases: ["Rewrite Policy", "rewrite-policy"]
 ---
 
@@ -20,7 +20,7 @@ aliases: ["Rewrite Policy", "rewrite-policy"]
 
 ## What is a rewrite?
 
-FoldUnfold
+Fold
 
 Table of Contents
 

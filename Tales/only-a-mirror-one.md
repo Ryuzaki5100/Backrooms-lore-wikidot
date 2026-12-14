@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "b.n.t.g.", "bittersweet", "charcon2025", "her
 rating: 16
 revision: 18
 updated: "21 Nov 2025 07:14"
-word_count: 871
+word_count: 870
 image: "media/only-a-mirror-one/herne_sketch.png"
 aliases: ["Only A Mirror", "only-a-mirror-one"]
 ---
@@ -97,8 +97,6 @@ What the fuck am I going to do?
 
 
 ![[media/only-a-mirror-one/herne_sketch.png]]
-
-
 > [!quote] Excerpt
 > from: tsol.liamkcab.gtnb|4.dnammoc.eibbor#tsol.liamkcab.gtnb|4.dnammoc.eibbor
 > to: tsol.liamkcab.gtnb|rotanidrooc.mij#tsol.liamkcab.gtnb|rotanidrooc.mij

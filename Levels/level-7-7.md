@@ -8,7 +8,7 @@ rating: 82
 revision: 59
 updated: "27 Aug 2026 17:18"
 level_class: "Class 5"
-word_count: 6005
+word_count: 6002
 image: "media/_external/i.postimg.cc/6fc107c98d-Rock-and-Lighthouse-2.jpg"
 aliases: ["Level 7.7 - \"The Forsaken Debris\"", "level-7-7"]
 ---
@@ -32,9 +32,9 @@ The loneliest moment in someone’s life is when they are watching their whole w
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5e‎‎‎ﾠ―ﾠ‎‎‎Environmental**
 >
-> - Unsafe .
-> - Unsecure .
-> - Non-entity hazards .
+> - Unsafe.
+> - Unsecure.
+> - Non-entity hazards.
 
 ---
 
@@ -137,7 +137,7 @@ The spatial anomaly of the Lighthouse does not extend to the Ceiling area, given
 
 Two notable features here are the decaying white colour that covers the floor, and **the Lamp Zone**.
 
-![[media/level-7-7/Control%20Panels2.0]]
+![[media/level-7-7/Control%20Panels2.jpg]]
 
 *A portion of the control panels in the Lamp Zone.*
 

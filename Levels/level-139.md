@@ -8,7 +8,7 @@ rating: 71
 revision: 50
 updated: "08 Oct 2026 11:52"
 level_class: "Class 3"
-word_count: 3866
+word_count: 3857
 image: "media/level-139/we_do.png"
 aliases: ["Level 139 - \"𝓣𝓱𝓮 𝓦𝓪𝓻𝓻𝓲𝓸𝓻'𝓼 𝓣𝓻𝓲𝓪𝓵\"", "level-139"]
 ---
@@ -72,9 +72,9 @@ Select Page to View:
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Nothing to Fear**
 >
-> - Safe .
-> - Secure .
-> - Powerful .
+> - Safe.
+> - Secure.
+> - Powerful.
 
 [Embedded media](https://backrooms-wiki.wikidot.com/level-139/html/9a180aab16efe351acf2206494d67076b87b172b-647288261563853585)
 
@@ -216,7 +216,7 @@ File loaded!
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Insecure .
+> - Insecure.
 ![[media/level-139/unknown_1.png]]
 
 *View of the incline from the shore.*
@@ -447,7 +447,7 @@ Chief Team Organizer, Major Explorer Group
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Insecure .
+> - Insecure.
 ![[media/level-139/5274027144_c39c0f5e71_b.png]]
 
 *View of the island from the water.*

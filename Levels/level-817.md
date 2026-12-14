@@ -8,7 +8,7 @@ rating: 62
 revision: 64
 updated: "02 Nov 2026 15:19"
 level_class: "Class 1"
-word_count: 1146
+word_count: 1143
 image: "media/level-817/madmaxset.jpg"
 aliases: ["Level 817 - \"The Scrapyard\"", "level-817"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 817 - \"The Scrapyard\"", "level-817"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Let's rock!**
 >
-> - Safe .
-> - Secure .
-> - Minimal entity count .
+> - Safe.
+> - Secure.
+> - Minimal entity count.
 
 **Level 817** appears as a large roadside scrapyard in a vast desert area. It was discovered on 14/05/1998 by Frederick Kaiser, also known as "Rust Punk".
 

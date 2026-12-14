@@ -8,7 +8,7 @@ rating: 28
 revision: 21
 updated: "24 Aug 2026 12:54"
 level_class: "Class Other"
-word_count: 3169
+word_count: 3166
 image: "media/level-275/EvenMoreLegalParksonsElevator-medium.jpg"
 aliases: ["Level 275 - \"Parkson's Elevator\"", "level-275"]
 ---
@@ -30,7 +30,7 @@ aliases: ["Level 275 - \"Parkson's Elevator\"", "level-275"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: amended**
 >
-> - Safe, but Unsecure .
+> - Safe, but Unsecure.
 ![[media/level-275/EvenMoreLegalParksonsElevator-medium.jpg]]
 
 *An image of the Elevator's cage, taken by an unknown wanderer and found later by a B.N.T.G member.*

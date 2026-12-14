@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "aquatic", "bittersweet", "dead-end"
 rating: 23
 revision: 11
 updated: "31 Oct 2026 07:29"
-word_count: 845
+word_count: 843
 image: "media/_external/thumb.wikimedia.org/f4cc657da7-lossy-page1-1920px-INTERIOR_VIEW_OF_DALTON_HOUSE_KITCHEN.jpg"
 aliases: ["Level 198 - \"follow me into the storm\"", "level-198"]
 ---
@@ -34,7 +34,6 @@ the house we awoke in echoed with the songs of our forsaken mother, her voice th
 
 ![[media/_external/thumb.wikimedia.org/f4cc657da7-lossy-page1-1920px-INTERIOR_VIEW_OF_DALTON_HOUSE_KITCHEN.jpg|A ruined black and white kitchen]]
 
-
 outside was a wall of wind, thick with dust and splintered branches. the current wailed around the house, THE EYE OF A GREAT STORM. the storm had given us a chance of reconciliation, we would surely not waste it, scrunch it up, tear it to pieces and throw it away, i thought.
 
 *brother, let's play in the kitchen. we do not need to play in the rain again,* i said. you told me i was a fool, you hated the house and you wanted me to hate it too. you wanted to take me outside again, where it was wet, and cold, and lonely. *it is not lonely if we have each other*. this is how it always was and always will be. you want to go outside, you want to break the rules, be discovered wet with guilt and i would always be there with you, because i could not bear to be alone.
@@ -42,7 +41,6 @@ outside was a wall of wind, thick with dust and splintered branches. the current
 perhaps this could be the day i leave you be, not let you drag me out into the storm again. but once i saw you approaching the door of the outside world—the outside rage, i could not let you leave. *let me go* you said, but i could not. i knew i could not hold you a hostage, i could not prevent you from doing what you wished. but if you were to leave me then i would have no one, maybe if i went with you, i would still have someone.
 
 ![[media/_external/upload.wikimedia.org/dec0759a39-A_storm_moves_on..._(AT)_(6652012953).jpg|A storm brewing outside a window]]
-
 
 O BROTHER, LONG SOUGHT THE THRILL OF DANGER NOW STREWN APART FROM YOUR VERY BONES; PULLED BY THE WEIGHT OF THE WORLD. A TRESHOLD ONCE CROSSED, WE WERE RIPPED FROM THE GROUND, A MOUNTAIN CLIMBED THAT COULD NOT BE DESCENDED. WE REGRET BREAKING THE RULES MOTHER, PLEASE, LET US COME HOME.
 

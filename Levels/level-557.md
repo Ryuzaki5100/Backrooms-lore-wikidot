@@ -8,7 +8,7 @@ rating: 30
 revision: 17
 updated: "31 Mar 2026 13:44"
 level_class: "Class 0"
-word_count: 937
+word_count: 934
 image: "media/fragment-level-557-0/556wide.jpg"
 aliases: ["Level 557 - \"Snowglobe\"", "level-557"]
 ---

@@ -6,7 +6,7 @@ type: "Hubs"
 wiki_tags: ["_metatag", "_sys", "hub"]
 revision: 345
 updated: "11 May 2026 05:14"
-word_count: 1150
+word_count: 1143
 image: "media/wishcon2026/Tessstar.png"
 aliases: ["The Backrooms Wiki", "redirect"]
 ---
@@ -108,11 +108,6 @@ We are a **collaborative fiction project** that has been running **since 2020**,
 ![[media/start/none-medium.jpg]]
 
 ![[media/start/none-medium.jpg]]
-
-
-
-
-
 
 12345
 
@@ -308,7 +303,6 @@ By [TheOverSoul](https://www.wikidot.com/user:info/theoversoul)
 
 ![[media/homepage/Sand.png|A depiction of the site mascot, Tesseract, playing in a sandbox. There is text above them that reads: “Anyone can be an author!”]]
 
-
 We welcome and encourage writers of all experience levels to contribute to our wiki! Whether you’ve published a book or are just starting out, there is a place for you in the Backrooms Wiki.
 [[greenlight-policy|Posting Policy]][[guide-hub|Writing Guides & Resources]][Sandbox & Drafting Site](http://backrooms-sandbox-2.wikidot.com/)
 
@@ -319,7 +313,6 @@ We welcome and encourage writers of all experience levels to contribute to our w
 [[arabic-hub|Arabic Hub]][[chinese-hub|Chinese Hub]][[french-hub|French Hub]][[german-hub|German Hub]][[indonesian-hub|Indonesian Hub]][[italian-hub|Italian Hub]][[polish-hub|Polish Hub]][[portuguese-hub|Portuguese Hub]][[russian-hub|Russian Hub]][[spanish-hub|Spanish Hub]][[thai-hub|Thai Hub]][[toki-pona-hub|Toki Pona Hub]][[vietnamese-hub|Vietnamese Hub]][Other (ULI)](http://backrooms-uli.wikidot.com/)
 
 ![[media/homepage/ULI.png|The official logo of Backrooms International]]
-
 
 #### [SCP Wiki](https://scp-wiki.wikidot.com)
 

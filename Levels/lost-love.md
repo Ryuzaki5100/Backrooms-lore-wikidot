@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "co-authored", "level", 
 rating: 20
 revision: 70
 updated: "02 Nov 2026 15:18"
-word_count: 1830
+word_count: 1821
 image: "media/lost-love/drawing_of_rose.png"
 aliases: ["Unnumbered Level - \"Lost Love\"", "lost-love"]
 ---

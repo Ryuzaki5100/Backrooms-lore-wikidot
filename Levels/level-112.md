@@ -8,7 +8,7 @@ rating: 2
 revision: 64
 updated: "05 Oct 2026 11:37"
 level_class: "Class Other"
-word_count: 584
+word_count: 581
 aliases: ["Level 112 - \"Mouths\"", "level-112"]
 ---
 
@@ -34,9 +34,9 @@ aliases: ["Level 112 - \"Mouths\"", "level-112"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: A**
 >
-> - Unsafe .
-> - Minimal Entity Count .
-> - Unknown Presence .
+> - Unsafe.
+> - Minimal Entity Count.
+> - Unknown Presence.
 
 **Level 112** is the 113th Level of the Backrooms.
 

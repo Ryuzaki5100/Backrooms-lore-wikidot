@@ -8,7 +8,7 @@ rating: 25
 revision: 15
 updated: "08 Oct 2026 09:30"
 level_class: "Class Pending"
-word_count: 3278
+word_count: 3275
 image: "media/level-244/sheets-medium.jpg"
 aliases: ["Level 244 - \"Monsignor's Illusion\"", "level-244"]
 ---
@@ -273,12 +273,12 @@ Cite this page as:
 > **Name:** Sheets
 > **Author:** [RoseMonsignor](https://www.wikidot.com/user:info/rosemonsignor)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-244/sheets](media/level-244/sheets)
+> **Source Link:** [[media/level-244/sheets.jpg|https://backrooms-wiki.wdfiles.com/local--files/level-244/sheets]]
 
 > **Name:** Sculpture
 > **Author:** [RoseMonsignor](https://www.wikidot.com/user:info/rosemonsignor)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-244/sculpture](media/level-244/sculpture)
+> **Source Link:** [[media/level-244/sculpture.jpg|https://backrooms-wiki.wdfiles.com/local--files/level-244/sculpture]]
 
 > **Name:** Round
 > **Author:** [RoseMonsignor](https://www.wikidot.com/user:info/rosemonsignor)

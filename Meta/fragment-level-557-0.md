@@ -7,7 +7,7 @@ wiki_tags: []
 rating: 0
 revision: 22
 updated: "02 Nov 2026 21:01"
-word_count: 776
+word_count: 773
 image: "media/fragment-level-557-0/556wide.jpg"
 aliases: ["The Backrooms", "fragment:level-557-0"]
 ---

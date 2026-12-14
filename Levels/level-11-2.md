@@ -8,7 +8,7 @@ rating: 51
 revision: 25
 updated: "02 Nov 2026 15:31"
 level_class: "Class 0"
-word_count: 2195
+word_count: 2192
 image: "media/univ-wise-explorer-4/2.jpg"
 aliases: ["Level 11.2 - \"The Refuge\"", "level-11-2"]
 ---

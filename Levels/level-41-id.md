@@ -8,7 +8,7 @@ rating: 7
 revision: 7
 updated: "07 Oct 2026 18:17"
 level_class: "Class 4"
-word_count: 1092
+word_count: 1089
 image: "media/_external/upload.wikimedia.org/def9610554-Almonte,_Ont._Maple_Leaf_Mill_(3225407133).jpg"
 aliases: ["Level 41-ID - \"Level Under Construction\"", "level-41-id"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 41-ID - \"Level Under Construction\"", "level-41-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4**
 >
-> - Unstable Topography .
+> - Unstable Topography.
 
 **Level 41-ID** is the 42nd level of Backrooms Indonesia. This level is a half-finished building.
 

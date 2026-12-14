@@ -8,7 +8,7 @@ rating: 68
 revision: 89
 updated: "06 Dec 2025 14:42"
 level_class: "Class 2"
-word_count: 664
+word_count: 661
 image: "media/archived-level-13/Level-13-cc.jpg"
 aliases: ["(ARCHIVED) Level 13 - \"The Infinite Apartments\"", "archived:level-13"]
 ---

@@ -8,7 +8,7 @@ rating: 98
 revision: 66
 updated: "12 Nov 2026 21:47"
 level_class: "Class 1"
-word_count: 639
+word_count: 636
 aliases: ["Level 18 - \"Memories\"", "level-18"]
 ---
 

@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 12
 updated: "02 Nov 2026 15:44"
-word_count: 800
+word_count: 797
 image: "media/fragment-level-m-2/fire.jpg"
 aliases: ["Level M 2", "fragment:level-m-2"]
 ---

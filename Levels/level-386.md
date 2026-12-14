@@ -8,7 +8,7 @@ rating: 13
 revision: 20
 updated: "03 Jul 2026 19:42"
 level_class: "Class 4"
-word_count: 911
+word_count: 908
 image: "media/level-386/Alleyway3-medium.jpg"
 aliases: ["Level 386 - \"The Alleys\"", "level-386"]
 ---

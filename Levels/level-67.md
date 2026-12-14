@@ -8,7 +8,7 @@ rating: 61
 revision: 52
 updated: "30 Jul 2026 19:26"
 level_class: "Class 2"
-word_count: 1817
+word_count: 1814
 image: "media/_external/i.ibb.co/20d1d01501-97dbb8ef-5112-4462-8d92-ff8aaa302217.jpg"
 aliases: ["Level 67 - \"Αρτοποιείο Desire\"", "level-67"]
 ---

@@ -172,7 +172,7 @@ As it is our towns paternity.
 The Horseman shall come, regardless of fight.
 The Horseman shall come in the dead of the night.
 
-![[media/_external/upload.wikimedia.org/155a1b0d88-De_Dood_te_paard_..et_celui_qui_%C3%A9tait_mont%C3%A9_dessus_se_nommait_la_Mort_(titel_op_object)_Apocalypse_de_Saint-Jean_(serietitel)_Openbaring_van|De_Dood_te_paard_..et_celui_qui_%C3%A9tait_mont%C3%A9_dessus_se_nommait_la_Mort_%28titel_op_object%29_Apocalypse_de_Saint-Jean_%28serietitel%29_Openbaring_van_Johannes_%28serietitel%29%2C_RP-P-1975-52.jpg]]
+![[media/_external/upload.wikimedia.org/155a1b0d88-De_Dood_te_paard_..jpg|De_Dood_te_paard_..et_celui_qui_%C3%A9tait_mont%C3%A9_dessus_se_nommait_la_Mort_%28titel_op_object%29_Apocalypse_de_Saint-Jean_%28serietitel%29_Openbaring_van_Johannes_%28serietitel%29%2C_RP-P-1975-52.jpg]]
 
 > ### LEVEL 9 POPULATION CENSUS:
 >

@@ -8,7 +8,7 @@ rating: 186
 revision: 65
 updated: "09 Aug 2026 22:27"
 level_class: "Class Pending"
-word_count: 1015
+word_count: 1012
 image: "media/level-6/level6map.jpg"
 aliases: ["Level 6 - \"Lights Out\"", "level-6"]
 ---

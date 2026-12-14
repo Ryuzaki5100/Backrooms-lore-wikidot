@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 40
 updated: "17 Feb 2026 23:50"
-word_count: 3822
+word_count: 3819
 image: "media/fragment-level-608-0/smolmeod.png"
 aliases: ["level-608", "fragment:level-608-0"]
 ---
@@ -40,7 +40,7 @@ It is important to note that this article has been heavily modified by forces ou
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Singular, Harmless Entity Presence .
+> - Singular, Harmless Entity Presence.
 
 ## **Description**
 

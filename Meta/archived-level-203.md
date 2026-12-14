@@ -8,7 +8,7 @@ rating: 73
 revision: 75
 updated: "16 Jul 2026 16:06"
 level_class: "Class ?"
-word_count: 636
+word_count: 633
 aliases: ["(ARCHIVED) Level 203 - \"Dead End\"", "archived:level-203"]
 ---
 

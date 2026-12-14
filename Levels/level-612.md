@@ -8,7 +8,7 @@ rating: 43
 revision: 16
 updated: "08 Apr 2026 14:56"
 level_class: "Class 0"
-word_count: 1841
+word_count: 1838
 image: "media/level-612/memories.png"
 aliases: ["Level 612 - \"Memories of Memories of Memories\"", "level-612"]
 ---

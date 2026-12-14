@@ -8,7 +8,7 @@ rating: 67
 revision: 24
 updated: "03 Nov 2025 09:28"
 level_class: "Class 5"
-word_count: 1154
+word_count: 1151
 image: "media/level-32/skeleton-forest.jpeg-medium.jpg"
 aliases: ["Level 32 - \"Forest of the Skeleton Queen\"", "level-32"]
 ---
@@ -37,7 +37,7 @@ aliases: ["Level 32 - \"Forest of the Skeleton Queen\"", "level-32"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Powerful Entity .
+> - Powerful Entity.
 ![[media/level-32/skeleton-forest.jpeg-medium.jpg]]
 
 *The forest in Level 32.*

@@ -8,7 +8,7 @@ rating: 82
 revision: 42
 updated: "18 Aug 2026 00:24"
 level_class: "Class Other"
-word_count: 2234
+word_count: 2228
 image: "media/level-599/Aster porthole.png"
 aliases: ["Level 599 - \"Aster\"", "level-599"]
 ---
@@ -52,9 +52,9 @@ Aster
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Astral**
 >
-> - Cosmic Anomaly .
-> - Limited Habitability .
-> - Presence of Entities Undetermined .
+> - Cosmic Anomaly.
+> - Limited Habitability.
+> - Presence of Entities Undetermined.
 
 Level 599 is the 600th level of the Backrooms.
 
@@ -115,9 +115,9 @@ I appreciate your concerns, but we are far from done. We all shall miss you, how
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Environmental Hazards .
-> - Strictly Uninhabitable .
-> - Devoid of Entities .
+> - Environmental Hazards.
+> - Strictly Uninhabitable.
+> - Devoid of Entities.
 ![[media/level-599/Aster%20porthole.png]]
 
 *View of Level 599 from Level 78's porthole.*

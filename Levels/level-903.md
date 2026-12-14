@@ -8,7 +8,7 @@ rating: 77
 revision: 60
 updated: "24 Oct 2026 17:11"
 level_class: "Class Habitable"
-word_count: 3946
+word_count: 3943
 image: "media/level-903/resized_level3-medium.jpg"
 aliases: ["Level 903 - \"The Metro\"", "level-903"]
 ---

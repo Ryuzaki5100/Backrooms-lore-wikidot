@@ -8,7 +8,7 @@ rating: 8
 revision: 47
 updated: "02 Nov 2026 15:22"
 level_class: "Class 1"
-word_count: 889
+word_count: 886
 image: "media/level-111/level111.jpg"
 aliases: ["Level 111 - \"The Model Floor\"", "level-111"]
 ---

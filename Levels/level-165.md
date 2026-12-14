@@ -8,7 +8,7 @@ rating: 31
 revision: 9
 updated: "25 Jul 2026 19:16"
 level_class: "Class Deadzone"
-word_count: 1157
+word_count: 1154
 image: "media/lying-bliss/lie.png"
 aliases: ["Level 165 - \"Lying Bliss\"", "level-165"]
 ---
@@ -74,7 +74,7 @@ As soon as you enter Level 165, make sure to put on a mask[^1] in order to avoid
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Difficult to Exit .
+> - Difficult to Exit.
 
 ## Description
 

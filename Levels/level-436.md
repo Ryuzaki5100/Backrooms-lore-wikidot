@@ -8,7 +8,7 @@ rating: 37
 revision: 21
 updated: "02 Nov 2026 15:34"
 level_class: "Class Habitable"
-word_count: 1727
+word_count: 1724
 image: "media/captaiin-part-4-diamond-is-unbreakable/134pier.jpg"
 aliases: ["Level 436 - \"Salvaged Seaboard\"", "level-436"]
 ---

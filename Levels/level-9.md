@@ -8,7 +8,7 @@ rating: 184
 revision: 116
 updated: "10 Oct 2026 03:55"
 level_class: "Class 5"
-word_count: 1062
+word_count: 1059
 image: "media/level-9/Level-9-1-cc.jpg"
 aliases: ["Level 9 - \"The Suburbs\"", "level-9"]
 ---

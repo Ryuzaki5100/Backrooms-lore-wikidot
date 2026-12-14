@@ -8,7 +8,7 @@ rating: 88
 revision: 37
 updated: "07 Aug 2026 06:09"
 level_class: "Class 0"
-word_count: 1167
+word_count: 1164
 image: "media/the-grave/NEWgrave-medium.jpg"
 aliases: ["Unnumbered Level - \"The Grave\"", "the-grave"]
 ---

@@ -8,7 +8,7 @@ rating: 19
 revision: 10
 updated: "25 May 2025 18:16"
 word_count: 1116
-image: "media/object-64/whisperer"
+image: "media/object-64/whisperer.jpg"
 aliases: ["Object 64 - \"Whisperers\"", "object-64"]
 ---
 
@@ -24,7 +24,7 @@ aliases: ["Object 64 - \"Whisperers\"", "object-64"]
 
 **Object 64**, commonly known as **“Whisperers”**, are one-way wireless audio systems. Resembling the audio guides frequently used in the [[the-frontrooms|Frontrooms]] during walking tours, they can be found in a majority of interior levels and environments.
 
-![[media/object-64/whisperer]]
+![[media/object-64/whisperer.jpg]]
 
 *An instance of Object 64 found in Level 5.*
 

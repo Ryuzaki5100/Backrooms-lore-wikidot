@@ -8,7 +8,7 @@ rating: 46
 revision: 26
 updated: "28 Jun 2025 12:04"
 level_class: "Class 1"
-word_count: 1454
+word_count: 1451
 image: "media/trimmed-level-168/pexels-daria-shevtsova-1030982.jpg-medium.jpg"
 aliases: ["(TRIMMED) Level 168 - \"No Peeking!\"", "trimmed:level-168"]
 ---

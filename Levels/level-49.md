@@ -8,8 +8,8 @@ rating: 83
 revision: 55
 updated: "25 Oct 2026 09:19"
 level_class: "Class 4"
-word_count: 5112
-image: "media/exotichive/bang.png"
+word_count: 5097
+image: "media/exotichive/trenchwithlogs.jpg"
 aliases: ["Level 49 - \"The Unfilled River of Phlegethon\"", "level-49"]
 ---
 
@@ -22,10 +22,6 @@ aliases: ["Level 49 - \"The Unfilled River of Phlegethon\"", "level-49"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-49)
 
 > *All that remained is war without reason.*
-
-![[media/exotichive/bang.png]]
-
-*Violence.*
 
 [Embedded media](https://backrooms-wiki.wikidot.com/level-49/html/f8e0164ea7e8931f4bcb02f5fd7363b2a7f13f86-1963193636445702155)
 
@@ -734,8 +730,8 @@ Cite this page as:
 
 ### Footnotes
 
-[^1]: 1 . Refer to the description.
-[^2]: 2 . Longest recorded time: ~3 days
+[^1]: —
+[^2]: —
 
 <details>
 <summary>Source & license</summary>

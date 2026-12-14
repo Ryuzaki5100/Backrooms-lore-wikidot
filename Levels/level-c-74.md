@@ -8,7 +8,7 @@ rating: 14
 revision: 18
 updated: "08 Oct 2026 07:57"
 level_class: "Class Deadzone"
-word_count: 683
+word_count: 680
 image: "media/level-c-74/forestnew.jpg"
 aliases: ["Level C-74 - \"Uninhabited Area\"", "level-c-74"]
 ---
@@ -24,8 +24,8 @@ aliases: ["Level C-74 - \"Uninhabited Area\"", "level-c-74"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Spatial Illusion .
-> - Large Number of Entities .
+> - Spatial Illusion.
+> - Large Number of Entities.
 ![[media/level-c-74/forestnew.jpg]]
 
 *Level C-74*

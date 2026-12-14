@@ -8,7 +8,7 @@ rating: 33
 revision: 15
 updated: "02 Mar 2025 11:30"
 level_class: "Class Habitable"
-word_count: 1770
+word_count: 1767
 image: "media/level-180/FirstFleetShip-medium.jpg"
 aliases: ["Level 180 - \"Voyager’s Sea\"", "level-180"]
 ---
@@ -24,8 +24,8 @@ aliases: ["Level 180 - \"Voyager’s Sea\"", "level-180"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Military Presence .
-> - Low Entity Count .
+> - Military Presence.
+> - Low Entity Count.
 ![[media/level-180/FirstFleetShip-medium.jpg]]
 
 *Picture of the First Fleet's Flagship. Based in Zone 3, Port Langley*

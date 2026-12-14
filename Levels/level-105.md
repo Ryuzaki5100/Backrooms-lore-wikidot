@@ -8,7 +8,7 @@ rating: 31
 revision: 25
 updated: "30 Nov 2026 14:32"
 level_class: "Class 1"
-word_count: 2162
+word_count: 2159
 image: "media/level-105/Ch.png"
 aliases: ["Level 105 - \"Prayerhouse\"", "level-105"]
 ---

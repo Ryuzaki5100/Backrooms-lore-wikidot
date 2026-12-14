@@ -8,7 +8,7 @@ rating: 30
 revision: 52
 updated: "22 May 2026 14:35"
 level_class: "Class 0"
-word_count: 2067
+word_count: 2064
 image: "media/trimmed-level-80/level80_road.jpg"
 aliases: ["(TRIMMED) Level 80 - \"Khögshin Highway\"", "trimmed:level-80"]
 ---
@@ -38,7 +38,7 @@ aliases: ["(TRIMMED) Level 80 - \"Khögshin Highway\"", "trimmed:level-80"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Devoid of Native Entities .
+> - Devoid of Native Entities.
 ![[media/trimmed-level-80/level80_road.jpg]]
 
 *An image of Level 80's road.*

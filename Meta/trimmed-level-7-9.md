@@ -8,7 +8,7 @@ rating: 20
 revision: 39
 updated: "02 Nov 2026 15:24"
 level_class: "Class 1"
-word_count: 967
+word_count: 964
 image: "media/trimmed-level-7-9/level7.9.jpg"
 aliases: ["(TRIMMED) Level 7.9 - \"Surface Caves\"", "trimmed:level-7-9"]
 ---

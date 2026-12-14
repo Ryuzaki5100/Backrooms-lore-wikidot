@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 0
 revision: 6
 updated: "16 Jul 2026 19:01"
-word_count: 451
+word_count: 445
 image: "media/object-83-bnn-1/robovacheader.png"
 aliases: ["fragment:object-83-3"]
 ---
@@ -37,13 +37,7 @@ Rate
 
 Discussion
 
-Show Comments
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 Robovacs have never been an uncommon sight within most settlements. While Backrooms Robotics is often regarded with suspicion, the presence of Robovacs in settlements has long been tolerated by most major groups due to the convenience they provide. In recent weeks, though, sightings of Robovacs have become increasingly common, and many wanderers have begun to express their concern. Protestors have formed a picket outside Backrooms Robotics' Level 11 office demanding an explanation.
 

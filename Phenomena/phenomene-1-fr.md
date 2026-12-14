@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "ariane-circle", "co-aut
 rating: 30
 revision: 43
 updated: "30 Jun 2026 09:35"
-word_count: 5152
+word_count: 5151
 image: "media/phenomene-1-fr/Capture.png"
 aliases: ["Phenomenon 1-FR - \"Noclipping\"", "phenomene-1-fr"]
 ---
@@ -27,7 +27,7 @@ aliases: ["Phenomenon 1-FR - \"Noclipping\"", "phenomene-1-fr"]
 >
 > ---
 >
-> FoldUnfold
+> Fold
 >
 > Table of Contents
 >

@@ -8,7 +8,7 @@ rating: 22
 revision: 35
 updated: "08 Oct 2026 08:00"
 level_class: "Class Other"
-word_count: 3293
+word_count: 3290
 image: "media/theme-boveta/PoldenPointLogotb.png"
 aliases: ["Polden Point", "polden-point"]
 ---
@@ -43,9 +43,9 @@ Congratulations, you have been accepted as a certified technician for the Polden
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Class Colony**
 >
-> - Low Bovetan Presence .
-> - Low Infrastructure .
-> - Medium Logistics Networks .
+> - Low Bovetan Presence.
+> - Low Infrastructure.
+> - Medium Logistics Networks.
 
 ## Introduction
 

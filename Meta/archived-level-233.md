@@ -8,7 +8,7 @@ rating: 60
 revision: 79
 updated: "16 Jul 2026 16:06"
 level_class: "Class 0"
-word_count: 689
+word_count: 686
 image: "media/gallery/Pool1.png"
 aliases: ["(ARCHIVED) Level 233 - \"Lukewarm Hotel\"", "archived:level-233"]
 ---

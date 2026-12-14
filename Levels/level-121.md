@@ -8,7 +8,7 @@ rating: 68
 revision: 54
 updated: "08 Oct 2026 09:28"
 level_class: "Class 2"
-word_count: 2448
+word_count: 2445
 image: "media/level-121/faded1.png"
 aliases: ["Level 121 - \"𝓣𝓱𝓮 𝓕𝓪𝓭𝓲𝓷𝓰 𝓘𝓼𝓵𝓪𝓷𝓭𝓼\"", "level-121"]
 ---

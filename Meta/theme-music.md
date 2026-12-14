@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox tag", "_broken-sd", "aesthetic-theme", "theme"]
 rating: 35
 revision: 38
 updated: "19 May 2026 18:02"
-word_count: 2385
+word_count: 2383
 image: "media/theme-music/Caesar.jpg"
 aliases: ["Music", "theme:music"]
 ---
@@ -22,7 +22,7 @@ aliases: ["Music", "theme:music"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Header  Header  Header  Header  Header  Header  Component Base:  How to Use the License Box  Step 1:  Step 1.5 (optional):  Step 2  Step 3 (optional):  Handling Derivatives  Derivatives in the Licensebox  Example  What if I didn't add anything?  This is the actual component, ignore it: |
+| Fold  Table of Contents  Header  Header  Header  Header  Header  Header  Component Base:  How to Use the License Box  Step 1:  Step 1.5 (optional):  Step 2  Step 3 (optional):  Handling Derivatives  Derivatives in the Licensebox  Example  What if I didn't add anything?  This is the actual component, ignore it: |
 
 --dull-accent
 158, 117, 158
@@ -525,7 +525,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

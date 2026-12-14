@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "classicon2023", "decept
 rating: 33
 revision: 31
 updated: "08 Oct 2025 17:06"
-word_count: 2542
+word_count: 2539
 image: "media/start/402 Village 1.jpg"
 aliases: ["Level 402 - \"Plastic City\"", "level-402"]
 ---
@@ -23,9 +23,9 @@ aliases: ["Level 402 - \"Plastic City\"", "level-402"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Unsafe .
-> - Unsecure .
-> - Devoid Of Entities .
+> - Unsafe.
+> - Unsecure.
+> - Devoid Of Entities.
 ![[media/start/402%20Village%201.jpg]]
 
 *Picture of Level 402's village section*

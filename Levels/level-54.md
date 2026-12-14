@@ -8,7 +8,7 @@ rating: 11
 revision: 52
 updated: "02 Oct 2026 23:38"
 level_class: "Class 2"
-word_count: 787
+word_count: 784
 image: "media/images/Level54.png"
 aliases: ["Level 54 - \"Stairwell Of Spirals\"", "level-54"]
 ---

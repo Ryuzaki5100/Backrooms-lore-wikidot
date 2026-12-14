@@ -7,7 +7,7 @@ wiki_tags: ["_non-cc", "_non-cc-sd", "guide"]
 rating: 169
 revision: 23
 updated: "20 Nov 2026 11:34"
-word_count: 2745
+word_count: 2699
 image: "media/level-404/Big logo.png"
 aliases: ["Survival Difficulty Class Guide", "sd-class-guide"]
 ---
@@ -22,7 +22,7 @@ aliases: ["Survival Difficulty Class Guide", "sd-class-guide"]
 
 #### NOTE: Usage of the Survival Difficulty Class system is not enforced; rather, it is an optional asset which you have at your disposal to help you with the creation of your articles. You are free to use it in your articles if you deem it fit for your purposes, and have the full liberty of not using it as well.
 
-FoldUnfold
+Fold
 
 Table of Contents
 
@@ -190,9 +190,9 @@ Below is the code for each class and a preview:
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Ψ**
 >
-> - Unsafe .
-> - Unsecure .
-> - Psychological Hazard .
+> - Unsafe.
+> - Unsecure.
+> - Psychological Hazard.
 
 ---
 
@@ -208,9 +208,9 @@ Below is the code for each class and a preview:
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Variable**
 >
-> - Varied Safety .
-> - Varied Security .
-> - Varied Entity Count .
+> - Varied Safety.
+> - Varied Security.
+> - Varied Entity Count.
 
 ---
 

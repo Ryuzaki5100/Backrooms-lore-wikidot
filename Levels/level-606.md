@@ -8,7 +8,7 @@ rating: 37
 revision: 51
 updated: "02 Nov 2026 15:21"
 level_class: "Class 0"
-word_count: 984
+word_count: 981
 image: "media/level-606/void.jpg"
 aliases: ["Level 606 - \"Make Believe\"", "level-606"]
 ---

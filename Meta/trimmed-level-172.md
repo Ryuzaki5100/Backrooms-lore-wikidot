@@ -8,7 +8,7 @@ rating: 33
 revision: 38
 updated: "22 May 2026 14:24"
 level_class: "Class 3"
-word_count: 1340
+word_count: 1337
 image: "media/trimmed-level-172/Level172_1_day.jpg"
 aliases: ["(TRIMMED) Level 172 - \"The Industrial Region\"", "trimmed:level-172"]
 ---

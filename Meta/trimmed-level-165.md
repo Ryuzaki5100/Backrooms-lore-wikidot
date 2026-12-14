@@ -8,7 +8,7 @@ rating: 14
 revision: 30
 updated: "28 Jun 2025 11:36"
 level_class: "Class 1"
-word_count: 903
+word_count: 900
 image: "media/theantarctic-other-articles/level-170.jpg"
 aliases: ["(TRIMMED) Level 165 - \"The Garden of Eden\"", "trimmed:level-165"]
 ---

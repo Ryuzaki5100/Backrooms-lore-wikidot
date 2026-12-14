@@ -291,7 +291,7 @@ World Breacher
 ACT IV, Pt.6
 
 
-![[media/fragment-level-772-0/World-breacher|World-breacher]]
+![[media/fragment-level-772-0/World-breacher.png|World-breacher]]
 
 Operation Black Butterfly
 

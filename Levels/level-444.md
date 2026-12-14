@@ -8,7 +8,7 @@ rating: 72
 revision: 120
 updated: "07 Oct 2026 18:18"
 level_class: "Class 5"
-word_count: 1171
+word_count: 1168
 image: "media/level-444/hallway.jpg"
 aliases: ["Level 444 - \"The Level Without Form\"", "level-444"]
 ---

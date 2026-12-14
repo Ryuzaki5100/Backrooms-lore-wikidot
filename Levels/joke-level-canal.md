@@ -8,7 +8,7 @@ rating: 27
 revision: 24
 updated: "05 Oct 2026 14:15"
 level_class: "Class Other"
-word_count: 1226
+word_count: 1223
 image: "media/joke-level-canal/canal-low.jpg"
 aliases: ["Joke Unnumbered Level - \"Canal\"", "joke-level-canal"]
 ---
@@ -35,9 +35,9 @@ Joke Level Canal
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 6**
 >
-> - Extremely Unsafe .
-> - Infinitely Unsecure .
-> - Cataclysmic Entity Count .
+> - Extremely Unsafe.
+> - Infinitely Unsecure.
+> - Cataclysmic Entity Count.
 
 Toggle FontToggle Font
 

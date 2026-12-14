@@ -8,7 +8,7 @@ rating: 28
 revision: 40
 updated: "02 Nov 2026 15:23"
 level_class: "Class Other"
-word_count: 2267
+word_count: 2264
 image: "media/level-925/Pink.jpg"
 aliases: ["Level 925 - \"Cloud's Heaven\"", "level-925"]
 ---
@@ -169,9 +169,9 @@ Thank you Haster.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: cloud**
 >
-> - Heaven .
-> - Clouds .
-> - Smile with hope .
+> - Heaven.
+> - Clouds.
+> - Smile with hope.
 
 ## **Description**
 

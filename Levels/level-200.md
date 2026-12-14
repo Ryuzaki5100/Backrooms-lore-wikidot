@@ -8,7 +8,7 @@ rating: 203
 revision: 35
 updated: "17 May 2026 11:31"
 level_class: "Class 0"
-word_count: 735
+word_count: 732
 image: "media/_external/upload.wikimedia.org/8a0a931547-Main_Street_in_Herndon,_Pennsylvania.JPG"
 aliases: ["Level 200 - \"Home\"", "level-200"]
 ---

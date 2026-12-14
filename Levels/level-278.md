@@ -8,7 +8,7 @@ rating: 39
 revision: 76
 updated: "18 Oct 2026 05:04"
 level_class: "Class Other"
-word_count: 3043
+word_count: 3040
 aliases: ["Level 278 - \"Hermeticism: The Corpse of a Thousand Houses\"", "level-278"]
 ---
 
@@ -35,9 +35,9 @@ Currently, there is no concrete evidence of the existence of **Level 278**. All 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: omega**
 >
-> - Hidden Documentation .
-> - Classified Properties .
-> - Protected Entity .
+> - Hidden Documentation.
+> - Classified Properties.
+> - Protected Entity.
 
 **Level 278** is the 279th level of the Backrooms. Due to the level’s anomalous property of manifesting as a metaphysical space, any attempts of researching or investigating this level are difficult, if not fruitless. As such, the following information mentioned in this document are all based on witnesses and inferences, do not trust any of the information provided below.
 

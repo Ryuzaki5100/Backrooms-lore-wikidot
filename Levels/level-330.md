@@ -8,7 +8,7 @@ rating: 47
 revision: 54
 updated: "08 Oct 2026 13:04"
 level_class: "Class Other"
-word_count: 2375
+word_count: 2372
 image: "media/level-330/330_entry_painting-medium.jpg"
 aliases: ["Level 330 - \"A Stroke of Colour\"", "level-330"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 330 - \"A Stroke of Colour\"", "level-330"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: P**
 >
-> - Unsecure .
-> - Hazardous Transformation .
-> - NO HUMANS ALLOWED!!! .
+> - Unsecure.
+> - Hazardous Transformation.
+> - NO HUMANS ALLOWED!!!.
 ![[media/level-330/330_entry_painting-medium.jpg]]
 
 *A photo of one of the entryways to Level 330, located in Level 57.*

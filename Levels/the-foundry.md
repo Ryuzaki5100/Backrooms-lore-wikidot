@@ -8,7 +8,7 @@ rating: 60
 revision: 51
 updated: "08 Oct 2026 08:04"
 level_class: "Class 2"
-word_count: 4063
+word_count: 4060
 image: "media/the-foundry/The Tower"
 aliases: ["Unnumbered Level - \"The Foundry\"", "the-foundry"]
 ---
@@ -45,7 +45,7 @@ I’m afraid that’s where the easy part of this report ends. It’s simple eno
 
 ## PRODUCTION
 
-![[media/the-foundry/Pt.%202|Pt.%202]]
+![[media/the-foundry/Pt.jpg|Pt.%202]]
 
 True to its name, the Foundry produces things. Believe me when I say I wish I could be more specific than that, but in this instance, truth rejects simplicity.
 

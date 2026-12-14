@@ -8,7 +8,7 @@ rating: 31
 revision: 33
 updated: "22 May 2026 14:23"
 level_class: "Class 3"
-word_count: 865
+word_count: 862
 image: "media/trimmed-level-138/138-medium.jpg"
 aliases: ["(TRIMMED) Level 138 - \"Golden Gai\"", "trimmed:level-138"]
 ---

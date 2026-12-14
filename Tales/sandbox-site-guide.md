@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "guide"]
 rating: 21
 revision: 11
 updated: "14 Jun 2026 17:30"
-word_count: 1294
+word_count: 1293
 image: "media/sandbox-site-guide/BlankTemplate.png"
 aliases: ["Sandbox Site Guide", "sandbox-site-guide"]
 ---
@@ -26,7 +26,7 @@ aliases: ["Sandbox Site Guide", "sandbox-site-guide"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Introduction  Sandbox Site Making  Theme  Navigational Menus  Top Bar  Side Bar  Meta Tags  Final Touches |
+| Fold  Table of Contents  Introduction  Sandbox Site Making  Theme  Navigational Menus  Top Bar  Side Bar  Meta Tags  Final Touches |
 
 ## Introduction
 

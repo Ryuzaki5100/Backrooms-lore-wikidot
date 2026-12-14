@@ -8,7 +8,7 @@ rating: 29
 revision: 26
 updated: "22 May 2026 14:29"
 level_class: "Class Other"
-word_count: 2098
+word_count: 2095
 image: "media/trimmed-level-322/glitch2.jpg"
 aliases: ["(TRIMMED) Level 322 - \"Unrecognized Landscape\"", "trimmed:level-322"]
 ---
@@ -41,9 +41,9 @@ aliases: ["(TRIMMED) Level 322 - \"Unrecognized Landscape\"", "trimmed:level-322
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4E - Environmental**
 >
-> - Unsafe .
-> - Unsecure .
-> - Moderate Non-Entity Hazards .
+> - Unsafe.
+> - Unsecure.
+> - Moderate Non-Entity Hazards.
 
 ---
 

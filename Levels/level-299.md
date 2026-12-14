@@ -8,7 +8,7 @@ rating: 32
 revision: 18
 updated: "15 Oct 2025 17:07"
 level_class: "Class 1"
-word_count: 1567
+word_count: 1564
 image: "media/level-299/4484153164_f0668babb0_b.jpg"
 aliases: ["Level 299 - \"Westminster Alley\"", "level-299"]
 ---

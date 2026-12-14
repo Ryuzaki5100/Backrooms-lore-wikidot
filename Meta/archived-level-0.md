@@ -8,7 +8,7 @@ rating: 133
 revision: 104
 updated: "02 Nov 2026 15:18"
 level_class: "Class 1"
-word_count: 599
+word_count: 596
 image: "media/archived-level-0/Thebackrooms.jpg"
 aliases: ["(ARCHIVED) Level 0 - \"The Lobby\"", "archived:level-0"]
 ---

@@ -8,8 +8,8 @@ rating: 19
 revision: 17
 updated: "02 Nov 2026 15:37"
 level_class: "Class ?"
-word_count: 2078
-image: "media/mrblackm8331/Lvl 350"
+word_count: 2075
+image: "media/mrblackm8331/Lvl 350.jpg"
 aliases: ["Level 210 - \"The Condos\"", "level-210"]
 ---
 
@@ -24,13 +24,13 @@ aliases: ["Level 210 - \"The Condos\"", "level-210"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: unknown**
 >
-> - Safety Undefined .
-> - Unpredictable Nature .
-> - Unpredictable Entities .
+> - Safety Undefined.
+> - Unpredictable Nature.
+> - Unpredictable Entities.
 
 ## **Description**
 
-![[media/mrblackm8331/Lvl%20350]]
+![[media/mrblackm8331/Lvl%20350.jpg]]
 
 *Some paths of Level 210.*
 
@@ -44,7 +44,7 @@ Connecting the condo units is a park that takes up a majority of the level; ther
 
 ## The Park
 
-![[media/mrblackm8331/Lvl%20350%20again]]
+![[media/mrblackm8331/Lvl%20350%20again.jpg]]
 
 *The main area of Level 210.*
 

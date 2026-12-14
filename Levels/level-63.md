@@ -8,7 +8,7 @@ rating: 71
 revision: 52
 updated: "01 Jan 2026 17:21"
 level_class: "Class 0"
-word_count: 1122
+word_count: 1119
 image: "media/level-63/NEWclouds.jpg"
 aliases: ["Level 63 - \"Tranquility\"", "level-63"]
 ---

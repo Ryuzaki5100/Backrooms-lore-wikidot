@@ -8,7 +8,7 @@ rating: 32
 revision: 35
 updated: "27 Aug 2026 17:24"
 level_class: "Class 0"
-word_count: 2087
+word_count: 2084
 image: "media/level-387/NEWapartment.png"
 aliases: ["Level 387 - \"The Fog Precinct\"", "level-387"]
 ---

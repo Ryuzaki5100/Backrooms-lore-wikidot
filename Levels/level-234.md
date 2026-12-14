@@ -8,7 +8,7 @@ rating: 52
 revision: 77
 updated: "04 Sep 2026 15:49"
 level_class: "Class Other"
-word_count: 2074
+word_count: 2068
 image: "media/level-234/NEWportal-medium.jpg"
 aliases: ["Level 234 - \"Detention Dimension\"", "level-234"]
 ---
@@ -60,9 +60,9 @@ There are also scattered domes, tens of meters in diameter, made of heavy glass 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: omega**
 >
-> - Hidden Documentation .
-> - Protected Information .
-> - Hazardous Energies .
+> - Hidden Documentation.
+> - Protected Information.
+> - Hazardous Energies.
 
 **This is the information given to the M.E.G. by the Mur:**
 

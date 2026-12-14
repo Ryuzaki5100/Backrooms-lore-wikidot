@@ -7,7 +7,7 @@ wiki_tags: ["art"]
 rating: 15
 revision: 2
 updated: "14 Oct 2026 16:58"
-word_count: 1276
+word_count: 1255
 image: "media/_external/img.imagebed.pro/9393f63e95-9rk52n.png"
 aliases: ["ART: Cooler Survival Difficulty Modules", "art:sd-class-cool"]
 ---
@@ -54,29 +54,13 @@ If you don't understand what a CC BY-SA license is and just want to include a mo
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Survival Difficulties 0-5  Survival Difficulties 1E-5E  Survival Difficulties Habitable and Deadzone  Survival Difficulties Pending and N/A  CN specific Survival Difficulties  Extra Survival Difficulties  Go Straight to the bottom |
+| Fold  Table of Contents  Survival Difficulties 0-5  Survival Difficulties 1E-5E  Survival Difficulties Habitable and Deadzone  Survival Difficulties Pending and N/A  CN specific Survival Difficulties  Extra Survival Difficulties  Go Straight to the bottom |
 
 ---
 
 ### Survival Difficulties 0-5
 
-![[media/_external/img.imagebed.pro/9393f63e95-9rk52n.png|Survival Difficulty 0]]
-
-
-![[media/_external/img.imagebed.pro/c803b5b7e3-2p9rpp.png|Survival Difficulty 1]]
-
-
-![[media/_external/img.imagebed.pro/5e5533618e-njsb0y.png|Survival Difficulty 2]]
-
-
-![[media/_external/img.imagebed.pro/f4a793a924-v038r2.png|Survival Difficulty 3]]
-
-
-![[media/_external/img.imagebed.pro/d5817c9d67-xy1pwk.png|Survival Difficulty 4]]
-
-
-![[media/_external/img.imagebed.pro/14d91778c1-8nx0ka.png|Survival Difficulty 5]]
-
+![[media/_external/img.imagebed.pro/9393f63e95-9rk52n.png|Survival Difficulty 0]]![[media/_external/img.imagebed.pro/c803b5b7e3-2p9rpp.png|Survival Difficulty 1]]![[media/_external/img.imagebed.pro/5e5533618e-njsb0y.png|Survival Difficulty 2]]![[media/_external/img.imagebed.pro/f4a793a924-v038r2.png|Survival Difficulty 3]]![[media/_external/img.imagebed.pro/d5817c9d67-xy1pwk.png|Survival Difficulty 4]]![[media/_external/img.imagebed.pro/14d91778c1-8nx0ka.png|Survival Difficulty 5]]
 
 These are for Survival Difficulties 0-5, the basics. They're designed to be minimalist and have decorative stripes according to their specific level.
 
@@ -86,20 +70,7 @@ If you've played *Persona 3 Reload*, you might notice that these designs are a b
 
 ### Survival Difficulties 1E-5E
 
-![[media/_external/img.imagebed.pro/81c1db820b-utoztr.png|Survival Difficulty 1E]]
-
-
-![[media/_external/img.imagebed.pro/762977d452-mg2j1j.png|Survival Difficulty 2E]]
-
-
-![[media/_external/img.imagebed.pro/9e0c0d29cb-9efp1n.png|Survival Difficulty 3E]]
-
-
-![[media/_external/img.imagebed.pro/730f4ee5a3-v1a4u9.png|Survival Difficulty 4E]]
-
-
-![[media/_external/img.imagebed.pro/b3a49e118d-rfq7mv.png|Survival Difficulty 5E]]
-
+![[media/_external/img.imagebed.pro/81c1db820b-utoztr.png|Survival Difficulty 1E]]![[media/_external/img.imagebed.pro/762977d452-mg2j1j.png|Survival Difficulty 2E]]![[media/_external/img.imagebed.pro/9e0c0d29cb-9efp1n.png|Survival Difficulty 3E]]![[media/_external/img.imagebed.pro/730f4ee5a3-v1a4u9.png|Survival Difficulty 4E]]![[media/_external/img.imagebed.pro/b3a49e118d-rfq7mv.png|Survival Difficulty 5E]]
 
 These are separate tags specifically for Survival Difficulties 1-5 to indicate that the level has an Environmental Hazard. To make the design more memorable and distinctive, I used a lower case "e" that "leans" against the numbers.
 
@@ -107,11 +78,7 @@ These are separate tags specifically for Survival Difficulties 1-5 to indicate t
 
 ### Survival Difficulties Habitable and Deadzone
 
-![[media/_external/img.imagebed.pro/15bf4abbdf-11h8ji.png|Survival Difficulty Habitable]]
-
-
-![[media/_external/img.imagebed.pro/48d911ba34-1e2aji.png|Survival Difficulty Deadzone]]
-
+![[media/_external/img.imagebed.pro/15bf4abbdf-11h8ji.png|Survival Difficulty Habitable]]![[media/_external/img.imagebed.pro/48d911ba34-1e2aji.png|Survival Difficulty Deadzone]]
 
 I tried to use gradient colour for the two of them so they sort of look like a "pair".
 
@@ -121,11 +88,7 @@ I tried to use gradient colour for the two of them so they sort of look like a "
 
 ### Survival Difficulties Pending and N/A
 
-![[media/_external/img.imagebed.pro/3dc714c4a1-mqf626.png|Survival Difficulty Pending]]
-
-
-![[media/_external/img.imagebed.pro/b6debde1cf-tjuljv.png|Survival Difficulty N/A]]
-
+![[media/_external/img.imagebed.pro/3dc714c4a1-mqf626.png|Survival Difficulty Pending]]![[media/_external/img.imagebed.pro/b6debde1cf-tjuljv.png|Survival Difficulty N/A]]
 
 Conceptually, they are a bit similar in nature, so I used the same colour for them.
 
@@ -139,20 +102,17 @@ These are included for those who are interested. All the three Survival Difficul
 
 ![[media/_external/img.imagebed.pro/5d15ffddce-dzbgwq.png|Survival Difficulty Psi]]
 
-
 The Psi Survival Difficulty indicates that a level has a negative psychological influence on wanderers. I used a multiple-colour gradient design to reflect that in my design.
 
 "Psychol" was used as an abbreviation of "Psychological" because, well, it would look too clustered if written in full.
 
 ![[media/_external/img.imagebed.pro/56744fd6d4-tr3dtp.png|Survival Difficulty Outland]]
 
-
 The Outland Survival Difficulty indicates that a level is remote and easy for wanderers to get lost. It's more of a "vibe" than an actual description of the survival difficulty of a level.
 
 **Fun fact:** The Chinese name 荒服 refers to the outermost geographical region and administrative division under the ancient Chinese Five Zones (Wufu, 五服) system, broadly referring to the most remote, desolate frontier regions farthest from the imperial capital. The Five Zones extended outwards from the royal capital, with each zone spanning 500 li. Huangfu lies approximately 2,000 to 2,500 li from the capital.
 
 ![[media/_external/img.imagebed.pro/50f130bfb2-8q7xzn.png|Survival Difficulty Apocalyptic]]
-
 
 The Apocalyptic Survival Difficulty, generally, simply means "the end". This can be interpreted however you'd like to and the definition is inconsistent among authors. Normally, the level document contains some sort of sensitive information hidden from the public.
 
@@ -164,11 +124,9 @@ The large "A" is a nod to *SHIN MEGAMI TENSEI IV: Apocalypse*'s logo design, alt
 
 ![[media/_external/img.imagebed.pro/5ba3b6d4ac-rpk4v8.png|Survival Difficulty 6]]
 
-
 I made a Survival Difficulty 6 module for fun. Use it however you'd like to!
 
 ![[media/_external/img.imagebed.pro/01db9d34b3-2w6nrk.png|Survival Difficulty 6.7]]
-
 
 And finally, thank you for scrolling all the way down here. Enjoy a 67 on me. Nobody: The kid that never realised it's already late 2026 and no one 67's anymore:
 

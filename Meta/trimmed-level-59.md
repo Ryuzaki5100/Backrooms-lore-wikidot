@@ -8,7 +8,7 @@ rating: 50
 revision: 50
 updated: "16 Jun 2026 18:24"
 level_class: "Class 4"
-word_count: 2235
+word_count: 2232
 image: "media/trimmed-level-59/Subway.jpg"
 aliases: ["(TRIMMED) Level 59 - \"The Backway\"", "trimmed:level-59"]
 ---

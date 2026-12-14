@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "anthony-kelvin", "arian
 rating: 27
 revision: 19
 updated: "15 Aug 2026 14:34"
-word_count: 2544
+word_count: 2542
 image: "media/niveau-17-fr/clinical-corridor-cropped.png"
 aliases: ["Level 248 - \"A Threshold to Every Dimension Ever That May or May Not Result in the Inevitable Collapse of Reality\"", "level-248"]
 ---
@@ -173,7 +173,6 @@ Yes… Sir…
 
 ![[media/niveau-17-fr/clinical-corridor.jpg|A hotel corridor with white walls, grey carpet, and some doors on the sides.]]
 
-
 It had been barely ten minutes since he entered the pristine white-grey corridors of PA52, but Rey was already dragging his feet, displaying obvious bad faith. He knew this place all too well already, and if there was something the previous two days of explorations told him, it was that this new mission would be purely useless.
 
 > PA52 is a sprawling, endless complex of white and grey hotel corridors, its monotony sometimes broken by the occasional brown wooden door, although these cannot be opened by any mean.
@@ -190,7 +189,6 @@ Rey knew about these lifts far too well already. Pushing a random button, the te
 With a faint bell sound, the metallic cage stopped its course, finally opening its doors. To Rey's surprise, however, the corridor in front of him looked… Different. Eroded hall colors and weak light panels replaced the pristine corridors he left just a minute ago.
 
 ![[media/niveau-17-fr/decrepit-corridor.jpg|A decrepit corridor with concrete floor and brown walls.]]
-
 
 [[phenomene-2-fr|Numberation]] confirmed it was still the same level, yet the change in aesthetics wasn't something he witnessed last time. Rey rolled his eyes, already thinking of the irritating smirk "His Honor" would display, all too happy about showing the operative how wrong his assurance was. Yet, all he could do was write it down. At least it wasn't that big of a deal.
 

@@ -8,7 +8,7 @@ rating: 20
 revision: 32
 updated: "19 Nov 2026 16:46"
 level_class: "Class Psi"
-word_count: 1199
+word_count: 1196
 image: "media/_external/images.unsplash.com/f30c2a3e4a-photo-1443884590026-2e4d21aee71c.jpg"
 aliases: ["Level 232 - “The Antique Store”", "level-232"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 232 - “The Antique Store”", "level-232"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Ψ**
 >
-> - Unsafe .
-> - Unsecure .
-> - Mental Hazard .
+> - Unsafe.
+> - Unsecure.
+> - Mental Hazard.
 ![[media/_external/images.unsplash.com/f30c2a3e4a-photo-1443884590026-2e4d21aee71c.jpg]]
 
 *The infinite antique store of Level 232*

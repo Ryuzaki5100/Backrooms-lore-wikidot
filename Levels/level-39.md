@@ -8,7 +8,7 @@ rating: 68
 revision: 58
 updated: "29 Sep 2025 23:13"
 level_class: "Class 0"
-word_count: 1130
+word_count: 1127
 image: "media/_external/live.staticflickr.com/967e43edac-339759320_6319a0eba7_b.jpg"
 aliases: ["Level 39 - \"Enchanted Forest\"", "level-39"]
 ---

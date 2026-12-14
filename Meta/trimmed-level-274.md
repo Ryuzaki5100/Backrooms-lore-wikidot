@@ -8,7 +8,7 @@ rating: 48
 revision: 47
 updated: "30 Jun 2026 09:35"
 level_class: "Class 1"
-word_count: 464
+word_count: 461
 image: "media/_external/live.staticflickr.com/a44b6dcfec-15106864904_016f2da7be_b.jpg"
 aliases: ["Level 274 - \"Jerry's Room\"", "trimmed:level-274"]
 ---

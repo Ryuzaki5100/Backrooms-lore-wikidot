@@ -8,7 +8,7 @@ rating: 14
 revision: 17
 updated: "18 Aug 2026 14:21"
 level_class: "Class Pending"
-word_count: 2410
+word_count: 2407
 image: "media/niveau-44-fr/souvenirde1944.jpg"
 aliases: ["Level 44-FR - \"Nouvelle-Flandre\"", "niveau-44-fr"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 44-FR - \"Nouvelle-Flandre\"", "niveau-44-fr"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: pending**
 >
-> - Undetermined safety .
-> - Security in progress .
-> - Possible entity presence .
+> - Undetermined safety.
+> - Security in progress.
+> - Possible entity presence.
 ![[media/niveau-44-fr/souvenirde1944.jpg]]
 
 *An image retrieved from a house in Level 44-FR. Note the presence of PoI-44-FR on the left, and the house in the background.*

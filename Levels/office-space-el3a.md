@@ -8,7 +8,7 @@ rating: 54
 revision: 23
 updated: "10 Oct 2026 04:30"
 level_class: "Class 1"
-word_count: 745
+word_count: 742
 image: "media/office-space-el3a/EL3A 1.jpg"
 aliases: ["Office Space EL3A", "office-space-el3a"]
 ---

@@ -8,7 +8,7 @@ rating: 0
 revision: 36
 updated: "05 Dec 2026 23:23"
 level_class: "Rarity: Common"
-word_count: 4800
+word_count: 4799
 image: "media/object-94/backos-logo.png"
 aliases: ["Back OS™", "fragment:object-94-0"]
 ---
@@ -23,7 +23,7 @@ aliases: ["Back OS™", "fragment:object-94-0"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Description and Characteristics  Features and Default Applications  Back OS™ Source Code  Network and Cybersecurity  Operation Yellow Wire  The "Liminal Echo" Theory  Easter Eggs |
+| Fold  Table of Contents  Description and Characteristics  Features and Default Applications  Back OS™ Source Code  Network and Cybersecurity  Operation Yellow Wire  The "Liminal Echo" Theory  Easter Eggs |
 
 *"Frozen in time, a vestige of a bygone era, yet still anchored in our minds."*
 

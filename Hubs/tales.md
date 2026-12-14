@@ -6,7 +6,7 @@ type: "Hubs"
 wiki_tags: ["hub"]
 revision: 62
 updated: "06 Oct 2026 13:35"
-word_count: 3412
+word_count: 3411
 image: "media/_external/www.wikidot.com/060b62ba97-a16.png"
 aliases: ["Tales", "tales"]
 ---
@@ -34,7 +34,7 @@ aliases: ["Tales", "tales"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Newest Tales  Tales by Title  Tales by Genre  Tales by Author |
+| Fold  Table of Contents  Newest Tales  Tales by Title  Tales by Genre  Tales by Author |
 
 ##### Newest Tales
 

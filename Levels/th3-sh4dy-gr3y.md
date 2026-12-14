@@ -8,7 +8,7 @@ rating: 257
 revision: 179
 updated: "26 Sep 2026 16:22"
 level_class: "Class ?"
-word_count: 5267
+word_count: 5264
 image: "media/th3-sh4dy-gr3y/New0Zero.jpg"
 aliases: ["Unnumbered Level - \"Th3 Sh4dy Gr3y\"", "th3-sh4dy-gr3y"]
 ---

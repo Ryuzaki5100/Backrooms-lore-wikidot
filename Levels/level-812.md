@@ -8,7 +8,7 @@ rating: 30
 revision: 67
 updated: "17 May 2026 11:30"
 level_class: "Class 2"
-word_count: 1537
+word_count: 1534
 image: "media/level-812/army_vet_1.jpg"
 aliases: ["Level 812 - \"Road To Ruins\"", "level-812"]
 ---

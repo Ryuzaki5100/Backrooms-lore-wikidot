@@ -8,7 +8,7 @@ rating: 77
 revision: 36
 updated: "17 Aug 2026 12:43"
 level_class: "Class Other"
-word_count: 1522
+word_count: 1519
 image: "media/level-725/MirrorRoom.jpg"
 aliases: ["Level 725 - \"Of Light and Darkness\"", "level-725"]
 ---
@@ -36,9 +36,9 @@ Even though I don't elaborate in grotesque detail, brief allusions to blood and 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Mirage**
 >
-> - Psychological Torture .
-> - Reality-Warping Geometry .
-> - Deceptive Influences .
+> - Psychological Torture.
+> - Reality-Warping Geometry.
+> - Deceptive Influences.
 
 ## **Description**
 

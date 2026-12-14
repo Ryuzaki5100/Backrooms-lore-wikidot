@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_wikiwalk", "anthony-kelvin", "ar
 rating: 44
 revision: 23
 updated: "24 Aug 2026 11:47"
-word_count: 3277
+word_count: 2197
 image: "media/the-office-market/ad.png"
 aliases: ["The Office Market", "the-office-market"]
 ---
@@ -16,7 +16,7 @@ aliases: ["The Office Market", "the-office-market"]
 
 > [!abstract] The Office Market
 > **Type:** Level · **Rating:** +44
-> Updated 24 Aug 2026 · rev 23 · 15 min read
+> Updated 24 Aug 2026 · rev 23 · 10 min read
 > **Tags:** `anthony-kelvin` · `ariane-circle` · `b.n.t.g.` · `backrooms-robotics` · `commercial` · `level` · `m.e.g.` · `overseer-kat` · `promptcon2024` · `sub-section` · `wholesome`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/the-office-market)
 
@@ -35,201 +35,11 @@ Rate
 
 Discussion
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-page 1 of 212next »
-
-Fold
-
-Auto-snipe
-
-[Praetor3005](https://www.wikidot.com/user:info/praetor3005) 10 Nov 2024 18:23
-
-Thanks for reading!
-
-This page is a special one. It was supposed to come out for the Return to Roots event (which is why it uses so many Hobbytown images), but due to IRL difficulties, coupled with difficulties in defining the format, I never managed to get the concept going let alone the page posted.
-
-But here it is at last! For promptcon, the page uses the prompts "Peace", with secondary themes being centered around the prompts "Friend", "Family", "Travel", "Liminal", "Encounter" and "Safety".
-
-The concept was to fill a gap within the universe. How could people get their hands on stuff from all over the Backrooms? How does the Backrooms monetary system work? What would a social place in the Backrooms look like? and most importantly, how did the MEG and the BNTG better their diplomatic relationship since they splintered?
-
-The format was something I wanted to try for a while. I’ve been trying to find a way to make clinical more appealing since the start of the year, and this was one of the ideas I had. A journalistic writing style can hopefully be more catchy and therefore more interesting. Logically, this is also a Daily Rooms article, a GOI [Red-eyes Dragoon](http://www.wikidot.com/user:info/red-eyes-dragoon) and I are slowly but surely working on. It also features the character of Dan Abbolt as the author, a name that might feel random but which is actually linked to a POI I’m working on, a liminal photographer whose overall story intertwines with the long-gone era of the antiquity Iron First, although it is not relevant here. Dan isn’t the only character to get namedropped too, actually. I tried to use characters that already existed, such as:
-
-- Katherine Zimals that you already know of
-- Aster, a member of Amor Incrementum and a former friend of [[kain-petrie|Kain Petrie]]
-- Anthony Kelvin, historian of Team Hermes of the [[cercle-ariane|Ariane Circle]] featured in a lot of FR pages as a part of the Hermes Saga
-- Antoine Talor, a scout from Housekeeping present in [[level-5-3|Level 5.3]]
-- Sebastian Muller, an entomologist working in Housekeeping and featured in Firemoths
-
-Tried to display some other pages in a natural way, such as [[level-304|Level 304]], [[level-718|Level 718]] or [[level-159|Level-159]], the two latter being connected to Level 4. Same with objects, I tried to showcase some real-world things and some anomalous stuff to make trading feel more linked to the universe. The [[object-85|Object 85]] trading comes directly from its page!
-
-Worldbuilding-wise, the events of the Bakcrace leading to the BNTG and the MEG getting closer is inspired by how the [“Ping-Pong Diplomacy”](https://en.wikipedia.org/wiki/Ping-pong_diplomacy) which led to the USA and China bettering relations between the two countries. I tried to adapt the idea with images of Hobbytown, which led to the whole toy car race thing, which sets up some interesting worldbuilding about what kind of hobbies Backrooms people are up to. In a place where so much stuff gets handmade, it’s only a logical outcome, isn’t it?
-
-You can also see two unexisting links on the page, one for the BackWeb and the other for the GPD trading scale. Both are in-universe elements I’d like to expand at some point as they are interesting parts of the universe.
-
-And that’s… Basically it! I hope you liked the page. I also want to thank [Greggita Mahayfaio](http://www.wikidot.com/user:info/greggita-mahayfaio), [Spectre48](http://www.wikidot.com/user:info/spectre48) and [Super-Robot14](http://www.wikidot.com/user:info/super-robot14) for the reviews they provided on the page. Y’all are great people!
-
-Last edited on 10 Nov 2024 19:17
-by [Praetor3005](https://www.wikidot.com/user:info/praetor3005)
-Show more
-
-**Reply**
-Options
-
-Unfold
-Auto-snipe by [Praetor3005](https://www.wikidot.com/user:info/praetor3005), 10 Nov 2024 18:23
-
-Fold
-
-ROBOT REVIEWS
-
-[Super-Robot14](https://www.wikidot.com/user:info/super-robot14) 10 Nov 2024 18:28
-
-This is the best page.
-
-**Reply**
-Options
-
-Unfold
-ROBOT REVIEWS by [Super-Robot14](https://www.wikidot.com/user:info/super-robot14), 10 Nov 2024 18:28
-
-Fold
-
-+1 from Br
-
-[Br Miller](https://www.wikidot.com/user:info/br-miller) 10 Nov 2024 23:51
-
-This page is excellent! Good to see more insight into people's livelihoods as it makes the Backrooms feel more alive.
-
-**Reply**
-Options
-
-Unfold
-+1 from Br by [Br Miller](https://www.wikidot.com/user:info/br-miller), 10 Nov 2024 23:51
-
-Fold
-
-hopecore?? On the Backrooms Wiki??
-
-[ReyDay](https://www.wikidot.com/user:info/reyday) 11 Nov 2024 22:03
-
-I absolutely ADORE this wholesome page! Such a great idea for worldbuilding, will definitely use in the future ;3
-
-**Reply**
-Options
-
-Unfold
-hopecore?? On the Backrooms Wiki?? by [ReyDay](https://www.wikidot.com/user:info/reyday), 11 Nov 2024 22:03
-
-Fold
-
-+1 from Goerman
-
-[Robert Goerman](https://www.wikidot.com/user:info/robert-goerman) 16 Nov 2024 16:58
-
-This is… **ADORABLE**.
-
-It encompasses everything wholesome about humanity!
-
-*Thank you.*
-
----
-
-Your friend and colleague,
-Goerman
-[[goerman|http://backrooms-wiki.wikidot.com/goerman]]
-
-**Reply**
-Options
-
-Unfold
-+1 from Goerman by [Robert Goerman](https://www.wikidot.com/user:info/robert-goerman), 16 Nov 2024 16:58
-
-Fold
-
--1
-
-[BlueSignet](https://www.wikidot.com/user:info/bluesignet) 16 Nov 2024 23:49
-
-I do like how you used the images. They really compliment the page. However… I just couldn't read the page. It took me a couple attempts to get through the first paragraph, and the tone just isn't doing it for me. It feels like you were attempting to do a newspaper article, but it didn't pan out imo.
-
-If you were to do this over, I would recommend looking at what fluff pieces for newspapers look like. There should be more quotes and the inverted pyramid structure. I think it would do a better job of investing me in the worldbuilding by making it about people rather than an infodump.
-
-**Reply**
-Options
-
-Unfold
--1 by [BlueSignet](https://www.wikidot.com/user:info/bluesignet), 16 Nov 2024 23:49
-
-Fold
-
-Upvote
-
-[Schulzenreich](https://www.wikidot.com/user:info/schulzenreich) 23 Nov 2024 06:24
-
-I like this
-
-**Reply**
-Options
-
-Unfold
-Upvote by [Schulzenreich](https://www.wikidot.com/user:info/schulzenreich), 23 Nov 2024 06:24
-
-Fold
-
-+1
-
-[pnn wepm](https://www.wikidot.com/user:info/pnn-wepm) 23 Nov 2024 13:10
-
-Not a fan of the theme choice but everything else is good.
-
-**Reply**
-Options
-
-Unfold
-+1 by [pnn wepm](https://www.wikidot.com/user:info/pnn-wepm), 23 Nov 2024 13:10
-
-Fold
-
-+1 (with notes)
-
-[ForestIsWatching](https://www.wikidot.com/user:info/forestiswatching) 28 Nov 2024 14:37
-
-I, too, am not very fond of the theme; it's just really empty if you ask me, lacking plenty of gray. Nonetheless, the contents themselves are alright, although perhaps the story of the market sounds somewhat too romaticised and a bit utopistic, an aspect which, even in the most colourful of adveritisements, usually comes with some neutral comments by visitors or at least the explanation of a relevant inconvenience. This advice could be slightly inaccurate in general, though.
-
----
-
-*Please mind the Forest.*
-
-**Reply**
-Options
-
-Unfold
-+1 (with notes) by [ForestIsWatching](https://www.wikidot.com/user:info/forestiswatching), 28 Nov 2024 14:37
-
-Fold
-
-[Ursername_Brazilian](https://www.wikidot.com/user:info/ursername-brazilian) 11 Dec 2024 14:06
-
-I love it :)!
-
-**Reply**
-Options
-
-Unfold
- by [Ursername_Brazilian](https://www.wikidot.com/user:info/ursername-brazilian), 11 Dec 2024 14:06
-
-page 1 of 212next »
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 Out of all the strange events occurring in Level 4, perhaps the strangest of all was groups working together to create a haven of neutral trading for everyone to enjoy. For five years now, the Office Market, located within the [[level-4|Abandoned Office]], has provided people with not only a place to shop and sell goods but also a social platform. Every Friday from 8 AM to 6 PM M.S.T. (M.E.G. Standard Time), the Office Market sets itself with many stands made by all sorts of traders, whether they are professionals from groups or simple wanderers. There can be found food, tools, medicine, and much more. Thanks to its community aspect, many wanderers from Level 4 and beyond now shop there every week, making this place a true pillar in the human life of levels adjacent to the Abandoned Office and Level 4 itself.
 

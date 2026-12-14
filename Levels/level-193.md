@@ -8,7 +8,7 @@ rating: 52
 revision: 24
 updated: "02 Nov 2026 15:32"
 level_class: "Class Other"
-word_count: 3006
+word_count: 2991
 image: "media/level-193/cemetery.jpg"
 aliases: ["Level 193 - \"Mourning\"", "level-193"]
 ---
@@ -77,9 +77,9 @@ Well, that's the article editing effect for sure. I'm gonna see if I can take a 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: unknown**
 >
-> - Mysterious Properties .
-> - Unknown Information .
-> - Undocumented Entities .
+> - Mysterious Properties.
+> - Unknown Information.
+> - Undocumented Entities.
 
 **Level 193** is the 194th Level of the Backrooms.
 
@@ -119,9 +119,9 @@ No entities have been documented on this level.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Unsafe and Unsecure .
-> - Undocumented Entities .
-> - Altered Files .
+> - Unsafe and Unsecure.
+> - Undocumented Entities.
+> - Altered Files.
 
 **Level 193** is the 194th Level of the Backrooms.
 
@@ -163,9 +163,9 @@ No entities have been documented on this level.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4**
 >
-> - Unsafe and Unsecure .
-> - Psychological Hazards .
-> - Altered Files .
+> - Unsafe and Unsecure.
+> - Psychological Hazards.
+> - Altered Files.
 
 **Level 193** is the 194th Level of the Backrooms.
 
@@ -206,9 +206,9 @@ Under further analysis by [[the-m-e-g|M.E.G.]] operatives, the fog itself appear
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Unsafe .
-> - Unsecure .
-> - Psychological Hazards .
+> - Unsafe.
+> - Unsecure.
+> - Psychological Hazards.
 
 **Level 193** is the 194th Level of the Backrooms.
 
@@ -280,9 +280,9 @@ WARNING: THIS PAGE DESCRIBES A SEVERELY DATABASE ALTERING an incredibly benign E
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Unsafe .
-> - Unsecure .
-> - Psychological Hazards .
+> - Unsafe.
+> - Unsecure.
+> - Psychological Hazards.
 > **Level 193** is the 194th Level of the Backrooms.
 
 > # **Description**

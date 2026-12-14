@@ -46,7 +46,7 @@ It is recommended to keep these effects in mind if the object is consumed regula
 
 ## **Variety Of ChocoBytes**
 
-![[media/fragment-object-67-chocobytes-1/ChocoBytes-Original%20Flavor.bin]]
+![[media/fragment-object-67-chocobytes-1/ChocoBytes-Original%20Flavor.webp]]
 
 *ChocoBytes!-Original flavor, photographed by the M.E.G*
 
@@ -68,7 +68,7 @@ Currently, the location of the factory that produces these bars, and how they re
 
 ---
 
-![[media/fragment-object-67-chocobytes-1/ChocoBytes%20Mocca%20Mocca!!.bin]]
+![[media/fragment-object-67-chocobytes-1/ChocoBytes%20Mocca%20Mocca!!.webp]]
 
 *ChocoBytes!-Mocca Mocca!!*
 
@@ -84,7 +84,7 @@ It is recommended to be aware of the consequences of such an act.
 
 ---
 
-![[media/fragment-object-67-chocobytes-1/ChocoBytes-White%20Chocolate!.bin]]
+![[media/fragment-object-67-chocobytes-1/ChocoBytes-White%20Chocolate!.webp]]
 
 *ChocoBytes-White Chocolate*
 

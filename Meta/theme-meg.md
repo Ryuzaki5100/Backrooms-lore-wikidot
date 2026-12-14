@@ -7,7 +7,7 @@ wiki_tags: ["_legacy_theme", "goi-theme", "theme"]
 rating: 57
 revision: 57
 updated: "02 Nov 2026 15:20"
-word_count: 4991
+word_count: 4981
 image: "media/trailmixncocoa-meg-theme/IMG_3130.PNG"
 aliases: ["M.E.G. Theme", "theme:meg"]
 ---
@@ -19,10 +19,6 @@ aliases: ["M.E.G. Theme", "theme:meg"]
 > Updated 02 Nov 2026 · rev 57 · 23 min read
 > **Tags:** `goi-theme` · `theme`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/theme:meg)
-
-```
-This is just here to force the css to update
-```
 
 The Beacon of Hope in Humanity.
 

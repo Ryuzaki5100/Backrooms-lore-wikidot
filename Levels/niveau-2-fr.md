@@ -8,7 +8,7 @@ rating: -16
 revision: 16
 updated: "07 Oct 2026 14:27"
 level_class: "Class 2"
-word_count: 1036
+word_count: 1033
 image: "media/niveau-2-fr/Niveau-medium.jpg"
 aliases: ["Level 2-FR - \"Reversed Eiffel Tower\"", "niveau-2-fr"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 2-FR - \"Reversed Eiffel Tower\"", "niveau-2-fr"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Safe .
-> - Unsecured .
-> - Low Entity Count .
+> - Safe.
+> - Unsecured.
+> - Low Entity Count.
 
 ---
 

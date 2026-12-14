@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "level", "shifting"]
 rating: 15
 revision: 53
 updated: "26 Aug 2026 09:50"
-word_count: 3259
+word_count: 3255
 image: "media/level-715/Drawn.png"
 aliases: ["Level 715 - \"The Healing Wounds\"", "level-715"]
 ---
@@ -35,13 +35,12 @@ aliases: ["Level 715 - \"The Healing Wounds\"", "level-715"]
 
 ![[media/level-715/Drawn.png|A drawing depicting a tree that has green grass under it, and the sky being entirely dark blue with a yellow sun on it. Including a colorless flower. The drawing seems to be drawn with crayon.]]
 
-
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Peace**
 >
-> - Do not blame yourself. .
-> - It’s not your fault. .
-> - It's okay. .
+> - Do not blame yourself..
+> - It’s not your fault..
+> - It's okay..
 ![[media/level-715/Lol.png|A picture of a dark yellow appartment room with a heater on the left and a dark window, alongside a brown door in front.]]
 
 *A last surviving flame of the level before it cuts off.*

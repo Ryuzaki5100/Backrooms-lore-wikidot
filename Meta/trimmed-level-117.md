@@ -8,7 +8,7 @@ rating: 41
 revision: 62
 updated: "22 May 2026 14:22"
 level_class: "Class 4"
-word_count: 674
+word_count: 671
 image: "media/trimmed-level-117/math-class2.jpg"
 aliases: ["(TRIMMED) Level 117", "trimmed:level-117"]
 ---
@@ -37,7 +37,7 @@ aliases: ["(TRIMMED) Level 117", "trimmed:level-117"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4**
 >
-> - Insecure .
+> - Insecure.
 ![[media/trimmed-level-117/math-class2.jpg]]
 
 *An image taken in Level 117.*

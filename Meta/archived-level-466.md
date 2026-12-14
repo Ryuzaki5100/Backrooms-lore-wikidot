@@ -8,7 +8,7 @@ rating: 24
 revision: 19
 updated: "02 Mar 2025 14:38"
 level_class: "Class 1"
-word_count: 897
+word_count: 894
 image: "media/archived-level-466/firelight.jpg"
 aliases: ["(ARCHIVED) Level 466 - \"Firelit Longing\"", "archived:level-466"]
 ---

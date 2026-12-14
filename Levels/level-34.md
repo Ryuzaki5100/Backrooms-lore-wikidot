@@ -8,7 +8,7 @@ rating: -106
 revision: 70
 updated: "15 Jun 2026 16:43"
 level_class: "Class 4"
-word_count: 567
+word_count: 564
 image: "media/level-34/level34.jpg"
 aliases: ["Level 34 - \"Sewer System\"", "level-34"]
 ---

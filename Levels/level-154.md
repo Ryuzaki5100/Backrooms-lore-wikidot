@@ -8,7 +8,7 @@ rating: 69
 revision: 19
 updated: "07 Aug 2026 11:23"
 level_class: "Class 5"
-word_count: 2339
+word_count: 2336
 image: "media/mia-level-154/level154a.png"
 aliases: ["Level 154 - \"The Laser Game\"", "level-154"]
 ---
@@ -37,7 +37,7 @@ Level 154
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Low Entity Count .
+> - Low Entity Count.
 
 ## Description:
 

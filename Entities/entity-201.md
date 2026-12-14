@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "animalistic", "entity",
 rating: 25
 revision: 32
 updated: "02 Nov 2026 15:27"
-word_count: 1648
+word_count: 1500
 image: "media/entity-201/bitter-tears.png"
 aliases: ["Entity 201 - \"Blue-Ringed Deerlings\"", "entity-201"]
 ---
@@ -19,57 +19,6 @@ aliases: ["Entity 201 - \"Blue-Ringed Deerlings\"", "entity-201"]
 > Updated 02 Nov 2026 · rev 32 · 7 min read
 > **Tags:** `animalistic` · `entity` · `fantasy` · `featured` · `horror` · `m.e.g.` · `neutral`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/entity-201)
-
-<details>
-<summary>+ Theme Code</summary>
-
-```
-:root {
-    /*=== S-CSS-P ===*/
-    --theme-base: "black-highlighter";
-    --theme-id: "nuterminal";
-    --theme-name: "NuTerminal Theme";
-
-    /*=== Colors ===*/
-
-    --swatch-background: var(--black-monochrome);
-    --swatch-primary: var(--light-gray-monochrome);
-    --swatch-primary-darker: var(--dark-gray-monochrome);
-    --swatch-primary-darkest: var(--dark-gray-monochrome);
-    --swatch-border-color: var(--white-monochrome);
-
-    --swatch-text-dark: var(--black-monochrome);
-    --swatch-text-light: var(--white-monochrome);
-    --swatch-text-general: var(--swatch-text-light);
-    --swatch-important-text: var(--pale-accent);
-
-    --swatch-menubg-color: var(--dark-gray-monochrome);
-    --swatch-menubg-light-color: var(--light-gray-monochrome);
-    --swatch-menubg-medium-color: var(--gray-monochrome);
-    --swatch-menubg-medium-dark-color: var(--gray-monochrome);
-    --swatch-menubg-dark-color: var(--dark-gray-monochrome);
-    --swatch-menubg-black-color: var(--black-monochrome);
-    --swatch-menubg-hover-color: var(--gray-monochrome);
-
-    --swatch-menutxt-dark-color: var(--black-monochrome);
-    --swatch-menutxt-light-color: var(--white-monochrome);
-    --swatch-menutxt-general-color: var(--swatch-menutxt-light-color);
-    --sideblock-heading-text-color: var(--swatch-menutxt-general-color);
-
-    --swatch-secondary-color: var(--gray-monochrome);
-    --swatch-tertiary-color: var(--pale-gray-monochrome);
-    --swatch-alternate-color: var(--gray-monochrome);
-
-    --swatch-text-secondary-color: var(--white-monochrome);
-    --swatch-text-tertiary-color: var(--white-monochrome);
-}
-
-#page-content .licensebox .collapsible-block-link {
-  color: rgb(255, 255, 255);
-}
-```
-
-</details>
 
 Entity 201 - "Blue-Ringed Deerlings"
 
@@ -124,7 +73,6 @@ After the aforementioned events in The Inland and various illicit scandals in th
 *Up here, the wind was wild today.*
 
 ![[media/entity-201/forest-jade.png]]
-
 
 *I was traveling further up the mountains to snatch some bears; you know how it makes a morning on the weekends. Welcome sunlight poured through the canopy brighter than descending saints, and bulbs of great jade pearls fell from the trees. The timbers grew just a bit more elastic in the absence of the rain, the boulders just a bit more willing to budge. I pushed through — and lo and behold, the forest was a complete breeze, lots of grand clearings letting me walk easy. I had a bag of fish and mushrooms over my shoulder, and I was in a hell of a mood, whistling a tune Daisy taught me. Just a few more steps and I would be back round the border. Couldn't wait to get back down there tonight. They were gonna love my catches, 'specially Daisy. I was gonna head back and tell her Daddy's made a grand fortune and not in credit, no…*
 

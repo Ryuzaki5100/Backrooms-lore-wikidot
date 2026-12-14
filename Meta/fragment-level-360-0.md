@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 28
 updated: "02 Nov 2026 15:32"
-word_count: 2134
+word_count: 2131
 image: "media/dr-andrew-pie-2/Entrance.jpg"
 aliases: ["Level 360 - \"Halls of Past Screams\"", "fragment:level-360-0"]
 ---
@@ -23,9 +23,9 @@ Level 360 - "Halls of Past Screams"
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Class Timebreak**
 >
-> - Temporal Anomalies .
-> - Grandfather Paradox .
-> - Time Loops .
+> - Temporal Anomalies.
+> - Grandfather Paradox.
+> - Time Loops.
 
 ---
 

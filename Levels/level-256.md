@@ -8,7 +8,7 @@ rating: 164
 revision: 48
 updated: "11 Nov 2026 04:16"
 level_class: "Class Pending"
-word_count: 883
+word_count: 874
 image: "media/etoisle/demo1.jpg"
 aliases: ["Level 256 - \"Demoscene\"", "level-256"]
 ---

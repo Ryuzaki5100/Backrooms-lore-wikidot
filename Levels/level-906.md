@@ -8,7 +8,7 @@ rating: 184
 revision: 135
 updated: "18 Oct 2026 05:02"
 level_class: "Class Other"
-word_count: 1666
+word_count: 1662
 image: "media/level-906/library.jpg"
 aliases: ["Level 906 - \"The Cygnus Archive\"", "level-906"]
 ---
@@ -24,11 +24,11 @@ aliases: ["Level 906 - \"The Cygnus Archive\"", "level-906"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Blanche**
 >
-> - Safe and sound .
-> - Devoid of harm .
-> - It is a pleasure to meet you. .
+> - Safe and sound.
+> - Devoid of harm.
+> - It is a pleasure to meet you..
 
-FoldUnfold
+Fold
 
 Table of Contents
 

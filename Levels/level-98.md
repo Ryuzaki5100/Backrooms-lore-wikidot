@@ -8,7 +8,7 @@ rating: 31
 revision: 73
 updated: "18 Oct 2026 05:04"
 level_class: "Class 1"
-word_count: 636
+word_count: 633
 image: "media/gallery/diner98.png"
 aliases: ["Level 98 - \"Downtown Diner\"", "level-98"]
 ---

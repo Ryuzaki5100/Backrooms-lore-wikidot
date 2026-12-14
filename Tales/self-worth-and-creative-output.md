@@ -7,7 +7,7 @@ wiki_tags: ["essay"]
 rating: 67
 revision: 2
 updated: "22 Sep 2021 00:00"
-word_count: 1824
+word_count: 1823
 aliases: ["How to Stop Attaching Your Entire Self-Worth to Your Creative Output", "self-worth-and-creative-output"]
 ---
 
@@ -21,7 +21,7 @@ aliases: ["How to Stop Attaching Your Entire Self-Worth to Your Creative Output"
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Intro  Give It Time  Adjusting Your Mindset  You Cannot Only Create Good Things  Take a Break, Take Many Breaks  Create What You Want  Consume Other Content  Understand How to Take Criticism  Keep At It  None of This Is New Advice!! |
+| Fold  Table of Contents  Intro  Give It Time  Adjusting Your Mindset  You Cannot Only Create Good Things  Take a Break, Take Many Breaks  Create What You Want  Consume Other Content  Understand How to Take Criticism  Keep At It  None of This Is New Advice!! |
 
 ## Intro
 

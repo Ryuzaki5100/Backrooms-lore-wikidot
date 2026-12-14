@@ -39,7 +39,7 @@ aliases: ["Object 97 - \"The Everything Machine\"", "object-97"]
 
 ## Object 97 - "The Everything Machine"
 
-![[media/object-97/WiresNew|WiresNew]]
+![[media/object-97/WiresNew.jpg|WiresNew]]
 
 *A picture of a very specific component of "The Everything Machine.*
 

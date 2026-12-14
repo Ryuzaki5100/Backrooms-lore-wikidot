@@ -6,7 +6,7 @@ type: "Tales"
 wiki_tags: ["_licensebox", "guide"]
 revision: 10
 updated: "02 Nov 2026 15:46"
-word_count: 4014
+word_count: 4013
 image: "media/how-to-critique/license-box.jpg"
 aliases: ["How To Critique", "how-to-critique"]
 ---
@@ -21,7 +21,7 @@ aliases: ["How To Critique", "how-to-critique"]
 
 ### Intro
 
-FoldUnfold
+Fold
 
 Table of Contents
 

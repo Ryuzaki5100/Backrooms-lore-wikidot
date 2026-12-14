@@ -8,7 +8,7 @@ rating: 139
 revision: 17
 updated: "02 Jun 2026 21:30"
 level_class: "Class 0"
-word_count: 987
+word_count: 984
 image: "media/level-756/on-big-island-live-only-one-cow.jpg"
 aliases: ["Level 756 - \"On big island live only one cow.\"", "level-756"]
 ---
@@ -26,7 +26,7 @@ aliases: ["Level 756 - \"On big island live only one cow.\"", "level-756"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Devoid of Hostile Entities .
+> - Devoid of Hostile Entities.
 ![[media/level-756/on-big-island-live-only-one-cow.jpg]]
 
 *On the big island, there is only a single cow.*

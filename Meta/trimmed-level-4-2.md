@@ -8,7 +8,7 @@ rating: 14
 revision: 41
 updated: "20 Sep 2025 16:16"
 level_class: "Class 0"
-word_count: 503
+word_count: 500
 image: "media/trimmed-level-4-2/new-medium.jpg"
 aliases: ["(TRIMMED) Level 4.2 - \"Parking Lot Of Fog\"", "trimmed:level-4-2"]
 ---

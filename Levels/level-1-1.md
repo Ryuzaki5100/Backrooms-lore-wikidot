@@ -8,7 +8,7 @@ rating: 119
 revision: 60
 updated: "19 Nov 2026 17:59"
 level_class: "Class 0"
-word_count: 4628
+word_count: 4610
 image: "media/kvn7-level-1-1/Sector-1.jpg"
 aliases: ["Level 1.1 - \"Corrupted Corridor\"", "level-1-1"]
 ---
@@ -35,9 +35,9 @@ aliases: ["Level 1.1 - \"Corrupted Corridor\"", "level-1-1"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Variable**
 >
-> - Varied Safety .
-> - Unsecured .
-> - Varied Entity Count .
+> - Varied Safety.
+> - Unsecured.
+> - Varied Entity Count.
 ![[media/kvn7-level-1-1/Sector-1.jpg]]
 
 *A picture of Level 1.1 a short distance down the hallway in Sector 1, with the camera pointing back towards the entrance.*
@@ -125,8 +125,8 @@ The group of explorers who ventured into Sector 4 returned with seven less membe
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: n/a**
 >
-> - Existence Unconfirmed .
-> - Likely Inaccessible .
+> - Existence Unconfirmed.
+> - Likely Inaccessible.
 
 </details>
 

@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 4
 updated: "08 Jun 2026 02:54"
-word_count: 204
+word_count: 201
 image: "media/object-78/BB.jpg"
 aliases: ["fragment:object-78-1"]
 ---
@@ -27,7 +27,6 @@ aliases: ["fragment:object-78-1"]
 > [!quote] Excerpt
 > ![[media/object-78/BB.jpg|Blue batteries.]]
 >
->
 > ## BB Blue Gel Batteries
 >
 > ★★★★★ 1,245 Reviews
@@ -39,7 +38,6 @@ aliases: ["fragment:object-78-1"]
 > [!quote] Excerpt
 > ![[media/object-78/premiumcells.jpg|Blue batteries on 3D printed stand.]]
 >
->
 > ## Gelco Premium Packs
 >
 > ★★★★★ 1,332 Reviews
@@ -50,7 +48,6 @@ aliases: ["fragment:object-78-1"]
 
 > [!quote] Excerpt
 > ![[media/object-78/geljuice.jpg|Blue drink in glass]]
->
 >
 > ## SuperBlue SuperGel Juice
 >

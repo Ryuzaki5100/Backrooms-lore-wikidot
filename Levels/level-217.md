@@ -8,7 +8,7 @@ rating: 31
 revision: 43
 updated: "02 Nov 2026 15:23"
 level_class: "Class 4"
-word_count: 1391
+word_count: 1388
 image: "media/images-temp/Replerce.jpg"
 aliases: ["Level 217 - \"The Space Junkyard\"", "level-217"]
 ---
@@ -26,9 +26,9 @@ The silent emptiness creates an eerie tranquility.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4E - Environmental**
 >
-> - Unsafe .
-> - Unsecure .
-> - Presence of Entities Undetermined .
+> - Unsafe.
+> - Unsecure.
+> - Presence of Entities Undetermined.
 ![[media/images-temp/Replerce.jpg]]
 
 *Parts of a space station in Level 217 .*
@@ -45,7 +45,7 @@ The debris in this level also include remnants of uncanny materials such as stra
 
 Some areas within the level have temporal or spatial anomalies, with objects appearing to change location or phase in and out of existence. Unexpected disruptions in time and space can occur near unstable clusters of floating debris. These anomalies cause unpredictable shifts in location, jolting wanderers into other areas without warning, sometimes propelling them at high velocities. Other occurrences sometimes involve being trapped in a repeating sequence of events. Wanderers who find themselves in a time loop may experience déjà vu and find it difficult to distinguish between past, present, and future.
 
-![[media/gallery/Space2]]
+![[media/gallery/Space2.jpg]]
 
 *Sunlight penetrating through a window.*
 

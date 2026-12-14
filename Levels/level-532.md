@@ -8,7 +8,7 @@ rating: 35
 revision: 35
 updated: "23 Jul 2025 12:37"
 level_class: "Class 3"
-word_count: 1868
+word_count: 1865
 image: "media/level-532/pit-of-despair.jpeg-medium.jpg"
 aliases: ["Level 532 - \"Pit of Despair\"", "level-532"]
 ---

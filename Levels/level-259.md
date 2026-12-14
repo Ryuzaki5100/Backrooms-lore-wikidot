@@ -8,7 +8,7 @@ rating: 32
 revision: 27
 updated: "09 Aug 2026 00:19"
 level_class: "Class 0"
-word_count: 865
+word_count: 862
 aliases: ["Level 259 - \"The Body\"", "level-259"]
 ---
 

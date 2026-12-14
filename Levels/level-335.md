@@ -8,7 +8,7 @@ rating: 32
 revision: 14
 updated: "05 Jul 2026 03:15"
 level_class: "Class Other"
-word_count: 2602
+word_count: 2599
 image: "media/level-335/first-medium.jpg"
 aliases: ["Level 335 - \"Wake Up.\"", "level-335"]
 ---
@@ -40,9 +40,9 @@ Your body surrenders itself; all functions cease. Gently, it all fades until you
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Wake Up.**
 >
-> - Wake Up. .
-> - Wake Up. .
-> - Wake Up. .
+> - Wake Up..
+> - Wake Up..
+> - Wake Up..
 > [!quote] Excerpt
 > # **Description**
 >

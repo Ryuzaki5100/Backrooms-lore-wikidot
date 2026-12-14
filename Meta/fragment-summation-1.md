@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 2
 updated: "08 Mar 2024 20:09"
-word_count: 445
+word_count: 298
 aliases: ["Summation 1", "fragment:summation-1"]
 ---
 
@@ -14,60 +14,9 @@ aliases: ["Summation 1", "fragment:summation-1"]
 
 > [!abstract] Summation 1
 > **Type:** Meta
-> Updated 08 Mar 2024 · rev 2 · 2 min read
+> Updated 08 Mar 2024 · rev 2 · 1 min read
 > **Tags:** `fragment`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/fragment:summation-1)
-
-<details>
-<summary>+ Theme Code</summary>
-
-```
-:root {
-    /*=== S-CSS-P ===*/
-    --theme-base: "black-highlighter";
-    --theme-id: "nuterminal";
-    --theme-name: "NuTerminal Theme";
-
-    /*=== Colors ===*/
-
-    --swatch-background: var(--black-monochrome);
-    --swatch-primary: var(--light-gray-monochrome);
-    --swatch-primary-darker: var(--dark-gray-monochrome);
-    --swatch-primary-darkest: var(--dark-gray-monochrome);
-    --swatch-border-color: var(--white-monochrome);
-
-    --swatch-text-dark: var(--black-monochrome);
-    --swatch-text-light: var(--white-monochrome);
-    --swatch-text-general: var(--swatch-text-light);
-    --swatch-important-text: var(--pale-accent);
-
-    --swatch-menubg-color: var(--dark-gray-monochrome);
-    --swatch-menubg-light-color: var(--light-gray-monochrome);
-    --swatch-menubg-medium-color: var(--gray-monochrome);
-    --swatch-menubg-medium-dark-color: var(--gray-monochrome);
-    --swatch-menubg-dark-color: var(--dark-gray-monochrome);
-    --swatch-menubg-black-color: var(--black-monochrome);
-    --swatch-menubg-hover-color: var(--gray-monochrome);
-
-    --swatch-menutxt-dark-color: var(--black-monochrome);
-    --swatch-menutxt-light-color: var(--white-monochrome);
-    --swatch-menutxt-general-color: var(--swatch-menutxt-light-color);
-    --sideblock-heading-text-color: var(--swatch-menutxt-general-color);
-
-    --swatch-secondary-color: var(--gray-monochrome);
-    --swatch-tertiary-color: var(--pale-gray-monochrome);
-    --swatch-alternate-color: var(--gray-monochrome);
-
-    --swatch-text-secondary-color: var(--white-monochrome);
-    --swatch-text-tertiary-color: var(--white-monochrome);
-}
-
-#page-content .licensebox .collapsible-block-link {
-  color: rgb(255, 255, 255);
-}
-```
-
-</details>
 
 KOKO
 …

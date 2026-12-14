@@ -8,7 +8,7 @@ rating: 38
 revision: 35
 updated: "07 Oct 2026 18:23"
 level_class: "Class Other"
-word_count: 1054
+word_count: 1051
 image: "media/level-586/1.PNG"
 aliases: ["Level 586 - \"Lost Data\"", "level-586"]
 ---

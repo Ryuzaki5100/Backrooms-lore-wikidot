@@ -8,7 +8,7 @@ rating: 54
 revision: 47
 updated: "27 Aug 2026 19:08"
 level_class: "Class Other"
-word_count: 789
+word_count: 786
 image: "media/level-257/we_are_waiting-medium.jpg"
 aliases: ["Level 257 - \"Violet Tones of the Sunset\"", "level-257"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 257 - \"Violet Tones of the Sunset\"", "level-257"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Violet**
 >
-> - Life of Violet .
-> - Love of Violet .
-> - Death of Violet .
+> - Life of Violet.
+> - Love of Violet.
+> - Death of Violet.
 ![[media/level-257/we_are_waiting-medium.jpg]]
 
 *The delicate scent of violets and lilacs clouds your mind. Here you're not alone*

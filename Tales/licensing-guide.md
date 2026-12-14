@@ -6,7 +6,7 @@ type: "Tales"
 wiki_tags: ["_licensebox tag", "_licensebox", "guide"]
 revision: 16
 updated: "02 Nov 2026 15:39"
-word_count: 3530
+word_count: 3529
 image: "media/licensing-guide/licensechart.png"
 aliases: ["Licensing Guide", "licensing-guide"]
 ---
@@ -19,7 +19,7 @@ aliases: ["Licensing Guide", "licensing-guide"]
 > **Tags:** `guide`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/licensing-guide)
 
-FoldUnfold
+Fold
 
 Table of Contents
 

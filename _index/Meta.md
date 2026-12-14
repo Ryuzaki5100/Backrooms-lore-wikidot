@@ -1182,6 +1182,7 @@ Author pages, components, themes, fragments and archived drafts.
 | [[tag-metadata-overseer-justin|Overseer-justin]] |  |
 | [[tag-metadata-overseer-kat|Overseer-kat]] |  |
 | [[component-page-subtitle|Page Subtitle]] |  |
+| [[system-page-tags|Page Tags]] |  |
 | [[staff-articles-by-ratio|Pages by Ascending Ratio]] |  |
 | [[paint-palette-s-author-page|Paint Palette's Author Page]] | 13 |
 | [[tag-metadata-paper-theme|Paper-theme]] |  |

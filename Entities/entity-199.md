@@ -292,12 +292,12 @@ Cite this page as:
 > **Name:** Polaroid 3
 > **Author:** [PixelPurple](https://www.wikidot.com/user:info/pixelpurple)
 > **License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0//|).
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/entity-199/polaroid3.png](media/entity-199/polaroid3.png)
+> **Source Link:** [[media/entity-199/polaroid3.png|https://backrooms-wiki.wdfiles.com/local--files/entity-199/polaroid3.png]]
 
 > **Name:** Smiler
 > **Author:** [PixelPurple](https://www.wikidot.com/user:info/pixelpurple)
 > **License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0//|).
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/entity-199/smiler.png](media/entity-199/smiler.png)
+> **Source Link:** [[media/entity-199/smiler.png|https://backrooms-wiki.wdfiles.com/local--files/entity-199/smiler.png]]
 
 > **Name:** Victor
 > **Author:** [PixelPurple](https://www.wikidot.com/user:info/pixelpurple)

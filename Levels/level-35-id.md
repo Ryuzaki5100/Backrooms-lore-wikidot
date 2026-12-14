@@ -8,7 +8,7 @@ rating: 13
 revision: 13
 updated: "07 Oct 2026 18:10"
 level_class: "Class 3"
-word_count: 1252
+word_count: 1249
 image: "media/_external/i.imgur.com/d752e62277-Y8mklh0.jpg"
 aliases: ["Level 35-ID - \"Two-Faced Forest\"", "level-35-id"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 35-ID - \"Two-Faced Forest\"", "level-35-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Safety Varies .
-> - Sustained Community .
-> - Periodic Entity Manifestation .
+> - Safety Varies.
+> - Sustained Community.
+> - Periodic Entity Manifestation.
 
 ![[media/_external/i.imgur.com/d752e62277-Y8mklh0.jpg]]
 

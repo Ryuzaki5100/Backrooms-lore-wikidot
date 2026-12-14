@@ -738,7 +738,7 @@ He turns back towards the glass door of the balcony. A printer spits out a dozen
 
 Jean wonders why every day feels exactly the same.
 
-![[media/prince-des-vaches/cow5|cow5]]
+![[media/prince-des-vaches/cow5.png|cow5]]
 
 <details>
 <summary>‡ Licensing / Citation</summary>

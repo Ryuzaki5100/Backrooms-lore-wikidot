@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "canonicon2
 rating: 40
 revision: 32
 updated: "24 Aug 2026 12:22"
-word_count: 1495
+word_count: 1492
 image: "media/level-326/jon-butterworth-fmWFJ6pjrTg-unsplash.jpg"
 aliases: ["Level 326 - \"Seared Frontier\"", "level-326"]
 ---

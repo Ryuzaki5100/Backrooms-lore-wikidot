@@ -8,7 +8,7 @@ rating: 124
 revision: 88
 updated: "08 Oct 2026 12:14"
 level_class: "Class 4"
-word_count: 1597
+word_count: 1594
 image: "media/level-23/2.webp"
 aliases: ["Level 23 - \"The Petrified Garden\"", "level-23"]
 ---
@@ -27,9 +27,9 @@ aliases: ["Level 23 - \"The Petrified Garden\"", "level-23"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4?**
 >
-> - Unsafe .
-> - Overgrown .
-> - Medium Entity Count .
+> - Unsafe.
+> - Overgrown.
+> - Medium Entity Count.
 ![[media/level-23/2.webp]]
 
 *Inside of a shelter in Base Seedling.*

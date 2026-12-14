@@ -8,7 +8,7 @@ rating: 33
 revision: 43
 updated: "19 Apr 2025 07:30"
 level_class: "Class 0"
-word_count: 591
+word_count: 588
 image: "media/trimmed-joke-level-bacarooms/cookies.jpg"
 aliases: ["(TRIMMED) The Bacarooms", "trimmed:joke-level-bacarooms"]
 ---

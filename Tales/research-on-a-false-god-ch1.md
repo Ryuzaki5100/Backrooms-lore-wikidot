@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "tale"]
 rating: 17
 revision: 17
 updated: "22 Oct 2026 05:26"
-word_count: 3283
+word_count: 3279
 image: "media/research-on-a-false-god-ch1/The Two.png"
 aliases: ["Research on a False God: Chapter 1 - Beginning of a New", "research-on-a-false-god-ch1"]
 ---
@@ -43,7 +43,6 @@ aliases: ["Research on a False God: Chapter 1 - Beginning of a New", "research-o
 > **“Let's just hope it’s empty.”**
 
 ![[media/research-on-a-false-god-ch1/The%20Two.png|Julibee and Ryan walking down a path in Level 37]]
-
 
 “How much longer do we have to be here?” whined Julibee, the smaller, black-haired M.E.G. scout, as they followed their fellow researcher partner closely, reaching her tan arms over her head, stretching out her sore back.
 
@@ -97,7 +96,6 @@ With a defeated huff, Ryan turned and continued forward, with the scout trailing
 
 ![[media/research-on-a-false-god-ch1/First%20Tracks%20of%20False%20God.png|Black handprints and globs of black substance leading under an arch and into a pool.]]
 
-
 “Oh… Yes, that's it.”
 
 The duo made their way through the tunnel to their destination, and lo and behold, the black substance that they were looking for. The liquid in the pool was like nothing the two had seen before; most black substances they had come across had some sort of shine to them, reflecting any sort of light that grazed their surface. But this liquid was something scooped right out of the void itself and dropped right into this pool, no reflections, just a liquefied mass of the abyss.
@@ -121,7 +119,6 @@ However, what really caught Julibee’s attention was a mound on the other side 
 The Scout quickly jogged over and plucked the tube from Ryan’s hand before making their way over to the mound. Crouching over it, they could not discern the features of the mound, still being partly submerged in the water. But as she reached a gloved hand down to preemptively scoop up some of the substance, she felt a solid mass, more so, some sort of give to the mass. Pressing a bit further, she realized that this clump was much larger than she thought; even brushing her hand across the surface didn't fully reveal the size of the object. Looking closer and dragging her gloved hand to the edge of the pool to see what else lay beneath, she managed to hook her thumb under something in the substance. Lifting whatever it was up as much as she could, she could just barely make out something red from under the thick veil of black, something fleshy. And right underneath that flesh, if Julibee pushed the skin further, they could see some yellow-stained, oversized human teeth. Maybe she shouldn't keep pushing this much further; she needed to tell Ryan about this…
 
 ![[media/research-on-a-false-god-ch1/First%20Contact%20with%20False%20God.png|A gloved hand reaching into water to push away black sludge, revealing human teeth.]]
-
 
 “Hey uhhh, Ryan, my man-”
 
@@ -148,7 +145,6 @@ It was only when Ryan slowly began to shuffle backward toward the room's exit th
 That caught the creature's attention; its head swiveled to stare wide-eyed at the mortified humans below.
 
 ![[media/research-on-a-false-god-ch1/First%20Sighting%20of%20False%20God.png|A large humanoid centipede staring down at the viewer with a censored head and one wide eye.]]
-
 
 Guess this is what life gets you: wanting to do more with your life and discover the unknown. And for what? A one-way ticket to whatever this realm’s version of the underworld, or heaven, was like? Guess this is what death will be like…
 

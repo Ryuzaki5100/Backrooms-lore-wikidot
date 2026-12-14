@@ -8,7 +8,7 @@ rating: 30
 revision: 25
 updated: "10 Oct 2026 04:28"
 level_class: "Class Other"
-word_count: 837
+word_count: 834
 image: "media/the-enclave/Enclave1.jpg"
 aliases: ["The Enclave", "the-enclave"]
 ---
@@ -35,9 +35,9 @@ aliases: ["The Enclave", "the-enclave"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Mitis**
 >
-> - Sanctified .
-> - Minimal Danger .
-> - Devoid of Creatures .
+> - Sanctified.
+> - Minimal Danger.
+> - Devoid of Creatures.
 ![[media/the-enclave/Enclave1.jpg]]
 
 *The Enclave possesses a mixture of native (black) and transplanted (green) flora.*

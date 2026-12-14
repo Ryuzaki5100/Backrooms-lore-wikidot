@@ -8,7 +8,7 @@ rating: 21
 revision: 50
 updated: "18 Feb 2026 00:00"
 level_class: "Class 5"
-word_count: 1233
+word_count: 1230
 image: "media/iccaarus/steve-johnson-RB-L3idV2Wk-unsplash.jpg"
 aliases: ["Level 598 - \"Kaleidoscopic Purgatory\"", "level-598"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 598 - \"Kaleidoscopic Purgatory\"", "level-598"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5**
 >
-> - Unsafe .
-> - Environmental Hazards .
-> - Low Entity Count .
+> - Unsafe.
+> - Environmental Hazards.
+> - Low Entity Count.
 ![[media/iccaarus/steve-johnson-RB-L3idV2Wk-unsplash.jpg]]
 
 *A photo taken in the explored area of Level 598 which contains glass with many white impurities. Although there are more beautiful areas throughout the whole level, they possess a higher risk.*

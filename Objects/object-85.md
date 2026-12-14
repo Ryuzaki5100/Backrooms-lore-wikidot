@@ -87,7 +87,7 @@ For the more outgoing, Agrugua can be turned into a variety of different treats,
 
 ##### Agrugua Smoothie
 
-![[media/as-your-username/Juice]]
+![[media/as-your-username/Juice.jpg]]
 
 *Agrugua Smoothie*
 

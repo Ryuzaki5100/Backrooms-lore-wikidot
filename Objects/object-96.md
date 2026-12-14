@@ -121,7 +121,7 @@ Cite this page as:
 > **Name:** Old book
 > **Author:** Motilal Books
 > **License:** [CC PDM 1.0](https://creativecommons.org/publicdomain/mark/1.0/?ref=openverse&atype=rich)
-> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/blanche-s-gifts/34894100620_2b4394034d_b.jpg](media/blanche-s-gifts/34894100620_2b4394034d_b.jpg)
+> **Source Link:** [[media/blanche-s-gifts/34894100620_2b4394034d_b.jpg|http://backrooms-sandbox-2.wikidot.com/local--files/blanche-s-gifts/34894100620_2b4394034d_b.jpg]]
 
 > **Name:** Sapphire & Diamond Pendent
 > **Author:** euthman

@@ -8,7 +8,7 @@ rating: 45
 revision: 42
 updated: "31 Jul 2026 02:13"
 level_class: "Class Deadzone"
-word_count: 1688
+word_count: 1685
 image: "media/level-219/House.jpeg"
 aliases: ["Level 219 - \"Good Ol' Days\"", "level-219"]
 ---
@@ -29,8 +29,8 @@ aliases: ["Level 219 - \"Good Ol' Days\"", "level-219"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Anomalous properties .
-> - Guaranteed death .
+> - Anomalous properties.
+> - Guaranteed death.
 
 ## WARNING, MUST READ.
 

@@ -8,7 +8,7 @@ rating: 23
 revision: 22
 updated: "17 Oct 2026 11:53"
 level_class: "Class Habitable"
-word_count: 517
+word_count: 514
 image: "media/level-403/mortality.jpg"
 aliases: ["Level 403 - \"ACCESS DENIED\"", "level-403"]
 ---
@@ -26,7 +26,7 @@ ERROR 403 FORBIDDEN
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Undisturbed .
+> - Undisturbed.
 
 **Level 403** is the only place in all of reality uninfected by the great glass cogs of the [[heart-of-the-universe|Heart of the Universe]]. It can only be reached through the [[blue-channel|Ginnungagap]] at (169,460,190,55,169,108,7,483,209,105,473). It's just about 3 units west of [[level-13|level-13]], you can't miss it.
 

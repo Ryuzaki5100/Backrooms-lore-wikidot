@@ -8,7 +8,7 @@ rating: 13
 revision: 49
 updated: "02 Nov 2026 19:04"
 level_class: "Class 4"
-word_count: 2320
+word_count: 2317
 image: "media/level-253/FlyerImage.jpeg-medium.jpg"
 aliases: ["Level 253 - \"The 5 Stores\"", "level-253"]
 ---

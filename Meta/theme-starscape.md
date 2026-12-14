@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox tag", "aesthetic-theme", "theme"]
 rating: 25
 revision: 29
 updated: "03 Jan 2025 10:42"
-word_count: 3248
+word_count: 3247
 image: "media/theme-starscape/nebulaimage-medium.jpg"
 aliases: ["Starscape Theme", "theme:starscape"]
 ---
@@ -636,7 +636,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

@@ -8,7 +8,7 @@ rating: 44
 revision: 29
 updated: "02 Nov 2026 15:29"
 level_class: "Class 1"
-word_count: 1749
+word_count: 1746
 image: "media/level-353/newL353.png"
 aliases: ["Level 353 - \"Clement's Private Swimming Pool\"", "level-353"]
 ---

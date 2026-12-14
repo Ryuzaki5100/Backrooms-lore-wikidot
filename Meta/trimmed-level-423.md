@@ -8,7 +8,7 @@ rating: 16
 revision: 29
 updated: "22 May 2026 14:31"
 level_class: "Class ?"
-word_count: 878
+word_count: 875
 image: "media/trimmed-level-423/Dark-medium.jpg"
 aliases: ["(TRIMMED) Level 423 - \"The Gas Station\"", "trimmed:level-423"]
 ---

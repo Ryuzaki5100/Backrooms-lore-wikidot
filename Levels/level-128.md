@@ -8,7 +8,7 @@ rating: 25
 revision: 35
 updated: "15 Aug 2026 14:33"
 level_class: "Class 1"
-word_count: 2758
+word_count: 2755
 image: "media/level-128/Heavy_fog.jpg"
 aliases: ["Level 128 - \"The Great Outdoors\"", "level-128"]
 ---

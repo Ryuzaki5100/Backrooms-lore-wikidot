@@ -8,7 +8,7 @@ rating: 33
 revision: 26
 updated: "18 Mar 2026 07:47"
 level_class: "Class 3"
-word_count: 2888
+word_count: 2885
 image: "media/level-84/maz3-medium.jpg"
 aliases: ["Level 84 - \"The Shifting Hedge Maze\"", "level-84"]
 ---
@@ -39,8 +39,8 @@ aliases: ["Level 84 - \"The Shifting Hedge Maze\"", "level-84"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Secure and Habitable Areas .
-> - Medium Entity Count .
+> - Secure and Habitable Areas.
+> - Medium Entity Count.
 
 **Level 84** is the 85th Level of the Backrooms. It is a maze made out of leaves, with some safezones scattered in the level.
 

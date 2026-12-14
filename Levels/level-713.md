@@ -8,7 +8,7 @@ rating: 32
 revision: 21
 updated: "16 Apr 2026 13:08"
 level_class: "Class ?"
-word_count: 1937
+word_count: 1934
 image: "media/level-713/560road.jpg"
 aliases: ["Level 713 - \"Things Happening Elsewhere\"", "level-713"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 713 - \"Things Happening Elsewhere\"", "level-713"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: unknown**
 >
-> - Potentially Zero Entities .
+> - Potentially Zero Entities.
 
 ## **Description**
 

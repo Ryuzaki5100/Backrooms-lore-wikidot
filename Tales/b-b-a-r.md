@@ -32,7 +32,7 @@ aliases: ["Backrooms Bureau of Administration and Research", "b-b-a-r"]
 
 ### **Goal and ideology:**
 
-![[media/anomalousmicrowave2/B.B.A.R%20E]]
+![[media/anomalousmicrowave2/B.B.A.jpg]]
 
 *The B.B.A.R's official emblem.*
 
@@ -48,7 +48,7 @@ Their power in terms of resources is still unknown, but due to their growth of m
 
 ### **Bases**
 
-![[media/univ-wise-explorer-9/B.B.A.R%20HQ]]
+![[media/univ-wise-explorer-9/B.B.A.jpg]]
 
 *The B.B.A.R.'s headquarters located in Level 11.*
 

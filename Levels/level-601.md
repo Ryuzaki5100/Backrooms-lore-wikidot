@@ -8,7 +8,7 @@ rating: 166
 revision: 119
 updated: "11 Aug 2026 19:13"
 level_class: "Class ?"
-word_count: 955
+word_count: 952
 image: "media/level-601/THE_END_render1.jpg"
 aliases: ["Level 601 - \"The End\"", "level-601"]
 ---

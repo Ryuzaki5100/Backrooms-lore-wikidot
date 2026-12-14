@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox tag", "aesthetic-theme", "cn", "theme"]
 rating: 34
 revision: 20
 updated: "11 May 2025 04:45"
-word_count: 5335
+word_count: 5333
 image: "media/theme-2024/logo.png"
 aliases: ["Theme: 2024", "theme:2024"]
 ---
@@ -61,7 +61,7 @@ Change :root variables with [[module CSS]] to modify the color of the theme.
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Theme settings  Examples  First Title  Second Title  Third Title  Fourth Title  Fifth Title  Sixth Title  Component Base:  How to Use the License Box  Step 1:  Step 1.5 (optional):  Step 2  Step 3 (optional):  Handling Derivatives  Derivatives in the Licensebox  Example  What if I didn't add anything?  This is the actual component, ignore it: |
+| Fold  Table of Contents  Theme settings  Examples  First Title  Second Title  Third Title  Fourth Title  Fifth Title  Sixth Title  Component Base:  How to Use the License Box  Step 1:  Step 1.5 (optional):  Step 2  Step 3 (optional):  Handling Derivatives  Derivatives in the Licensebox  Example  What if I didn't add anything?  This is the actual component, ignore it: |
 
 A horizontal rule can be created with 4[^1] hyphens "----" and extends across the whole page if it's not placed inside anything (eg a blockquote). The lines separating sections of this document are horizontal rules.
 
@@ -1189,7 +1189,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

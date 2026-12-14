@@ -8,8 +8,8 @@ rating: 56
 revision: 25
 updated: "02 Nov 2026 15:31"
 level_class: "Class 2"
-word_count: 2466
-image: "media/level-996/warehouse.png"
+word_count: 2463
+image: "media/level-996/warehouse.jpg"
 aliases: ["Level 996 - \"The Horizon Ascent\"", "level-996"]
 ---
 
@@ -23,7 +23,7 @@ aliases: ["Level 996 - \"The Horizon Ascent\"", "level-996"]
 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
-![[media/level-996/warehouse.png]]
+![[media/level-996/warehouse.jpg]]
 
 *A warehouse inside of Level 996.*
 

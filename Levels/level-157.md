@@ -8,7 +8,7 @@ rating: 65
 revision: 37
 updated: "07 Aug 2026 11:21"
 level_class: "Class 2"
-word_count: 4826
+word_count: 4823
 image: "media/mia-level-157/smallerfieldchess.png"
 aliases: ["Level 157 - \"The Chess Game\"", "level-157"]
 ---
@@ -38,7 +38,7 @@ Level 157
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Very High Entity Count .
+> - Very High Entity Count.
 
 ## Description:
 

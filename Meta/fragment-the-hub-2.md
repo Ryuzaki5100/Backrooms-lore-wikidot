@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 30
 updated: "02 Nov 2026 15:28"
-word_count: 905
+word_count: 902
 image: "media/fragment-the-hub-2/The-Temple.png"
 aliases: ["The Hub 2", "fragment:the-hub-2"]
 ---
@@ -22,8 +22,8 @@ aliases: ["The Hub 2", "fragment:the-hub-2"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Safe .
-> - Unsecure .
+> - Safe.
+> - Unsecure.
 ![[media/fragment-the-hub-2/The-Temple.png]]
 
 *Photo of The Tower.*

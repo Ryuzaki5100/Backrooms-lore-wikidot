@@ -8,7 +8,7 @@ rating: 73
 revision: 33
 updated: "02 Nov 2026 15:26"
 level_class: "Class 5"
-word_count: 2164
+word_count: 2161
 image: "media/level-60/Level148Preview.png"
 aliases: ["Level 60 - \"The Baywalk\"", "level-60"]
 ---
@@ -45,7 +45,7 @@ The spawning point[^1] was studied and determined by the M.E.G. with the help of
 
 ##### Segment 1 - Upper Area
 
-![[media/level-60/The%20Upper%20Area.jfif]]
+![[media/level-60/The%20Upper%20Area.jpg]]
 
 *The Upper Area.*
 
@@ -59,7 +59,7 @@ Because of the street lights, [[entity-3|Smilers]] are heavily concentrated in t
 
 ##### Segment 2 - Lower Area
 
-![[media/level-60/The%20Lower%20Area.jfif]]
+![[media/level-60/The%20Lower%20Area.jpg]]
 
 *The Lower Area.*
 

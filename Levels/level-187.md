@@ -8,7 +8,7 @@ rating: 36
 revision: 29
 updated: "27 Aug 2026 11:18"
 level_class: "Class 3"
-word_count: 1604
+word_count: 1601
 image: "media/pinsee/53C5886D-6DE6-4A13-8BCD-93E7C5D3FA85.jpeg"
 aliases: ["Level 187 - \"Nobody's Summer\"", "level-187"]
 ---

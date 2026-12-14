@@ -8,7 +8,7 @@ rating: 53
 revision: 32
 updated: "07 Oct 2026 18:17"
 level_class: "Class Other"
-word_count: 1618
+word_count: 1615
 image: "media/level-427/427original.jpg"
 aliases: ["Level 427 - \"Woodrooms\"", "level-427"]
 ---

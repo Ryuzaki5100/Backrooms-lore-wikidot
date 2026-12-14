@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "guide"]
 rating: 20
 revision: 15
 updated: "04 Sep 2026 17:56"
-word_count: 2142
+word_count: 2141
 image: "media/how-to-critique-ideas/cat-medium.jpg"
 aliases: ["How to Critique Ideas", "how-to-critique-ideas"]
 ---
@@ -162,7 +162,6 @@ These are only generic questions to help you get started with idea critique. Ple
 
 > [!quote] Excerpt
 > ![[media/how-to-critique-ideas/cat-medium.jpg|A fluffy, white cat lies on a bed while wearing a top hat.]]
->
 >
 > **Concept Title:** Entity 1 - Ms. Evil Cat
 >

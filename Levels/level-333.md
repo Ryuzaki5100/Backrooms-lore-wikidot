@@ -8,7 +8,7 @@ rating: 47
 revision: 26
 updated: "10 Oct 2026 04:27"
 level_class: "Class 1"
-word_count: 669
+word_count: 666
 image: "media/level-333/weirdroom.jpg"
 aliases: ["Level 333 - \"Roomception\"", "level-333"]
 ---

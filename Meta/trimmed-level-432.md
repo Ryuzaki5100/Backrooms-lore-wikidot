@@ -8,7 +8,7 @@ rating: 22
 revision: 45
 updated: "22 May 2026 14:32"
 level_class: "Class 4"
-word_count: 1000
+word_count: 997
 image: "media/trimmed-level-432/Level-14.jpg"
 aliases: ["(TRIMMED) Level 432 - \"The Looping Basement\"", "trimmed:level-432"]
 ---

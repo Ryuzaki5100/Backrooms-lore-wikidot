@@ -8,7 +8,7 @@ rating: 31
 revision: 15
 updated: "10 Oct 2026 04:37"
 level_class: "Class 2"
-word_count: 1372
+word_count: 1369
 image: "media/fragment-andromedeadwips-2/sub974picture.png"
 aliases: ["Level 974.1 - \"DreamSleep\"", "level-974-1"]
 ---
@@ -36,9 +36,9 @@ Lucid
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Minimal entities .
-> - Safe* .
-> - Secure* .
+> - Minimal entities.
+> - Safe*.
+> - Secure*.
 
 **Level 974.1** is a sub level of **Level 974** that can be accessed via a computer on the desk in the bedroom.
 

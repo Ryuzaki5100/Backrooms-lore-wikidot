@@ -8,7 +8,7 @@ rating: 110
 revision: 64
 updated: "07 Nov 2026 08:37"
 level_class: "Class 2"
-word_count: 7460
+word_count: 7457
 image: "media/level-11/11iconic.jpg"
 aliases: ["Level 11 - \"The City That Never Sleeps\"", "level-11"]
 ---
@@ -31,9 +31,9 @@ The description of Level 11 written by Arthur Mellon, former B.N.T.G. leader, on
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Safe .
-> - Unsecure .
-> - Low Entity Count .
+> - Safe.
+> - Unsecure.
+> - Low Entity Count.
 ![[media/level-11/11iconic.jpg|An empty, American looking high density street with trees skirting both sides of the road. The buildings are very basic in their construction.]]
 
 *Level 11 upon being found by the M.E.G., the 36th substantial group to 'discover' it in recent history.*

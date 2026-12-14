@@ -8,7 +8,7 @@ rating: 57
 revision: 49
 updated: "07 Aug 2026 06:42"
 level_class: "Class 1"
-word_count: 2905
+word_count: 2902
 image: "media/level-40/level-40-cc.jpg"
 aliases: ["Level 40 - \"Roller Rockin' Pizza!\"", "level-40"]
 ---

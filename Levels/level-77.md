@@ -8,7 +8,7 @@ rating: 46
 revision: 25
 updated: "24 Jun 2026 14:51"
 level_class: "Class 3"
-word_count: 1705
+word_count: 1702
 image: "media/level-77/image1-medium.jpg"
 aliases: ["Level 77 - \"Oh, Shenandoah\"", "level-77"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 77 - \"Oh, Shenandoah\"", "level-77"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 3**
 >
-> - Unsafe .
-> - Secure .
-> - Entity Infestation .
+> - Unsafe.
+> - Secure.
+> - Entity Infestation.
 ![[media/level-77/image1-medium.jpg]]
 
 *Level 77, central area.*

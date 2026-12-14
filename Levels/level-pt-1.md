@@ -8,7 +8,7 @@ rating: 13
 revision: 13
 updated: "08 Oct 2026 07:59"
 level_class: "Class 2"
-word_count: 1357
+word_count: 1354
 aliases: ["Level PT-1 - \"Concrete Jungle\"", "level-pt-1"]
 ---
 

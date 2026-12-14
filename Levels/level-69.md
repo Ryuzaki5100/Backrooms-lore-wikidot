@@ -8,7 +8,7 @@ rating: 117
 revision: 46
 updated: "24 May 2025 08:29"
 level_class: "Class ?"
-word_count: 1972
+word_count: 1969
 aliases: ["Level 69 - \"The Road Trip of Affliction\"", "level-69"]
 ---
 

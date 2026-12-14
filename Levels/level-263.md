@@ -8,7 +8,7 @@ rating: 52
 revision: 17
 updated: "01 Aug 2026 16:35"
 level_class: "Class 0"
-word_count: 2163
+word_count: 2159
 image: "media/level-263/buttons.png"
 aliases: ["Level 263 - \"Pretty Pink\"", "level-263"]
 ---
@@ -117,7 +117,6 @@ aliases: ["Level 263 - \"Pretty Pink\"", "level-263"]
       # *description*
 
       ![[media/level-263/myart.png|Ascii art of an office space with tall windows.]]
-
 
       *look. i even made an image for you.*
 
@@ -344,9 +343,9 @@ aliases: ["Level 263 - \"Pretty Pink\"", "level-263"]
                 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Secure .
-> - Singular Nonhostile Presence .
+> - Safe.
+> - Secure.
+> - Singular Nonhostile Presence.
                 ![[media/level-263/263_1.jpg|A photo of a tall pink room. The ceiling is pitch black, there are windows on the left and right side, as well as a doorway in the center that lead to static. A yellow umbrella sits in the corner.]]
 
                 *Level 263's entrance.*

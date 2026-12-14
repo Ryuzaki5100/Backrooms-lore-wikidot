@@ -8,7 +8,7 @@ rating: 34
 revision: 57
 updated: "05 Oct 2026 08:41"
 level_class: "Class 1"
-word_count: 2544
+word_count: 2541
 image: "media/_external/s2.loli.net/170624e98d-OMo5bxuEPyNjqS2.jpg"
 aliases: ["Level 415 - \"Forest Trail\"", "level-415"]
 ---

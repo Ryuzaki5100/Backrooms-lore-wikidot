@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "finite", "format-screw"
 rating: 25
 revision: 30
 updated: "02 Nov 2026 15:28"
-word_count: 256
+word_count: 255
 image: "media/level-81/rest.jpg"
 aliases: ["Level 81 - \"Afterhours Ending\"", "level-81"]
 ---
@@ -21,7 +21,6 @@ aliases: ["Level 81 - \"Afterhours Ending\"", "level-81"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-81)
 
 ![[media/level-81/rest.jpg]]
-
 
 Afterhours Ending
 

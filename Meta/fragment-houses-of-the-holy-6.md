@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 5
 updated: "02 Nov 2026 15:53"
-word_count: 1507
+word_count: 1360
 image: "media/houses-of-the-holy/spiral.jpg"
 aliases: ["Houses Of The Holy 6", "fragment:houses-of-the-holy-6"]
 ---
@@ -15,60 +15,9 @@ aliases: ["Houses Of The Holy 6", "fragment:houses-of-the-holy-6"]
 
 > [!abstract] Houses Of The Holy 6
 > **Type:** Meta
-> Updated 02 Nov 2026 · rev 5 · 7 min read
+> Updated 02 Nov 2026 · rev 5 · 6 min read
 > **Tags:** `fragment`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/fragment:houses-of-the-holy-6)
-
-<details>
-<summary>+ Theme Code</summary>
-
-```
-:root {
-    /*=== S-CSS-P ===*/
-    --theme-base: "black-highlighter";
-    --theme-id: "nuterminal";
-    --theme-name: "NuTerminal Theme";
-
-    /*=== Colors ===*/
-
-    --swatch-background: var(--black-monochrome);
-    --swatch-primary: var(--light-gray-monochrome);
-    --swatch-primary-darker: var(--dark-gray-monochrome);
-    --swatch-primary-darkest: var(--dark-gray-monochrome);
-    --swatch-border-color: var(--white-monochrome);
-
-    --swatch-text-dark: var(--black-monochrome);
-    --swatch-text-light: var(--white-monochrome);
-    --swatch-text-general: var(--swatch-text-light);
-    --swatch-important-text: var(--pale-accent);
-
-    --swatch-menubg-color: var(--dark-gray-monochrome);
-    --swatch-menubg-light-color: var(--light-gray-monochrome);
-    --swatch-menubg-medium-color: var(--gray-monochrome);
-    --swatch-menubg-medium-dark-color: var(--gray-monochrome);
-    --swatch-menubg-dark-color: var(--dark-gray-monochrome);
-    --swatch-menubg-black-color: var(--black-monochrome);
-    --swatch-menubg-hover-color: var(--gray-monochrome);
-
-    --swatch-menutxt-dark-color: var(--black-monochrome);
-    --swatch-menutxt-light-color: var(--white-monochrome);
-    --swatch-menutxt-general-color: var(--swatch-menutxt-light-color);
-    --sideblock-heading-text-color: var(--swatch-menutxt-general-color);
-
-    --swatch-secondary-color: var(--gray-monochrome);
-    --swatch-tertiary-color: var(--pale-gray-monochrome);
-    --swatch-alternate-color: var(--gray-monochrome);
-
-    --swatch-text-secondary-color: var(--white-monochrome);
-    --swatch-text-tertiary-color: var(--white-monochrome);
-}
-
-#page-content .licensebox .collapsible-block-link {
-  color: rgb(255, 255, 255);
-}
-```
-
-</details>
 
 As Spec hops the fence that separates Level 11 from the road to Level 9, he lets out sharp exhalation, collapsing on the sidewalk as if he'd forgotten to breathe for the past hour. His whole body is in overdrive from just having run an unknowable distance, and while he's not exactly out of shape (running for your life makes for good exercise after all), his chest still feels like its exploding. He's completely covered in sweat from his endeavor, and he probably looks half-dead.
 

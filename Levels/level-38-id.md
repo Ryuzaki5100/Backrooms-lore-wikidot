@@ -8,7 +8,7 @@ rating: 7
 revision: 7
 updated: "07 Oct 2026 18:14"
 level_class: "Class 0"
-word_count: 872
+word_count: 869
 image: "media/gambar/Kelas merah.jpg"
 aliases: ["Level 38-ID - \"Red School\"", "level-38-id"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 38-ID - \"Red School\"", "level-38-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Not for Living .
+> - Not for Living.
 ![[media/gambar/Kelas%20merah.jpg]]
 
 *One of the room on Level 38-ID*

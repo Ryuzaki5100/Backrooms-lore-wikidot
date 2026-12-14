@@ -8,7 +8,7 @@ rating: 60
 revision: 41
 updated: "26 Aug 2026 08:02"
 level_class: "Class 2"
-word_count: 953
+word_count: 950
 image: "media/level-78/level-78-view-from-porthole.png"
 aliases: ["Level 78 - \"Space Station\"", "level-78"]
 ---

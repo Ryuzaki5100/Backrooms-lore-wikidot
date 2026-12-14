@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "art", "bannercon2025"]
 rating: 27
 revision: 46
 updated: "11 Sep 2025 13:39"
-word_count: 35
+word_count: 34
 image: "media/art-reydaybanner/Tesseract.png"
 aliases: ["Tesseract Welcome Banner", "art:reydaybanner"]
 ---
@@ -21,7 +21,6 @@ aliases: ["Tesseract Welcome Banner", "art:reydaybanner"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/art:reydaybanner)
 
 ![[media/art-reydaybanner/Tesseract.png|An image of the site mascot, Tesseract, waving at the viewer. Next to them is text reading “Welcome to the Backrooms Wiki”, surrounded by several different logos of various Backrooms Groups and prevalent figures.]]
-
 
 This is my entry for [[bannercon2025|Bannercon2025]]! It features our mascot, [[art-tesseract|Tesseract]], along with numerous other aspects of our site!
 

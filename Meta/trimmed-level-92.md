@@ -8,7 +8,7 @@ rating: 26
 revision: 50
 updated: "07 Aug 2026 06:58"
 level_class: "Class 3"
-word_count: 2154
+word_count: 2151
 image: "media/trimmed-level-92/92-medium.jpg"
 aliases: ["(TRIMMED) Level 92 - \"Crimson Glow\"", "trimmed:level-92"]
 ---

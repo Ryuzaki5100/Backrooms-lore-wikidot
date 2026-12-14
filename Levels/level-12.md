@@ -8,7 +8,7 @@ rating: 125
 revision: 110
 updated: "09 Aug 2026 23:08"
 level_class: "Class 0"
-word_count: 1021
+word_count: 1018
 image: "media/level-12/level12-cc.gif"
 aliases: ["Level 12 - \"Matrix\"", "level-12"]
 ---

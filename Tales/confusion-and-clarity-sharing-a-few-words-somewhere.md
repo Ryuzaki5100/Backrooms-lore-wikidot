@@ -275,7 +275,7 @@ Wait, we can stop it! You are doing it again! I can remember -
 now. This conversation, this whole thing was different.
 We were going. But now we aren’t. You rewrote the story again.
 
-![[media/confusion-and-clarity-sharing-a-few-words-somewhere/Rewrite|Rewrite]]
+![[media/confusion-and-clarity-sharing-a-few-words-somewhere/Rewrite.png|Rewrite]]
 
 
 

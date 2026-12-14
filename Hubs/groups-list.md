@@ -6,7 +6,7 @@ type: "Hubs"
 wiki_tags: ["here", "_metatag", "group", "hub"]
 revision: 272
 updated: "18 Oct 2026 05:02"
-word_count: 2414
+word_count: 2413
 aliases: ["Groups", "groups-list"]
 ---
 
@@ -21,7 +21,7 @@ aliases: ["Groups", "groups-list"]
 > [!quote] Excerpt
 > ## **What is a Group?**
 >
-> FoldUnfold
+> Fold
 >
 > Table of Contents
 >

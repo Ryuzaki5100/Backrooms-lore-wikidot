@@ -8,7 +8,7 @@ rating: 7
 revision: 19
 updated: "13 Oct 2026 09:38"
 level_class: "Class 2"
-word_count: 563
+word_count: 560
 image: "media/poziom-pl-3/poziompl3.jpg"
 aliases: ["Level PL-3 - \"A Pitch Among Spruces\"", "poziom-pl-3"]
 ---

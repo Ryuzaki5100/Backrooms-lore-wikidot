@@ -196,7 +196,7 @@ Most significantly, some recent specimens of entity 9 appear to have begun the f
 
 Despite this, the newly evolved facial organs continue to suffer critical defects. The nostrils are usually partially fused together, causing severe respiratory problems. Though they are able to see, and rely on sight to navigate, the eyeballs of these specimens are small and primitive, resulting in myopia[^2] Their mouths lack any lips, and often remain wide open due to underdevelopment of the jaws.[^3] Their ears are also flattened, and produce excessive amounts of earwax which obstruct the inner auditory canal, such that their hearing is limited.
 
-![[media/entity-9/Evolved%20Faceling]]
+![[media/entity-9/Evolved%20Faceling.png]]
 
 *A sketch of the facial features of an evolved faceling.*
 

@@ -8,7 +8,7 @@ rating: 22
 revision: 21
 updated: "02 Nov 2026 15:34"
 level_class: "Class Habitable"
-word_count: 1052
+word_count: 1049
 image: "media/_external/images.pexels.com/a7f85ba2f6-pexels-photo-378271.jpeg"
 aliases: ["Level 303 - \"Dreamy Waves\"", "level-303"]
 ---

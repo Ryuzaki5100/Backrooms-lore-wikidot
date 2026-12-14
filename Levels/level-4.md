@@ -8,7 +8,7 @@ rating: 206
 revision: 110
 updated: "29 May 2025 16:27"
 level_class: "Class 1"
-word_count: 665
+word_count: 662
 image: "media/level-4/Level-4-new.jpg"
 aliases: ["Level 4 - \"Abandoned Office\"", "level-4"]
 ---

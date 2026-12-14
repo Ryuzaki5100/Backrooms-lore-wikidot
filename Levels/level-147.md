@@ -8,7 +8,7 @@ rating: 19
 revision: 13
 updated: "24 Jun 2026 15:38"
 level_class: "Class 2"
-word_count: 2458
+word_count: 2455
 image: "media/sandbox-kava4ok/20230301_171853.gif"
 aliases: ["Level 147 - \"Such a familiar route\"", "level-147"]
 ---

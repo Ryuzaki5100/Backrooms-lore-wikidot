@@ -8,7 +8,7 @@ rating: 39
 revision: 20
 updated: "08 Oct 2026 07:39"
 level_class: "Class ?"
-word_count: 360
+word_count: 357
 image: "media/captaiin-part-4-diamond-is-unbreakable/eighty fort.png"
 aliases: ["Level 841 - \"Pre-metamorphosis.\"", "level-841"]
 ---

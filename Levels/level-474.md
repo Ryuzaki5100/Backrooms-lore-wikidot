@@ -8,7 +8,7 @@ rating: 47
 revision: 34
 updated: "02 Nov 2026 15:26"
 level_class: "Class ?"
-word_count: 1441
+word_count: 1438
 image: "media/zaskou-cave/Level_474_Image_1.jpg"
 aliases: ["Level 474 - \"National Park #474\"", "level-474"]
 ---
@@ -35,9 +35,9 @@ aliases: ["Level 474 - \"National Park #474\"", "level-474"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1?**
 >
-> - Safe? .
-> - Unsecure .
-> - Devoid of entities? .
+> - Safe?.
+> - Unsecure.
+> - Devoid of entities?.
 ![[media/zaskou-cave/Level_474_Image_1.jpg]]
 
 *A picture of the cave entrance, taken in late 2014.*

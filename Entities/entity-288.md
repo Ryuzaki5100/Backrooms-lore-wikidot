@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "animalistic", "comedy",
 rating: 18
 revision: 17
 updated: "02 Nov 2026 15:37"
-word_count: 1374
+word_count: 1373
 image: "media/pnn-wepm/Two Little Ducks.png"
 aliases: ["Entity 288 - \"An Operative's Encounter With Two Stupid Ducks\"", "entity-288"]
 ---

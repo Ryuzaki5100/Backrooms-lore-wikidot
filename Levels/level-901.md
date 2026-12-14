@@ -8,7 +8,7 @@ rating: 29
 revision: 25
 updated: "08 Oct 2026 08:50"
 level_class: "Class 2"
-word_count: 1334
+word_count: 1331
 image: "media/level-901/level901-medium.jpg"
 aliases: ["Level 901 - \"The Industrial Powerhouse\"", "level-901"]
 ---

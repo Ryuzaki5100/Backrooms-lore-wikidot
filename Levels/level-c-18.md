@@ -8,7 +8,7 @@ rating: 13
 revision: 23
 updated: "08 Oct 2026 07:56"
 level_class: "Class 0"
-word_count: 496
+word_count: 493
 image: "media/level-c-18/corridor.jpg"
 aliases: ["Level C-18 - \"Wine Cellar\"", "level-c-18"]
 ---

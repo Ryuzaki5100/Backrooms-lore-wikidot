@@ -8,8 +8,8 @@ rating: 32
 revision: 13
 updated: "08 Dec 2026 19:47"
 level_class: "Class ?"
-word_count: 815
-image: "media/fileholder-2/fsharpasharpinfinity.webp"
+word_count: 804
+image: "media/level-11-5/fsharpasharpinfinity.webp"
 aliases: ["Level 11.5 - \"The Buildings? They're Sleeping Now\"", "level-11-5"]
 ---
 
@@ -23,12 +23,7 @@ aliases: ["Level 11.5 - \"The Buildings? They're Sleeping Now\"", "level-11-5"]
 
 > *Do they ever look out of their window and, even for a moment, wish they were somewhere else?*
 
-![[media/fileholder-2/fsharpasharpinfinity.webp]]
-
-*Even to the Edge of Doom.*
-
 ![[media/level-11-5/fsharpasharpinfinity.webp|Motion blurred black-and-white photograph of a cityscape from afar.]]
-
 
 exotichive
 
@@ -61,7 +56,6 @@ What're they all doing?
 Living. Isn't that enough?
 
 ![[media/level-11-5/cdversion.webp|Motion blurred black-and-white photograph of the road leading to the city, two unreadable destination signs hang overhead.]]
-
 
 Did you hear that?!
 
@@ -96,7 +90,6 @@ I suppose?
 They aren't going to move.
 
 ![[media/level-11-5/sproutandseed.webp|Motion blurred black-and-white photograph of the road, filled with shapes and streaks of light.]]
-
 
 Is it something we lost?
 
@@ -153,7 +146,6 @@ Even here?
 Even here.
 
 ![[media/level-11-5/drooling.webp|Motion blurred black-and-white photograph of the road, flooded with light.]]
-
 
 You don't have to go anywhere tonight.
 
@@ -242,7 +234,6 @@ Then why aren't you answering my question?
 Because I don't know if you'll be here tomorrow.
 
 ![[media/level-11-5/thankyouforreading.webp|Motion blurred black-and-white photograph of an indiscernible interior.]]
-
 
 « [[level-11|Level 11]] | Level 11.5 | [[level-12|Level 12]] »
 

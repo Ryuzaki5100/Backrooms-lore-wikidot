@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "entity", "featured", "horror", "mec
 rating: 30
 revision: 16
 updated: "27 Nov 2026 08:58"
-word_count: 627
+word_count: 615
 image: "media/entity-100/monheim.webp"
 aliases: ["Entity 100 - \"She Was a Bulldozer, She Was Alone in an Empty Field\"", "entity-100"]
 ---
@@ -21,19 +21,6 @@ aliases: ["Entity 100 - \"She Was a Bulldozer, She Was Alone in an Empty Field\"
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/entity-100)
 
 > *And my soul cleaves to the dust, I heard with sighs so deep.*
-
-<details>
-<summary>Details</summary>
-
----
-
-
----
-
-
-[F.A.Q.](https://scp-wiki.wikidot.com/component:info-ayers)
-
-</details>
 
 <details>
 <summary>Details</summary>

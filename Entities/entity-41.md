@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "_title", "_trim", "comedy", "entity", "humanoid", "i
 rating: 23
 revision: 19
 updated: "01 Jun 2025 11:45"
-word_count: 446
+word_count: 445
 aliases: ["Entity 41 - \"The Artist\"", "entity-41"]
 ---
 
@@ -30,7 +30,7 @@ aliases: ["Entity 41 - \"The Artist\"", "entity-41"]
 
 </details>
 
-FoldUnfold
+Fold
 
 Table of Contents
 

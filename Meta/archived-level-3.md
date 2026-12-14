@@ -8,7 +8,7 @@ rating: 225
 revision: 107
 updated: "30 Jun 2026 09:35"
 level_class: "Class 4"
-word_count: 2071
+word_count: 2068
 image: "media/archived-level-3/Level3-medium.jpg"
 aliases: ["(ARCHIVED) Level 3 - \"Electrical Station\"", "archived:level-3"]
 ---

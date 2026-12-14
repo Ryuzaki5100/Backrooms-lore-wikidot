@@ -8,7 +8,7 @@ rating: 39
 revision: 12
 updated: "10 Oct 2026 04:39"
 level_class: "Class 0"
-word_count: 2404
+word_count: 2401
 image: "media/level-55/First_Image-medium.jpg"
 aliases: ["Level 55 - \"Pit Stop\"", "level-55"]
 ---

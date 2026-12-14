@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "hub", "slcon2024", "staff"]
 rating: 38
 revision: 18
 updated: "02 Nov 2026 15:36"
-word_count: 1044
+word_count: 1043
 aliases: ["Sub-Layer Writing Contest 2024", "slcon2024"]
 ---
 
@@ -34,7 +34,7 @@ v
 
 ##### Third Place: [[the-open-mouth|The Open Mouth]] by [Sky3](https://www.wikidot.com/user:info/sky3)
 
-FoldUnfold
+Fold
 
 Table of Contents
 

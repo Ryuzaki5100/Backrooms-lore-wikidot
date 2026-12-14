@@ -8,7 +8,7 @@ rating: 37
 revision: 14
 updated: "25 Oct 2025 23:09"
 level_class: "Class Habitable"
-word_count: 695
+word_count: 692
 image: "media/noctilucian/Opryland Hotel, Nashville, Tennessee.jpg"
 aliases: ["(TRIMMED) The Atrium", "trimmed:the-atrium"]
 ---
@@ -35,7 +35,7 @@ aliases: ["(TRIMMED) The Atrium", "trimmed:the-atrium"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Secluded .
+> - Secluded.
 ![[media/noctilucian/Opryland%20Hotel,%20Nashville,%20Tennessee.jpg]]
 
 *The Atrium hosts numerous substructures within its central greenspace.*

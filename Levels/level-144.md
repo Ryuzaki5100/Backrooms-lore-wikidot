@@ -8,7 +8,7 @@ rating: 52
 revision: 26
 updated: "01 Jun 2025 11:43"
 level_class: "Class 5"
-word_count: 1504
+word_count: 1501
 image: "media/drchandra-s-backrooms-sandbox/Gothic Ruins.jpg"
 aliases: ["Level 144 - \"The Giant's Causeway\"", "level-144"]
 ---
@@ -113,7 +113,7 @@ Cite this page as:
 > **Name:** EffulgentineArt
 > **Author:** [DrChandra](https://www.wikidot.com/user:info/drchandra)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-144/EffulgentineArt](media/level-144/EffulgentineArt)
+> **Source Link:** [[media/level-144/EffulgentineArt.jpg|https://backrooms-wiki.wdfiles.com/local--files/level-144/EffulgentineArt]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

@@ -8,7 +8,7 @@ rating: 12
 revision: 15
 updated: "07 Nov 2026 19:01"
 level_class: "Class 0"
-word_count: 1646
+word_count: 1643
 image: "media/level-801/702.0.png"
 aliases: ["Level 801 - \"A memory you've had before\"", "level-801"]
 ---

@@ -8,7 +8,7 @@ rating: 13
 revision: 35
 updated: "03 Nov 2025 09:22"
 level_class: "Class 1"
-word_count: 1234
+word_count: 1231
 image: "media/trimmed-level-372/soporous.jpg"
 aliases: ["(TRIMMED) Level 372 - \"Soporous\"", "trimmed:level-372"]
 ---

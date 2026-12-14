@@ -8,7 +8,7 @@ rating: 66
 revision: 20
 updated: "20 Nov 2026 23:38"
 level_class: "Class 4"
-word_count: 15162
+word_count: 15159
 image: "media/storage-unit-4/Level3FirstPhoto.jpg"
 aliases: ["Level 3 - \"Electrical Station\"", "level-3"]
 ---

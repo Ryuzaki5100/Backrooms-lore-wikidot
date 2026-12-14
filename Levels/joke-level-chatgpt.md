@@ -8,7 +8,7 @@ rating: 49
 revision: 44
 updated: "21 Aug 2026 00:55"
 level_class: "Class Other"
-word_count: 886
+word_count: 871
 image: "media/_external/commons.wikimedia.org/5ec1904206-File-Seated_skeleton_Matterhorn_&_Reed_7_North_Main_Street_downtown_Wilmington_VT_April_2026_03.jpg"
 aliases: ["Joke Level ChatGPT", "joke-level-chatgpt"]
 ---
@@ -31,9 +31,9 @@ Sure, here's a **definitely absolutely not edgy** version—though still extreme
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Extreme Deadzone**
 >
-> - Toxic and Mental Hazard .
-> - Completely Strictly Uninhabitable .
-> - Googolplex Entities per meter .
+> - Toxic and Mental Hazard.
+> - Completely Strictly Uninhabitable.
+> - Googolplex Entities per meter.
 
 </details>
 <details>
@@ -49,9 +49,9 @@ Sure, here's a **definitely absolutely not edgy** version—though still extreme
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Death**
 >
-> - Corrosive and Toxic .
-> - You better run away .
-> - They are coming for you .
+> - Corrosive and Toxic.
+> - You better run away.
+> - They are coming for you.
 
 </details>
 <details>
@@ -60,9 +60,9 @@ Sure, here's a **definitely absolutely not edgy** version—though still extreme
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Deadestzone**
 >
-> - Eternal Torture .
-> - Kills you instantly .
-> - Entities will skin you alive .
+> - Eternal Torture.
+> - Kills you instantly.
+> - Entities will skin you alive.
 
 </details>
 <details>
@@ -71,9 +71,9 @@ Sure, here's a **definitely absolutely not edgy** version—though still extreme
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: NUKE**
 >
-> - Radioactive Edginess .
-> - 1000000 Siverts .
-> - Vaporizes you in 0.0001 nanoseconds .
+> - Radioactive Edginess.
+> - 1000000 Siverts.
+> - Vaporizes you in 0.0001 nanoseconds.
 
 </details>
 <details>
@@ -82,9 +82,9 @@ Sure, here's a **definitely absolutely not edgy** version—though still extreme
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Mental Hazard**
 >
-> - Lethal Brain Damage .
-> - Psycological manipulation .
-> - Brain Explosion .
+> - Lethal Brain Damage.
+> - Psycological manipulation.
+> - Brain Explosion.
 
 </details>
 <details>

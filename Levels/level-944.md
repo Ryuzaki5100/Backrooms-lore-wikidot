@@ -8,7 +8,7 @@ rating: 44
 revision: 30
 updated: "08 Oct 2026 07:52"
 level_class: "Class ?"
-word_count: 1478
+word_count: 1475
 aliases: ["Level 944 - \"Belly of the Beast\"", "level-944"]
 ---
 

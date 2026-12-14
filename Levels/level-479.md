@@ -8,7 +8,7 @@ rating: 38
 revision: 17
 updated: "20 Sep 2026 11:09"
 level_class: "Class 5"
-word_count: 913
+word_count: 910
 image: "media/level-479/7107.png"
 aliases: ["Level 479 - \"ME AFTER THE LOBOTOMY 😂😂❗❗😂❗❗❗\"", "level-479"]
 ---

@@ -8,7 +8,7 @@ rating: 41
 revision: 39
 updated: "02 Nov 2026 15:24"
 level_class: "Class 2"
-word_count: 1524
+word_count: 1521
 image: "media/level-712/Field.png"
 aliases: ["Level 712 - \"The Weald of Parrots\"", "level-712"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 712 - \"The Weald of Parrots\"", "level-712"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Unsafe .
-> - Secure .
-> - Existence of Jerry-like Entities .
+> - Unsafe.
+> - Secure.
+> - Existence of Jerry-like Entities.
 
 ## Description
 

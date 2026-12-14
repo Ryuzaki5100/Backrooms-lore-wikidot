@@ -8,7 +8,7 @@ rating: 52
 revision: 30
 updated: "22 May 2026 14:25"
 level_class: "Class 2"
-word_count: 1140
+word_count: 1137
 aliases: ["(TRIMMED) Level 189 - \"The Bathrooms\"", "trimmed:level-189"]
 ---
 

@@ -8,7 +8,7 @@ rating: 80
 revision: 34
 updated: "26 Jun 2026 16:46"
 level_class: "Class Deadzone"
-word_count: 1275
+word_count: 1272
 image: "media/level-826/sea-of-bones.jpg"
 aliases: ["Level 826 - \"Sea of Bones\"", "level-826"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 826 - \"Sea of Bones\"", "level-826"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Unreliable Exits .
+> - Unreliable Exits.
 ![[media/level-826/sea-of-bones.jpg]]
 
 *The sea of bones.*

@@ -8,7 +8,7 @@ rating: 17
 revision: 8
 updated: "05 Dec 2026 01:30"
 level_class: "Class Other"
-word_count: 35435
+word_count: 35432
 image: "media/level-731/map-medium.jpg"
 aliases: ["Level 731 - \"Obstructed Egress//Chamber Plant Logs\"", "level-731"]
 ---
@@ -26,9 +26,9 @@ aliases: ["Level 731 - \"Obstructed Egress//Chamber Plant Logs\"", "level-731"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Decommissioned**
 >
-> - Destroyed .
-> - Devoid of matter .
-> - Uncertain information .
+> - Destroyed.
+> - Devoid of matter.
+> - Uncertain information.
 
 #### Description:
 

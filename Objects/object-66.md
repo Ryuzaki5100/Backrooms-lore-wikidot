@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "action", "b.n.t.g.", "format-screw"
 rating: 46
 revision: 27
 updated: "16 Jul 2026 15:42"
-word_count: 4518
+word_count: 4513
 image: "media/object-66/tooth.jpeg-medium.jpg"
 aliases: ["Object 66 - \"Leviathan's Tooth\"", "object-66"]
 ---
@@ -51,7 +51,6 @@ In that time, I've seen so much grotesque shit no human should ever have to witn
 For the past 834 days, Leviathan's Tooth has destroyed more lives than it has saved. And yet, people will still do *anything* and give up *everything* to get access to it. Every single time. It's ironic.
 
 ![[media/object-66/tooth.jpeg-medium.jpg|An old tablet, representing the Leviathan's Tooth.]]
-
 
 *Leviathan's Tooth. The B.N.T.G.'s Prized Asset.*
 
@@ -114,7 +113,6 @@ He turns back towards the Tooth.
 And he etches the two names in.
 
 ![[media/object-66/hope.jpeg-medium.jpg|A bright flash of light.]]
-
 
 *Leviathan smiles, its conditions met.*
 
@@ -223,7 +221,6 @@ Before I get any time to respond, he throws the Firesalt.
 
 ![[media/object-66/fire.jpeg-medium.jpg|Flames.]]
 
-
 *Shades of Red and Yellow, Burning Bright.*
 
 The resulting explosion knocks me onto the ground. I let out a cry of pain, but everything's being drowned out. Jason's screaming in pain as his flesh melts. The alarms are blaring as loud as they have ever been. My ears are ringing.
@@ -261,7 +258,6 @@ I try to crawl backward, but it's no use.
 ## EPILOGUE
 
 ![[media/object-66/hospital.jpeg-medium.jpg|Blurry Hospital Room.]]
-
 
 God, I feel terrible.
 
@@ -316,7 +312,6 @@ And I cried. For the first time in years, I cried.
 Leviathan had consumed another soul. The Tooth had claimed its final victim.
 
 ![[media/object-66/leviathan.jpeg-medium.jpg|The frontispiece of Thomas Hobbes' Leviathan.]]
-
 
 *Leviathan. To It, we submit.*
 

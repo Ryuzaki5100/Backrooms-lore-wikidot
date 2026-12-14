@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "exterior", "infinite", "island", "l
 rating: 36
 revision: 32
 updated: "08 Oct 2026 09:06"
-word_count: 1482
+word_count: 1479
 image: "media/level-406/theisland.png"
 aliases: ["Level 406 - \"Where the One-Eyed Woman is Queen\"", "level-406"]
 ---
@@ -291,9 +291,9 @@ Maybe it was.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: unknown**
 >
-> - Safe .
-> - Unsecure .
-> - Waiting .
+> - Safe.
+> - Unsecure.
+> - Waiting.
 
 ## **Description:**
 

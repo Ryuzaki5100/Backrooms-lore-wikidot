@@ -110,7 +110,7 @@ So if you find this place on your travels, leave a mark. Add your voice to the c
 
 > I don't know who you are; you'll never know who I am, but I will tell you one thing. No matter what happens to you, you must keep fighting. You must never let the pain take over. One day, it will get better, slowly or quickly; the time does not matter. Keep living and building your path with your bare hands, even if you may no longer be the same as you were.
 >
-> ![[media/tournesol/Rose|Rose]]
+> ![[media/tournesol/Rose.png|Rose]]
 
 > Priceless. The eternal longing, ringing, growling. Calmly caressing the dawn break scorching. Kisses from the soft leaves of spring, lost in the embraces of snow and sand. Sighing, smiling, growing into a great big whale. Lying on soft seagrass, sputtering crowns of small fish and great birds. Hugs of the infernal comfort in the cities of tranquil winds where crawling is affectionate. The sparkling space between the darkness of a great resting place under a tiny tree. Crying happiness in the halls of adorable, divine animals. Encapsulating the isolated feelings to wander into every crack and corner into each living room of every living thing. Special emotions reserved for a tired thing. This is true love.
 

@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "level", "settlement", "shifting", "
 rating: 34
 revision: 31
 updated: "02 Nov 2026 15:27"
-word_count: 3808
+word_count: 3805
 image: "media/test-amberlon/cafeteria.jpg"
 aliases: ["Level 221 - \"Dreamscape\"", "level-221"]
 ---
@@ -33,9 +33,9 @@ aliases: ["Level 221 - \"Dreamscape\"", "level-221"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Deceptive**
 >
-> - Varying Safety .
-> - Reality-Warping Geometry .
-> - Unpredictable Entities .
+> - Varying Safety.
+> - Reality-Warping Geometry.
+> - Unpredictable Entities.
 
 **Level 221, or the Dreamscape Genesis,** is the 222nd level of the Backrooms. Genesis is the largest part of the wider Dreamscape, (which consists of Level 221 as well as its sub-sections, which bear the collective designation 221.∞). This is also sometimes referred to as “the hub”, or “the surface”. It is the largest and safest portion of the Dreamscape, and acts as the origin of all subsequent sub-sections.
 

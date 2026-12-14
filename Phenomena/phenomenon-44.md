@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "anamnêsis", "ariane-circle", "jean
 rating: 24
 revision: 15
 updated: "02 Aug 2026 07:12"
-word_count: 1035
+word_count: 1034
 image: "media/phenomenon-44/shc-medium.jpg"
 aliases: ["Phenomenon 44 - \"Spontaneous Human Combustion\"", "phenomenon-44"]
 ---
@@ -28,7 +28,6 @@ Case#4-011
 Documented & Archived by Jean Meier**
 
 ![[media/phenomenon-44/shc-medium.jpg]]
-
 
 Time is nonlinear in the Backrooms, I've found. It likes to fold in on itself; sometimes into spirals, more often into unearthly shapes. Sometimes it is still. And, sometimes, it devours itself like a greedy snake. Here, on the cold porcelain floor where the ashy remains of one Monsieur Paul Benoit lay, it is three forty-eight on a Wednesday afternoon.
 

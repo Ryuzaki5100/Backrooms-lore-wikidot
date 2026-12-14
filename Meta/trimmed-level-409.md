@@ -8,7 +8,7 @@ rating: 38
 revision: 32
 updated: "17 Nov 2025 07:15"
 level_class: "Class 1"
-word_count: 1212
+word_count: 1209
 aliases: ["(TRIMMED) Level 409 - \"The Paper-Rooms\"", "trimmed:level-409"]
 ---
 
@@ -16,7 +16,7 @@ aliases: ["(TRIMMED) Level 409 - \"The Paper-Rooms\"", "trimmed:level-409"]
 
 > [!abstract] (TRIMMED) Level 409 - "The Paper-Rooms"
 > **Type:** Meta · **Class 1** · **Rating:** +38
-> Updated 17 Nov 2025 · rev 32 · 6 min read
+> Updated 17 Nov 2025 · rev 32 · 5 min read
 > **Tags:** `interior` · `level` · `nostalgia` · `trimmed` · `wonder`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/trimmed:level-409)
 

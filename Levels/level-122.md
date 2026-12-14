@@ -8,7 +8,7 @@ rating: 32
 revision: 26
 updated: "16 Jul 2026 13:51"
 level_class: "Class 1"
-word_count: 3950
+word_count: 3943
 image: "media/level-122/122-Candy.jpg"
 aliases: ["Level 122 - \"The Janitor’s Lit Up Mall\"", "level-122"]
 ---
@@ -59,7 +59,6 @@ Neon lights… Colorful stores, and of course, that absolutely gorgeous water fe
 
 ![[media/level-122/122-main.jpg|A modern mall viewed from near two waterfalls cascading into a pool of water with palm trees. There are multiple walkways visible on different floors, illuminated by green neon light. The stores in the background are mainly bathed in pink lights.]]
 
-
 Akari could hardly believe her own eyes. Level 122, she finally made it! She could be the first [[the-completionists|completionist]] to successfully complete [[entity-106|tgochi.exe’s]] 'Shoplifter' achievement.
 
 3 almost 4 months of random noclipping in as many different [[level-852|retail stores and malls]] as she could think of. But her frustration, relief, whatever this feeling was, didn't matter. The goal was clear: find the Janitor and steal something from him. Unfortunately, the achievement hint didn't really explain where to find the Janitor. So she walked into the nearest store, hoping to get some help.
@@ -68,13 +67,11 @@ The nearest store just so happened to be selling game consoles. But what appeare
 
 ![[media/level-122/122-Consoles.jpg|Rows of consoles lined up on the wall, placed inside green cubbies. At the top of the wall, there are years next to a line separating the cubbies.]]
 
-
 As strange as this store was, Akari couldn't let herself be distracted by some silly sidequest. The 'Shoplifter' achievement required her to steal a personal item from the janitor. Not “*a*” janitor but “*the*” janitor? Why would a massive mall only need one janitor? She tried to find the level's entry on the [[normal-levels-i|GPD]], but the only entry available was extremely bare-bones. Akari sighs, realizing that she'll actually have to talk to the employees.
 
 Looking around, she actually couldn't see many people inside the electronics store, just a few customers who were minding there business. There was no choice but to start walking around. What she didn’t realize was that the store was significantly larger than it appeared on the outside. And its confusing, near maze-like layout didn't help either.
 
 ![[media/level-122/122-Flowering-medium.jpg|A close-up of some of the consoles. Various flowers appear to be growing inside the cubbies.]]
-
 
 Eventually, Akari found someone who appeared to be an employee, standing next to a display of various 90s electronic devices. Strangely, it appeared as if flowers were growing inside the displays, some even growing directly from the technology itself.
 
@@ -109,7 +106,6 @@ But when she looked around, she couldn't see anything that even looked like an o
 That's when Akari finally noticed something strange.
 
 ![[media/level-122/122-Greenlight.jpg|A close-up image or a green neon lighting strip.]]
-
 
 It was **pulsing.**
 
@@ -289,7 +285,6 @@ It looked dangerous and off limits, which is all she needed to know. But when sh
 
 ![[media/level-122/122-Heart.jpg|A dark room with many neon tubes and pipes of different colors covering the walls and ceiling.]]
 
-
 At first, Akari wasn't really sure what she was looking at. The contrast between the bright neon lights and the dark room made it hard for her eyes to adjust.
 
 The room was much larger than she had expected, with multiple winding halls wrapping in on themselves. As she was wandering around the room, she began to hear what sounded like someone crying. By continuing to follow the neon lining, she eventually found the source of the sound. A person was sitting with their head down on a counter. And in front of them lay some kind of large machine with a massive screen. All of the neon tubes fed into one side of the machine and appeared to be pumped out of the other side like a giant mechanical heart.
@@ -353,7 +348,6 @@ None of the information was redacted or even just password-protected, making it 
 
 ![[media/level-122/122-Top.jpg|A photo of a mall ceiling. Purple neon tubes decorate the ceiling]]
 
-
 The 4th floor had a totally different atmosphere from the others below it. Instead of stark white walls and bright lights, this floor was dimmer, with the only lighting coming from the purple neon lights hanging above. The entire place felt more private, exclusive, and, to a certain extent, luxurious.
 
 The Teaching Studio was just off to the side with large glass doors and a rose gold ornate trimming. As Cas entered, they were expecting to see the Janitor, but instead, the room was relatively empty.
@@ -407,7 +401,6 @@ They rushed out of the room so quickly that Zoe didn't even remember to take the
 But it's ok because she could come back later and get it.
 
 ![[media/level-122/122-Drawing.jpg|A crayon drawing made by a child. The smaller individual is giving the larger one a bouquet of flowers. The text “Happy Birthday Dad!” is written across the drawing with a smiley face.]]
-
 
 The Janitor explained everything to me. He explained how the outsider broke in. How they overpowered and incapacitated him. How hard he tried to fight for her safety. How this criminal kidnapped my daughter. In more detail than I could stomach.
 

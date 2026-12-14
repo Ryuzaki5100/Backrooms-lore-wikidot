@@ -8,7 +8,7 @@ rating: 14
 revision: 26
 updated: "01 Dec 2026 23:16"
 level_class: "Class 2"
-word_count: 6068
+word_count: 6065
 image: "media/level-176/Canaan.jpg"
 aliases: ["Level 176 - \"Canaan's Canyons\"", "level-176"]
 ---

@@ -6,7 +6,7 @@ type: "Tales"
 wiki_tags: ["_licensebox", "guide"]
 revision: 28
 updated: "19 May 2026 20:55"
-word_count: 1740
+word_count: 1739
 image: "media/almarduk/coldpostmsg.PNG"
 aliases: ["Deletions Policy", "deletions-policy"]
 ---
@@ -36,7 +36,7 @@ If you feel your article has been deleted unfairly, be it that you have correctl
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  AUTHOR REQUEST  COLDPOSTING  DELETION THRESHOLD  MESSAGING AND LOGGING |
+| Fold  Table of Contents  AUTHOR REQUEST  COLDPOSTING  DELETION THRESHOLD  MESSAGING AND LOGGING |
 
 ## AUTHOR REQUEST
 

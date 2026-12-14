@@ -8,7 +8,7 @@ rating: 8
 revision: 9
 updated: "07 Oct 2026 14:13"
 level_class: "Class 0"
-word_count: 588
+word_count: 585
 image: "media/_external/i.imgur.com/967197a31a-4877UrP.jpg"
 aliases: ["Level 16-ID - \"Silent Ascent\"", "level-16-id"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 16-ID - \"Silent Ascent\"", "level-16-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Not Fit for Living .
+> - Not Fit for Living.
 
 ## **Description**
 

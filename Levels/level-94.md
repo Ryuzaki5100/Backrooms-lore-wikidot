@@ -8,7 +8,7 @@ rating: 86
 revision: 77
 updated: "07 Aug 2026 06:39"
 level_class: "Class 3"
-word_count: 860
+word_count: 857
 image: "media/level-94/94 CC 1.jpg"
 aliases: ["Level 94 - \"Motion\"", "level-94"]
 ---

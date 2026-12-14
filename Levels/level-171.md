@@ -8,7 +8,7 @@ rating: 25
 revision: 27
 updated: "25 May 2026 09:15"
 level_class: "Class 5"
-word_count: 1404
+word_count: 1401
 image: "media/_external/live.staticflickr.com/99f65bb2e9-49680513421_6d203b0082_b.jpg"
 aliases: ["Level 171 - \"A Grand Illusion\"", "level-171"]
 ---

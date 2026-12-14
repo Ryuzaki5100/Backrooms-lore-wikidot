@@ -8,7 +8,7 @@ rating: 77
 revision: 25
 updated: "26 Jun 2025 17:30"
 level_class: "Class 0"
-word_count: 998
+word_count: 995
 image: "media/level-136/GODDAMNEDDOOR-medium.jpg"
 aliases: ["Level 136 - \"Skeletons in the Closet\"", "level-136"]
 ---

@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "i.m.b.h.", "object", "the-lost", "t
 rating: 19
 revision: 29
 updated: "02 May 2026 22:24"
-word_count: 2428
+word_count: 2426
 image: "media/object-52/orb-medium.jpg"
 aliases: ["Object 52 - \"Herald of Y'an'Kụ\"", "object-52"]
 ---
@@ -49,8 +49,6 @@ UsefulnessDuration
 [[level-216|Level 216]]
 
 LocationIntensity
-
-
 
 ![[media/object-52/orb-medium.jpg|Truncated octahedron is suspended in the air in the middle of a room that is a spacious and well lit, museum style room.]]
 

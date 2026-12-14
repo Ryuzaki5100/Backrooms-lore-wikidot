@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://backrooms-wiki.wikidot.com/</loc></url>
+<url><loc>https://backrooms-wiki.wikidot.com/my-mom</loc><lastmod>2026-08-13T18:12:13+00:00</lastmod></url>
+<url><loc>https://backrooms-wiki.wikidot.com/viv-workbench</loc><lastmod>2026-12-13T20:50:23+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/level-51</loc><lastmod>2026-08-30T14:51:55+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/entity-7</loc><lastmod>2026-11-30T14:38:38+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/level-304</loc><lastmod>2026-11-19T21:56:00+00:00</lastmod></url>
@@ -247,7 +249,6 @@
 <url><loc>https://backrooms-wiki.wikidot.com/entity-136</loc><lastmod>2026-11-23T19:13:20+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/theme:los-panaderos</loc><lastmod>2023-10-23T04:39:06+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/phenomenon-25</loc><lastmod>2026-11-23T07:27:39+00:00</lastmod></url>
-<url><loc>https://backrooms-wiki.wikidot.com/viv-workbench</loc><lastmod>2026-11-23T06:31:44+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/vivamusludio</loc><lastmod>2026-11-23T04:52:11+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/greenlight-policy</loc><lastmod>2026-11-22T23:32:16+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/art:thebearcrowavebanner</loc><lastmod>2025-04-07T02:35:41+00:00</lastmod></url>
@@ -1555,7 +1556,6 @@
 <url><loc>https://backrooms-wiki.wikidot.com/case-closed</loc><lastmod>2026-09-03T11:28:02+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/true-freedom</loc><lastmod>2026-09-03T11:17:07+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/when-dew-turns-to-honey</loc><lastmod>2026-08-13T18:14:26+00:00</lastmod></url>
-<url><loc>https://backrooms-wiki.wikidot.com/my-mom</loc><lastmod>2026-08-13T18:12:13+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/object-100</loc><lastmod>2026-02-06T14:18:30+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/level-939</loc><lastmod>2026-08-11T10:03:09+00:00</lastmod></url>
 <url><loc>https://backrooms-wiki.wikidot.com/level-12</loc><lastmod>2026-08-09T23:08:42+00:00</lastmod></url>
@@ -3319,6 +3319,7 @@
 <url><loc>https://backrooms-wiki.wikidot.com/forum/c-7694972/community-projects</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/c-6898683/staff-announcements</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/c-6898688/help:research-and-resources</loc></url>
+<url><loc>https://backrooms-wiki.wikidot.com/forum/t-14885424/article-with-totally-great-ambience</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-18398448/entity-136-the-one-with-no-mouth</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-18550506/giftbash:the-secret-santa-mini-event</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-18557632/entity-166-1</loc></url>
@@ -4268,7 +4269,6 @@
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-17598518/what-s-behind</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-16943576/object-50-voidstone</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-17598865/only-fate</loc></url>
-<url><loc>https://backrooms-wiki.wikidot.com/forum/t-14885424/article-with-totally-great-ambience</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-14621688/unnumbered-level-the-future</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-14612094/trimmed-level-130-tainted-pools</loc></url>
 <url><loc>https://backrooms-wiki.wikidot.com/forum/t-14297037/level-6-3-vantablack</loc></url>

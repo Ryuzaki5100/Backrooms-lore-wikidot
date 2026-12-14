@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 11
 updated: "02 Nov 2026 21:13"
-word_count: 2145
+word_count: 2142
 image: "media/cutthebirch/database.jpg"
 aliases: ["Fragment Level 14 0", "fragment:deleted-level-14-0"]
 ---

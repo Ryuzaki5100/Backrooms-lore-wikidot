@@ -8,7 +8,7 @@ rating: 64
 revision: 30
 updated: "08 Oct 2026 09:23"
 level_class: "Class 0"
-word_count: 1764
+word_count: 1761
 image: "media/level-194/Asset194_StructPrime.png"
 aliases: ["Level 194 - \"YOU WOULDN'T DOWNLOAD A RAINFOREST\"", "level-194"]
 ---

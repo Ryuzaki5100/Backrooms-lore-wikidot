@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "behaviour-affecting", "
 rating: 79
 revision: 53
 updated: "24 Nov 2026 15:27"
-word_count: 1669
+word_count: 1667
 image: "media/phenomenon-3/HospitalBed.jpg"
 aliases: ["Phenomenon 3 - \"Happy Dance\"", "phenomenon-3"]
 ---
@@ -40,8 +40,6 @@ Infection
 
 
 Lethal
-
-
 
 
 #### Description:

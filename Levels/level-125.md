@@ -8,7 +8,7 @@ rating: 55
 revision: 59
 updated: "02 Nov 2026 15:20"
 level_class: "Class 1"
-word_count: 2918
+word_count: 2915
 image: "media/level-125/Building.png"
 aliases: ["Level 125 - \"Legacy Lane\"", "level-125"]
 ---
@@ -35,9 +35,9 @@ aliases: ["Level 125 - \"Legacy Lane\"", "level-125"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Safe .
-> - Secure .
-> - Passive Entities .
+> - Safe.
+> - Secure.
+> - Passive Entities.
 ![[media/level-125/Building.png]]
 
 *The first entrance building of Level Legacy, and The Front End.*

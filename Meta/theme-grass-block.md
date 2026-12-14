@@ -8,7 +8,7 @@ rating: 21
 revision: 7
 updated: "09 Jul 2025 21:55"
 level_class: "0"
-word_count: 4825
+word_count: 4816
 image: "media/theme-grass-block/-5e60a333670165fd.png"
 aliases: ["Grass Block", "theme:grass-block"]
 ---
@@ -137,9 +137,9 @@ And this is how it looks like:
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: My Custom Class**
 >
-> - Maybe Safe .
-> - What .
-> - No it's NOT SAFE .
+> - Maybe Safe.
+> - What.
+> - No it's NOT SAFE.
 
 Additionally, use |white=enabled to make the text and symbol white. This would be very helpful if you choose a dark color.
 

@@ -8,7 +8,7 @@ rating: 154
 revision: 66
 updated: "09 Oct 2026 13:52"
 level_class: "Class Pending"
-word_count: 417
+word_count: 414
 image: "media/_external/live.staticflickr.com/308be921e6-21285943826_b56c570536_b.jpg"
 aliases: ["(ARCHIVED) Level 263 - \"Untextured\"", "archived:level-263"]
 ---

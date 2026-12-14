@@ -203,7 +203,7 @@ After the email labeled "[Blank]" was sent, the person of interest, Sam Cuttler,
 
 
 
-![[media/level-595/Sam%20Cuttler%20Note.bin|A handwritten note on a manila envelope with a lamp shining on it.]]
+![[media/level-595/Sam%20Cuttler%20Note.webp|A handwritten note on a manila envelope with a lamp shining on it.]]
 
 *The note, now stored in The Base Alpha Archives*
 

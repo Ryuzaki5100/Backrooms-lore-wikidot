@@ -8,7 +8,7 @@ rating: 28
 revision: 30
 updated: "17 Oct 2026 11:55"
 level_class: "Class ?"
-word_count: 1210
+word_count: 1207
 image: "media/_external/commons.wikimedia.org/ea943b9b13-File-L-door.png"
 aliases: ["Unnumbered Level - \"Death’s Door\"", "deaths-door"]
 ---
@@ -17,7 +17,7 @@ aliases: ["Unnumbered Level - \"Death’s Door\"", "deaths-door"]
 
 > [!abstract] Unnumbered Level - "Death’s Door"
 > **Type:** Level · **Class ?** · **Rating:** +28
-> Updated 17 Oct 2026 · rev 30 · 6 min read
+> Updated 17 Oct 2026 · rev 30 · 5 min read
 > **Tags:** `black-knights` · `horror` · `level` · `nostalgia` · `promptcon2024` · `theoretical` · `unnumbered-level` · `void`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/deaths-door)
 
@@ -35,9 +35,9 @@ aliases: ["Unnumbered Level - \"Death’s Door\"", "deaths-door"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: unknown**
 >
-> - Unstable .
-> - Strange Phenomena .
-> - Possibly Nonexistent .
+> - Unstable.
+> - Strange Phenomena.
+> - Possibly Nonexistent.
 
 ## Description
 

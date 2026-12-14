@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "_trim", "animalistic", "entity", "h
 rating: 48
 revision: 39
 updated: "17 Oct 2025 14:53"
-word_count: 850
+word_count: 849
 image: "media/entity-16/nguithr-xuhr-medium.jpg"
 aliases: ["Entity 16 - \"Nguithr'xurh\"", "entity-16"]
 ---
@@ -33,7 +33,7 @@ aliases: ["Entity 16 - \"Nguithr'xurh\"", "entity-16"]
 
 
 
-FoldUnfold
+Fold
 
 Table of Contents
 

@@ -8,7 +8,7 @@ rating: 14
 revision: 14
 updated: "11 Dec 2026 15:06"
 level_class: "Class 0"
-word_count: 825
+word_count: 822
 image: "media/soybean-hy/church.jpg"
 aliases: ["Level C-1801 - \"Another Paradise\"", "level-c-1801"]
 ---

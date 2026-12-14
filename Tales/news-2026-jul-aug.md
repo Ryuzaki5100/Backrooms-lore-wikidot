@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "news"]
 rating: 8
 revision: 3
 updated: "20 Sep 2026 18:57"
-word_count: 2243
+word_count: 2071
 image: "media/news-2025-05/banner_right.png"
 aliases: ["Jul & Aug 2026 Backrooms Report", "news-2026-jul-aug"]
 ---
@@ -16,7 +16,7 @@ aliases: ["Jul & Aug 2026 Backrooms Report", "news-2026-jul-aug"]
 
 > [!abstract] Jul & Aug 2026 Backrooms Report
 > **Type:** Tale · **Rating:** +8
-> Updated 20 Sep 2026 · rev 3 · 10 min read
+> Updated 20 Sep 2026 · rev 3 · 9 min read
 > **Tags:** `news`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/news-2026-jul-aug)
 
@@ -35,63 +35,11 @@ Rate
 
 Discussion
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-Fold
-
-[jan Jejasa](https://www.wikidot.com/user:info/jan-jejasa) 20 Sep 2026 22:59
-
-I like the new posting policy so far
-
----
-
-"Goodbye," we said, thinking it was the last we'd see of each other. How cruel is it that our paths instead continued down the same hallway? And so we walked it wordlessly, but next to each other, not wanting to let go. Yet as our journey together finally came to its end, I could not escape my foolishness but shouted "See you tomorrow!" You just turned and smiled. I still think about it. Miss you.
-
-**Reply**
-Options
-
-Unfold
- by [jan Jejasa](https://www.wikidot.com/user:info/jan-jejasa), 20 Sep 2026 22:59
-
-Fold
-
-[backroomsneverend](https://www.wikidot.com/user:info/backroomsneverend) 22 Sep 2026 11:35
-
-**test test**
-
-**Reply**
-Options
-
-Unfold
- by [backroomsneverend](https://www.wikidot.com/user:info/backroomsneverend), 22 Sep 2026 11:35
-
-Fold
-
-[Robert Goerman](https://www.wikidot.com/user:info/robert-goerman) 28 Sep 2026 15:54
-
-**I am trying my absolute best to give my friends and colleagues here the love that they deserve! I am 74, pushing 100…**
-
----
-
-Your friend and colleague,
-Goerman
-[[goerman|http://backrooms-wiki.wikidot.com/goerman]]
-
-**Reply**
-Options
-
-Unfold
- by [Robert Goerman](https://www.wikidot.com/user:info/robert-goerman), 28 Sep 2026 15:54
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 > [!quote] Excerpt
 > Wassup TS. [pnn wepm](https://www.wikidot.com/user:info/pnn-wepm) is back for another round of site news. Some parts of this report have also been written by [DrAkimoto](https://www.wikidot.com/user:info/drakimoto) and [Sinnamire](https://www.wikidot.com/user:info/sinnamire).

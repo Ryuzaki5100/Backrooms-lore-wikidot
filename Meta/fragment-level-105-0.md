@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 17
 updated: "02 Nov 2026 15:37"
-word_count: 2052
+word_count: 2049
 image: "media/level-105/Ch.png"
 aliases: ["Level 105 0", "fragment:level-105-0"]
 ---

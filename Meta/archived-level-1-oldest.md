@@ -8,7 +8,7 @@ rating: 57
 revision: 75
 updated: "02 Nov 2026 15:18"
 level_class: "Class 1"
-word_count: 569
+word_count: 566
 image: "media/archived-level-1-oldest/Level-1.jpg"
 aliases: ["(ARCHIVED) Level 1 - \"Lurking Danger\"", "archived:level-1-oldest"]
 ---

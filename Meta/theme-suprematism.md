@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["cn", "site-theme", "theme"]
 revision: 5
 updated: "09 Aug 2026 17:14"
-word_count: 1871
+word_count: 1870
 image: "media/_external/lemoncat233.github.io/867d16a666-White_on_White_(Malevich,_1918).png"
 aliases: ["Suprematism Theme", "theme:suprematism"]
 ---
@@ -15,7 +15,7 @@ aliases: ["Suprematism Theme", "theme:suprematism"]
 
 > [!abstract] Suprematism Theme
 > **Type:** Meta
-> Updated 09 Aug 2026 · rev 5 · 9 min read
+> Updated 09 Aug 2026 · rev 5 · 8 min read
 > **Tags:** `cn` · `site-theme` · `theme`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/theme:suprematism)
 
@@ -34,7 +34,7 @@ elements:
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Showcases  Level 1 Title  Level 2 Title  Level 3 Title  Level 4 Title  Level 5 Title  Level 6 Title  Predefined  Customize |
+| Fold  Table of Contents  Showcases  Level 1 Title  Level 2 Title  Level 3 Title  Level 4 Title  Level 5 Title  Level 6 Title  Predefined  Customize |
 
 ## Showcases
 

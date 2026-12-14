@@ -8,7 +8,7 @@ rating: 34
 revision: 32
 updated: "07 Oct 2026 14:15"
 level_class: "Class 1"
-word_count: 2140
+word_count: 2137
 image: "media/level-211/cave-211.jpg"
 aliases: ["Level 211 - \"Stomach Lining\"", "level-211"]
 ---

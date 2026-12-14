@@ -8,7 +8,7 @@ rating: 232
 revision: 184
 updated: "07 Aug 2026 06:34"
 level_class: "Class 2"
-word_count: 1844
+word_count: 1841
 image: "media/level-5/Level-5-1-cc.png"
 aliases: ["Level 5 - \"Terror Hotel\"", "level-5"]
 ---

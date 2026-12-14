@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "_title", "_trim", "entity", "horror", "humanoid", "n
 rating: 14
 revision: 55
 updated: "05 Oct 2026 11:38"
-word_count: 996
+word_count: 995
 image: "media/entity-66/NEWghul.png"
 aliases: ["Entity 66 - \"Shocker Ghoul\"", "entity-66"]
 ---
@@ -31,7 +31,7 @@ aliases: ["Entity 66 - \"Shocker Ghoul\"", "entity-66"]
 
 </details>
 
-FoldUnfold
+Fold
 
 Table of Contents
 

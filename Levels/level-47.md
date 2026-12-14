@@ -8,7 +8,7 @@ rating: 40
 revision: 21
 updated: "07 Jul 2025 20:51"
 level_class: "Class 3"
-word_count: 1497
+word_count: 1494
 image: "media/drchandra-s-sandbox/Adderwood.jpg"
 aliases: ["Level 47 - \"The Adderwood\"", "level-47"]
 ---

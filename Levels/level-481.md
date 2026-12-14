@@ -8,7 +8,7 @@ rating: 96
 revision: 46
 updated: "08 Oct 2026 09:01"
 level_class: "Class Other"
-word_count: 799
+word_count: 796
 image: "media/_external/live.staticflickr.com/f9a7cafc6a-16002229606_89231cde4c.jpg"
 aliases: ["Level 481 - \"The Code\"", "level-481"]
 ---
@@ -26,9 +26,9 @@ The Code
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Fixer upper**
 >
-> - Big messes everywhere .
-> - Really easy to get lost .
-> - Lots of mean entities .
+> - Big messes everywhere.
+> - Really easy to get lost.
+> - Lots of mean entities.
 ![[media/_external/live.staticflickr.com/f9a7cafc6a-16002229606_89231cde4c.jpg]]
 
 *Just look at this place! The coloration is terrible!*

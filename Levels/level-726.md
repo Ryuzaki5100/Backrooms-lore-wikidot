@@ -8,7 +8,7 @@ rating: 44
 revision: 15
 updated: "20 Sep 2026 22:25"
 level_class: "Class 0"
-word_count: 768
+word_count: 765
 image: "media/level-726/livingroom.jpg"
 aliases: ["Level 726 - \"Just A Regular Living Room\"", "level-726"]
 ---

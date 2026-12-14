@@ -8,7 +8,7 @@ rating: 213
 revision: 54
 updated: "19 Aug 2026 11:31"
 level_class: "Class 1"
-word_count: 220
+word_count: 217
 image: "media/joke-level-backroom/back room cc.jpg"
 aliases: ["the backroom", "joke-level-backroom"]
 ---
@@ -24,7 +24,7 @@ aliases: ["the backroom", "joke-level-backroom"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: room**
 >
-> - backroom .
+> - backroom.
 ![[media/joke-level-backroom/back%20room%20cc.jpg]]
 
 *image of the room (there is chair)*

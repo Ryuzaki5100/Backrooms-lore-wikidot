@@ -8,7 +8,7 @@ rating: 33
 revision: 22
 updated: "10 Oct 2026 04:31"
 level_class: "Class Other"
-word_count: 1218
+word_count: 1215
 image: "media/level-950/beamsoflight.jpg"
 aliases: ["Level 950 - \"The Fictitium Void\"", "level-950"]
 ---
@@ -40,7 +40,7 @@ Level 950
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Unfit For Life .
+> - Unfit For Life.
 
 You have gone too far down into the [[blue-channel|Blue Channel.]] You tried to contact base camp in an attempt to alert the team to rescue you. Sadly, you find out that the connection is no longer effective enough to contact them since you have drifted away into the deep, blue void. You start going into a praying position, hoping for someone to come help you. Anyone. Suddenly, you find something. It's an "opening" in the blue void that only shows darkness and darkness only. Nothing else. You push yourself off the nearest large object that you can find and propel yourself into that opening. You get knocked out from entering the darkness that you propelled yourself into for a reason you don't know. All you know now is that you may have established yourself a horrible mistake. Remember, curiosity killed the cat, and it may kill you too.
 

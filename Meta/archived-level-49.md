@@ -8,7 +8,7 @@ rating: 20
 revision: 33
 updated: "22 Mar 2025 12:35"
 level_class: "Class 2"
-word_count: 619
+word_count: 616
 image: "media/_external/i.imgur.com/89007d8e51-USHgh6Y.jpg"
 aliases: ["(ARCHIVED) Level 49 - \"Trenches of Grime\"", "archived:level-49"]
 ---

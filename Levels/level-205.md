@@ -8,7 +8,7 @@ rating: 24
 revision: 12
 updated: "19 Nov 2026 21:57"
 level_class: "Class Variable"
-word_count: 1382
+word_count: 1379
 image: "media/samedo07/grove.png"
 aliases: ["Level 205 - \"The Grove of Clones\"", "level-205"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 205 - \"The Grove of Clones\"", "level-205"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Variable**
 >
-> - Tempered Hostility .
-> - Elusive Properties .
-> - Existential Hazards .
+> - Tempered Hostility.
+> - Elusive Properties.
+> - Existential Hazards.
 
 ---
 

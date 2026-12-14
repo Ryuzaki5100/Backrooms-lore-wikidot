@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "finite", "horror", "interior", "lev
 rating: 34
 revision: 10
 updated: "15 Aug 2026 13:46"
-word_count: 785
+word_count: 784
 image: "media/agoraphobia/Door.jpeg"
 aliases: ["Unnumbered Level - \"Agoraphobia\"", "agoraphobia"]
 ---
@@ -63,7 +63,6 @@ Why would you ever want to?
 You’re one of the lucky ones.
 
 ![[media/agoraphobia/Door.jpeg|A digital art piece depicting the door. It is in the style of an oil or pastel painting.]]
-
 
 ---
 

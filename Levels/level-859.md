@@ -8,7 +8,7 @@ rating: 11
 revision: 32
 updated: "08 Oct 2026 07:44"
 level_class: "Class 1"
-word_count: 905
+word_count: 902
 image: "media/level-859/Tom_Hounds.jpg"
 aliases: ["Level 859 - \"Tom Hounds\"", "level-859"]
 ---

@@ -8,7 +8,7 @@ rating: 65
 revision: 45
 updated: "16 Aug 2026 23:04"
 level_class: "Class Other"
-word_count: 1180
+word_count: 1177
 image: "media/level-110/Blackhole.jpg"
 aliases: ["Level 110 - \"Everlasting End\"", "level-110"]
 ---
@@ -28,9 +28,9 @@ Dedicated to my deceased friend — Nathaniel Lucia in memoriam.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Schwarzchild**
 >
-> - Unsafe and Unsecure .
-> - Boundless Profundity .
-> - Everlasting End .
+> - Unsafe and Unsecure.
+> - Boundless Profundity.
+> - Everlasting End.
 
 ## **Description**
 
@@ -173,7 +173,7 @@ Cite this page as:
 > **Name:** %E5%BD%95%E9%9F%B3.m4a
 > **Author:** [Meauzeek Zampona](https://www.wikidot.com/user:info/meauzeek-zampona)
 > **License:** [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/)
-> **Source Link:*[http://backroomssandboxcn.wikidot.com/local--files/angstrom-hole/%E5%BD%95%E9%9F%B3.m4a](media/angstrom-hole/%E5%BD%95%E9%9F%B3.m4a)
+> **Source Link:*[http://backroomssandboxcn.wikidot.com/local--files/angstrom-hole/%E5%BD%95%E9%9F%B3.m4a](media/angstrom-hole/%E5%BD%95%E9%9F%B3.mp4)
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

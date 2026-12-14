@@ -8,7 +8,7 @@ rating: 35
 revision: 64
 updated: "06 Aug 2026 07:57"
 level_class: "Class 4"
-word_count: 1584
+word_count: 1581
 image: "media/level-482/whisper-medium.jpg"
 aliases: ["Level 482 - \"The Whisper\"", "level-482"]
 ---

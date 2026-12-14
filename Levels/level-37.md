@@ -8,7 +8,7 @@ rating: 331
 revision: 54
 updated: "25 Nov 2026 02:23"
 level_class: "Class 0"
-word_count: 1388
+word_count: 1385
 image: "media/level-37/Poolrooms-1.jpg"
 aliases: ["Level 37 - \"Sublimity\"", "level-37"]
 ---
@@ -30,9 +30,9 @@ aliases: ["Level 37 - \"Sublimity\"", "level-37"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Unsecure .
-> - Devoid of Entities .
+> - Safe.
+> - Unsecure.
+> - Devoid of Entities.
 ![[media/level-37/Poolrooms-1.jpg|Poolrooms-1.jpg]]
 
 *An image of Level 37 .*

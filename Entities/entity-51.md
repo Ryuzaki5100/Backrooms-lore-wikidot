@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "animalistic", "deceptive", "entity"
 rating: 33
 revision: 14
 updated: "11 Jul 2026 17:16"
-word_count: 1164
+word_count: 1162
 image: "media/fragment-entity-51-0/statue1.gif"
 aliases: ["Entity 51 - \"Predation from the Midnight Zone\"", "entity-51"]
 ---
@@ -43,8 +43,6 @@ Weekly
 
 
 Presumed Lethal
-
-
 
 
 ## **Description:**

@@ -8,7 +8,7 @@ rating: 58
 revision: 22
 updated: "08 Jul 2025 02:50"
 level_class: "Class 0"
-word_count: 1152
+word_count: 1149
 image: "media/_external/live.staticflickr.com/67f8c7a9c4-44533702811_4b6e64042d_b.jpg"
 aliases: ["(TRIMMED) Level 198 - \"Descent\"", "trimmed:level-198"]
 ---

@@ -8,7 +8,7 @@ rating: 53
 revision: 47
 updated: "07 Aug 2026 06:44"
 level_class: "Class 2"
-word_count: 976
+word_count: 973
 image: "media/trimmed-level-81/juan-medium.jpg"
 aliases: ["(TRIMMED) Level 81 - \"Zoological Office\"", "trimmed:level-81"]
 ---

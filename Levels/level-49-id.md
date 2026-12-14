@@ -8,7 +8,7 @@ rating: 7
 revision: 8
 updated: "08 Oct 2026 12:58"
 level_class: "Class 0"
-word_count: 1001
+word_count: 998
 image: "media/_external/i.imgur.com/bd3c95768d-u4YUn58.jpeg"
 aliases: ["Level 49-ID - \"The Gentle Night\"", "level-49-id"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 49-ID - \"The Gentle Night\"", "level-49-id"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Do Not Live Here .
+> - Do Not Live Here.
 ![[media/_external/i.imgur.com/bd3c95768d-u4YUn58.jpeg]]
 
 *The Gentle Night*

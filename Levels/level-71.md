@@ -8,7 +8,7 @@ rating: 118
 revision: 42
 updated: "07 Aug 2026 06:38"
 level_class: "Class 2"
-word_count: 454
+word_count: 451
 image: "media/level-71/EagleSD.png"
 aliases: ["Level 71 - \"Void Basement\"", "level-71"]
 ---

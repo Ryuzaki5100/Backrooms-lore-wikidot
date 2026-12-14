@@ -8,7 +8,7 @@ rating: 33
 revision: 24
 updated: "09 May 2026 23:17"
 level_class: "Class 0"
-word_count: 819
+word_count: 816
 image: "media/level-137/Cicadinen_(Hemiptera-Homoptera)_von_Mittel-Europa_(1896)_(19988405174).jpg"
 aliases: ["Level 137 - \"Bee of the Bird of the Moth\"", "level-137"]
 ---

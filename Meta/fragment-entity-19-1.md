@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 21
 updated: "08 Dec 2026 05:10"
-word_count: 2783
+word_count: 2782
 image: "media/fragment-entity-19-0/one.jpg"
 aliases: ["Entity 19 1", "fragment:entity-19-1"]
 ---
@@ -19,7 +19,7 @@ aliases: ["Entity 19 1", "fragment:entity-19-1"]
 > **Tags:** `fragment`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/fragment:entity-19-1)
 
-FoldUnfold
+Fold
 
 Table of Contents
 

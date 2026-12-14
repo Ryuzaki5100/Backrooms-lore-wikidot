@@ -8,7 +8,7 @@ rating: 10
 revision: 48
 updated: "02 Nov 2026 15:22"
 level_class: "Class 2"
-word_count: 821
+word_count: 818
 image: "media/level-120/level120.jpg"
 aliases: ["Level 120 - \"Broken Servos\"", "level-120"]
 ---

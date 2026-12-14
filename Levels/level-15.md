@@ -8,7 +8,7 @@ rating: 108
 revision: 47
 updated: "13 Aug 2026 18:47"
 level_class: "Class 0"
-word_count: 2130
+word_count: 2127
 image: "media/level-15/Level15-1-cc.jpg"
 aliases: ["Level 15 - \"Futuristic Halls\"", "level-15"]
 ---

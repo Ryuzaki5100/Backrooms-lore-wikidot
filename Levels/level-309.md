@@ -8,7 +8,7 @@ rating: 17
 revision: 27
 updated: "07 Oct 2026 14:28"
 level_class: "Class 2"
-word_count: 2141
+word_count: 2138
 image: "media/level-309/Trees-medium.jpg"
 aliases: ["Level 309 - \"The Fog and The Path\"", "level-309"]
 ---

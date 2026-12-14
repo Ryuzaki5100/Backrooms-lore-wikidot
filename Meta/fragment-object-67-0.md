@@ -53,7 +53,7 @@ It is recommended to eat more than 10 bars to achieve stable speed and health! Y
 
 ## **Variety Of The ChocoBytes, Yay!**
 
-![[media/collab-object-67-chocobytes/ChocoBytes!-Original%20Flavor!.bin]]
+![[media/collab-object-67-chocobytes/ChocoBytes!-Original%20Flavor!.webp]]
 
 *ChocoBytes!-Original flavor!*
 
@@ -69,7 +69,7 @@ So don't wait any longer to discover the pleasure of ChocoBytes. Join the chocol
 
 ---
 
-![[media/collab-object-67-chocobytes/ChocoBytes-Mocca%20Mocca!!.bin]]
+![[media/collab-object-67-chocobytes/ChocoBytes-Mocca%20Mocca!!.webp]]
 
 *ChocoBytes!-Mocca Mocca!*
 
@@ -87,7 +87,7 @@ ChocoBytes, **Make your stay sweeter!**
 
 ---
 
-![[media/collab-object-67-chocobytes/ChocoBytes-White%20Chocolate!.bin]]
+![[media/collab-object-67-chocobytes/ChocoBytes-White%20Chocolate!.webp]]
 
 *ChocoBytes-White Chocolate!*
 

@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "biology-affecting", "environment-af
 rating: 20
 revision: 7
 updated: "19 May 2026 16:01"
-word_count: 3740
+word_count: 3738
 aliases: ["Phenomenon 95 - “You, the Ingredient”", "phenomenon-95"]
 ---
 
@@ -36,8 +36,6 @@ Permanent
 
 
 Lethal
-
-
 
 
 This place is an *amalgamation*.

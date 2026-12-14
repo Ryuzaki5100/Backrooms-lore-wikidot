@@ -8,7 +8,7 @@ rating: 33
 revision: 19
 updated: "08 Oct 2026 07:54"
 level_class: "Class Habitable"
-word_count: 5028
+word_count: 5025
 image: "media/collab-fragment-newton-adamss-sandbox-0/Hallway"
 aliases: ["Level 979 - “Oakes Inn”", "level-979"]
 ---
@@ -43,7 +43,7 @@ This article was made through a collaboration between the M.E.G and the Oakes In
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: habitable**
 >
-> - Medium Entity count .
+> - Medium Entity count.
 
 ## **Description**
 
@@ -59,7 +59,7 @@ The level has 2 floors. On the first floor is the reception room, a restaurant, 
 
 #### **The Reception Room**
 
-![[media/collab-fragment-newton-adamss-sandbox-0/Reception%20area]]
+![[media/collab-fragment-newton-adamss-sandbox-0/Reception%20area.jpg]]
 
 *A photo of the reception room.*
 

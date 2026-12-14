@@ -8,7 +8,7 @@ rating: 45
 revision: 25
 updated: "26 Aug 2026 07:45"
 word_count: 775
-image: "media/smith-machine/mmm"
+image: "media/smith-machine/mmm.png"
 aliases: ["Entity 121 - \"The Bone Thieves\"", "entity-121"]
 ---
 
@@ -41,7 +41,7 @@ aliases: ["Entity 121 - \"The Bone Thieves\"", "entity-121"]
 
 The majority of levels, as long as some sort of solid ground is present for them.
 
-![[media/smith-machine/mmm]]
+![[media/smith-machine/mmm.png]]
 
 *A digital recreation of the entity.*
 

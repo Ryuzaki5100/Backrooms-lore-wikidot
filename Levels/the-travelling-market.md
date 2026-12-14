@@ -8,7 +8,7 @@ rating: 23
 revision: 32
 updated: "10 Oct 2026 04:20"
 level_class: "Class Other"
-word_count: 2988
+word_count: 2982
 image: "media/the-travelling-market/dome.jpg"
 aliases: ["Unnumbered Level - \"The Travelling Market\"", "the-travelling-market"]
 ---

@@ -8,7 +8,7 @@ rating: 38
 revision: 47
 updated: "20 May 2026 18:34"
 level_class: "Class Habitable"
-word_count: 3064
+word_count: 3061
 image: "media/level-162/concrete%20texture-medium.jpg"
 aliases: ["Level 162 - \"The Concrete Wall\"", "level-162"]
 ---

@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "comedy", "format-screw", "interior"
 rating: 16
 revision: 7
 updated: "02 Nov 2026 15:50"
-word_count: 508
+word_count: 502
 image: "media/fragment-level-429-3/bomb.png"
 aliases: ["Level 429 - \"In the Eyes of a Thousand Critics\"", "level-429"]
 ---

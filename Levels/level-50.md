@@ -8,7 +8,7 @@ rating: 28
 revision: 17
 updated: "25 Oct 2026 06:54"
 level_class: "Class Deadzone"
-word_count: 745
+word_count: 732
 image: "media/level-50/mori.jpg"
 aliases: ["Level 50 - \"The moribund Highway\"", "level-50"]
 ---
@@ -22,19 +22,6 @@ aliases: ["Level 50 - \"The moribund Highway\"", "level-50"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-50)
 
 > *You will, some day. Everybody will. An' most folks'll cross. While the rest get a pretty darn good view o' the traffic.*
-
-<details>
-<summary>Details</summary>
-
----
-
-
----
-
-
-[F.A.Q.](https://scp-wiki.wikidot.com/component:info-ayers)
-
-</details>
 
 <details>
 <summary>Details</summary>
@@ -164,7 +151,6 @@ Felix coughed into his sleeve again; he had been coughing for some time. The fab
 Felix was standing on the highway, waiting for the conqueror worm that his friend, cities away, prayed would never find him.
 
 ![[media/level-50/imsorry.jpg|Blurry photograph of the roadside desert.]]
-
 
 « [[level-49|Level 49]] | moribund | [[level-51|Level 51]] »
 

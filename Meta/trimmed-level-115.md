@@ -8,7 +8,7 @@ rating: 16
 revision: 49
 updated: "22 May 2026 14:20"
 level_class: "Class 3"
-word_count: 524
+word_count: 521
 image: "media/level-115/LevelImage"
 aliases: ["(TRIMMED) Level 115", "trimmed:level-115"]
 ---

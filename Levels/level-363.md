@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "annual-feature", "class
 rating: 44
 revision: 25
 updated: "24 Jul 2026 17:38"
-word_count: 2372
+word_count: 2371
 image: "media/level-363/youcheated.png"
 aliases: ["Level 363 - \"You cheated.\"", "level-363"]
 ---
@@ -39,7 +39,6 @@ You cheated.
 *It's at this moment, however, that you notice an anomaly on the wall you just went through some seconds ago. On your right, you can see a white, slightly opened wooden door. Although its color and form fit the blandness of the room quite well, you cannot help but feel drawn towards it, as it's the only distinctive feature of the place. It's almost like the level wants you to use this exit and no other.*
 
 ![[media/level-363/youcheated.png|A small room with beige walls and ochre floor, with an open white door on the right.]]
-
 
 *But as you approach the opened door, you shudder as you behold the other side of the threshold. In front of you lies a massive expanse of darkness. You can make out the fact that this is another room, but you can't discern its size or distinguish any notable part of it. As you're looking into this esoteric void, you're reminded about the fact noclipping didn't get you out of this place. This, confounded with how the sole way forward is into the unknown, only adds to the mystery. No feature to be recognized; no knowledge to be used.*
 

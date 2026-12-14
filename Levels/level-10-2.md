@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "field", "level", "level
 rating: 35
 revision: 43
 updated: "02 Nov 2026 15:23"
-word_count: 1327
+word_count: 1324
 image: "media/level-10-2/haybale1-medium.jpg"
 aliases: ["Level 10.2 - \"Hay Bale Heaven\"", "level-10-2"]
 ---

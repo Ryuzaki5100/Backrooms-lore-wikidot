@@ -8,7 +8,7 @@ rating: 28
 revision: 13
 updated: "02 Nov 2026 15:43"
 level_class: "Class ?"
-word_count: 4286
+word_count: 4283
 aliases: ["Level 722 - \"The Worst in Us\"", "level-722"]
 ---
 

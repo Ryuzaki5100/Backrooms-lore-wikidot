@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "backtober2024", "hub", "promptcon2024"]
 rating: 22
 revision: 34
 updated: "19 May 2026 21:15"
-word_count: 1367
+word_count: 1366
 image: "media/prompt2024/banner-medium.jpg"
 aliases: ["Promptcon2024 + Backtober2024", "prompt2024"]
 ---
@@ -32,7 +32,7 @@ aliases: ["Promptcon2024 + Backtober2024", "prompt2024"]
 
 
 
-FoldUnfold
+Fold
 
 Table of Contents
 

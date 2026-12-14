@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox", "_trim", "featured", "level-11", "mystery", "overseer
 rating: 39
 revision: 20
 updated: "22 Jul 2025 19:27"
-word_count: 2503
+word_count: 2500
 aliases: ["I have met the devil, and his name is Garfield", "i-have-met-the-devil-and-his-name-is-garfield"]
 ---
 

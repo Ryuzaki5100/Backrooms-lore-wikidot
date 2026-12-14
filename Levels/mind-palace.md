@@ -8,7 +8,7 @@ rating: 48
 revision: 34
 updated: "13 Aug 2026 18:48"
 level_class: "Class Other"
-word_count: 907
+word_count: 904
 image: "media/mind-palace/23783182_b89fbea68d.jpg"
 aliases: ["Unnumbered Level - \"Mind Palace\"", "mind-palace"]
 ---

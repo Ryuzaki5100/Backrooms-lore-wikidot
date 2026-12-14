@@ -6,7 +6,7 @@ type: "Tales"
 wiki_tags: ["guide"]
 revision: 12
 updated: "04 Jun 2026 00:30"
-word_count: 1940
+word_count: 1939
 image: "media/level-0/OGLevel0.jpg"
 aliases: ["Wikidot Syntax", "wikidot-syntax"]
 ---
@@ -23,7 +23,7 @@ aliases: ["Wikidot Syntax", "wikidot-syntax"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Text Styling  Inline Styling  Text Alignment  Text Size  Escape Parsing/Raw Text  Links  Images  Creating Sections  Headings  Table of Contents  Lists  Block Quotes  Custom Divs  Collapsible Blocks  Tables  Footnotes  Tabview  Miscellaneous |
+| Fold  Table of Contents  Text Styling  Inline Styling  Text Alignment  Text Size  Escape Parsing/Raw Text  Links  Images  Creating Sections  Headings  Table of Contents  Lists  Block Quotes  Custom Divs  Collapsible Blocks  Tables  Footnotes  Tabview  Miscellaneous |
 
 ## Text Styling
 

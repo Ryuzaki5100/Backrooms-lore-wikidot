@@ -444,8 +444,11 @@ def main() -> None:
         report(con)
         return
 
-    do_pages = args.pages or not (args.pages or args.media)
-    do_media = args.media or not (args.pages or args.media)
+    if args.finalize or args.index:
+        do_pages = do_media = False
+    else:
+        do_pages = args.pages or not (args.pages or args.media)
+        do_media = args.media or not (args.pages or args.media)
 
     if do_pages:
         asyncio.run(crawl_pages(args, urls, con))

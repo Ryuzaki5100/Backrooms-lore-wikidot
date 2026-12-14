@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 revision: 8
 updated: "17 Oct 2026 14:28"
 level_class: "Manufactured object"
-word_count: 1111
+word_count: 1110
 image: "media/object-83/robovac1.png"
 aliases: ["fragment:object-83-0"]
 ---
@@ -37,7 +37,7 @@ From the General Public Database, the free Backrooms encyclopedia
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Behaviour  Design  History  Do's and Dont's  Do  Don't  Close File? |
+| Fold  Table of Contents  Behaviour  Design  History  Do's and Dont's  Do  Don't  Close File? |
 
 ## Behaviour
 

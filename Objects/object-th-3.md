@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "object", "th", "translation"]
 rating: 12
 revision: 7
 updated: "05 Feb 2026 05:11"
-word_count: 710
+word_count: 708
 image: "media/_external/upload.wikimedia.org/b80ae46611-Ice_ball_over_liquid_nitrogen.jpg"
 aliases: ["Object TH-3 - \"Frozen Fruits\"", "object-th-3"]
 ---
@@ -41,8 +41,6 @@ BenefitsDuration
 Yes
 
 TradableIntensity
-
-
 
 ---
 

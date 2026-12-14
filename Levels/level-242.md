@@ -8,7 +8,7 @@ rating: 58
 revision: 75
 updated: "08 Oct 2026 08:43"
 level_class: "Class Other"
-word_count: 3167
+word_count: 3164
 image: "media/_external/live.staticflickr.com/9870c43003-2254290846_d6ca655a6a_b.jpg"
 aliases: ["Level 242 - \"The Fields of Rot\"", "level-242"]
 ---
@@ -30,9 +30,9 @@ Please continue reading with caution, and at your own discretion.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Deadzone**
 >
-> - Strictly Uninhabitable .
-> - Sustained Entity Population .
-> - Insurmountable Cognitive Hazards .![[media/_external/live.staticflickr.com/9870c43003-2254290846_d6ca655a6a_b.jpg]]
+> - Strictly Uninhabitable.
+> - Sustained Entity Population.
+> - Insurmountable Cognitive Hazards.![[media/_external/live.staticflickr.com/9870c43003-2254290846_d6ca655a6a_b.jpg]]
 
 *Image L242-00 - Colorized.*
 

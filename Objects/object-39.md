@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "blanche", "deceptive", "format-scre
 rating: 10
 revision: 10
 updated: "03 Oct 2025 13:33"
-word_count: 2396
+word_count: 2394
 aliases: ["Object 39 - \"The Infinite Book\"", "object-39"]
 ---
 
@@ -164,8 +164,6 @@ Hearing no answer, she gets up and begins to search for him. The book closes its
 > Level 906.
 >
 > LocationIntensity
->
->
 >
 > For safety reasons, the location nor the title of the book shall be provided by this article.
 >

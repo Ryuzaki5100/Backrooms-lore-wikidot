@@ -8,7 +8,7 @@ rating: 23
 revision: 8
 updated: "08 May 2026 22:57"
 level_class: "Class Pending"
-word_count: 5190
+word_count: 5187
 aliases: ["Level 265 - \"The Mountain Village\"", "level-265"]
 ---
 

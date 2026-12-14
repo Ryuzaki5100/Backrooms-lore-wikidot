@@ -8,7 +8,7 @@ rating: 60
 revision: 33
 updated: "24 Jun 2026 14:51"
 level_class: "Class 1"
-word_count: 2970
+word_count: 2967
 image: "media/level-24/moon1-medium.jpg"
 aliases: ["Level 24 - \"The Moon\"", "level-24"]
 ---
@@ -17,7 +17,7 @@ aliases: ["Level 24 - \"The Moon\"", "level-24"]
 
 > [!abstract] Level 24 - "The Moon"
 > **Type:** Level · **Class 1** · **Rating:** +60
-> Updated 24 Jun 2026 · rev 33 · 14 min read
+> Updated 24 Jun 2026 · rev 33 · 13 min read
 > **Tags:** `b.n.t.g.` · `exterior` · `level` · `rewritten` · `settlement` · `space`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-24)
 

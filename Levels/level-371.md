@@ -8,7 +8,7 @@ rating: 36
 revision: 62
 updated: "08 Oct 2026 09:13"
 level_class: "Class 0"
-word_count: 2317
+word_count: 2314
 image: "media/gallery/sky1.png"
 aliases: ["Level 371 - \"Despondency\"", "level-371"]
 ---
@@ -28,9 +28,9 @@ aliases: ["Level 371 - \"Despondency\"", "level-371"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Habitable .
-> - Devoid of Fear .
+> - Safe.
+> - Habitable.
+> - Devoid of Fear.
 ![[media/gallery/sky1.png]]
 
 *An empty room and a large hole to the void in Level 371*

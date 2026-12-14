@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 7
 updated: "02 Nov 2026 15:50"
-word_count: 981
+word_count: 978
 image: "media/level-110/Blackhole.jpg"
 aliases: ["Level 110 0", "fragment:level-110-0"]
 ---
@@ -25,9 +25,9 @@ Dedicated to my deceased friend — Nathaniel Lucia in memoriam.
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Schwarzchild**
 >
-> - Unsafe and Unsecure .
-> - Boundless Profundity .
-> - Everlasting End .
+> - Unsafe and Unsecure.
+> - Boundless Profundity.
+> - Everlasting End.
 
 ## **Description**
 

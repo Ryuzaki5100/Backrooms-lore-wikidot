@@ -8,7 +8,7 @@ rating: 21
 revision: 43
 updated: "22 May 2026 14:34"
 level_class: "Class 0"
-word_count: 897
+word_count: 894
 image: "media/trimmed-level-79/7374995878_76bd7dc885_o.jpg"
 aliases: ["(TRIMMED) Level 79 - \"Watch Tower\"", "trimmed:level-79"]
 ---

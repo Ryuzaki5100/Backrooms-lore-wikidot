@@ -6,7 +6,7 @@ type: "Hubs"
 wiki_tags: ["guide", "hub"]
 revision: 88
 updated: "01 Dec 2026 01:51"
-word_count: 1652
+word_count: 1649
 aliases: ["Guide and Resource Hub", "guide-hub"]
 ---
 
@@ -14,7 +14,7 @@ aliases: ["Guide and Resource Hub", "guide-hub"]
 
 > [!abstract] Guide and Resource Hub
 > **Type:** Hub
-> Updated 01 Dec 2026 · rev 88 · 8 min read
+> Updated 01 Dec 2026 · rev 88 · 7 min read
 > **Tags:** `guide` · `hub`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/guide-hub)
 
@@ -42,7 +42,7 @@ Those icons help tell apart guides, essays, hubs, and components. They make it e
 
 ---
 
-## Lists start here
+#
 
 #### Basics of the Backrooms Wiki
 

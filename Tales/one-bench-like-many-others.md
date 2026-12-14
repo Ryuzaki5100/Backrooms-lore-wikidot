@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "featured", "nostalgia", "tale"]
 rating: 29
 revision: 14
 updated: "13 Sep 2026 18:56"
-word_count: 431
+word_count: 430
 image: "media/one-bench-like-many-others/Bredevoort_(NL),_Parkbank_--_2016_--_1398.jpg"
 aliases: ["One bench like many others", "one-bench-like-many-others"]
 ---
@@ -23,7 +23,6 @@ aliases: ["One bench like many others", "one-bench-like-many-others"]
 > *This was somewhere to be. (340 words.)*
 
 ![[media/one-bench-like-many-others/Bredevoort_(NL),_Parkbank_--_2016_--_1398.jpg|A bench surrounded by plant overgrowth.]]
-
 
 There was a bench.
 For many passersby,

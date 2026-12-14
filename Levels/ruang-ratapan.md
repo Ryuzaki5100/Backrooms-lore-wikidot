@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_imgur", "_licensebox", "id", "interior", "level", "sub-sect
 rating: 7
 revision: 10
 updated: "08 Oct 2026 08:06"
-word_count: 654
+word_count: 651
 image: "media/_external/i.imgur.com/014d461395-Mm52QCf.jpg"
 aliases: ["Lament Room", "ruang-ratapan"]
 ---
@@ -23,9 +23,9 @@ aliases: ["Lament Room", "ruang-ratapan"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: unknown**
 >
-> - Safe .
-> - Lack of Information .
-> - Devoid of Entities .
+> - Safe.
+> - Lack of Information.
+> - Devoid of Entities.
 
 ## **Description**
 

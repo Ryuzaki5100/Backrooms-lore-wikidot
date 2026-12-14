@@ -8,7 +8,7 @@ rating: 16
 revision: 25
 updated: "18 Jul 2025 23:56"
 level_class: "Class 0"
-word_count: 651
+word_count: 648
 image: "media/trimmed-level-563/erkY-medium.jpg"
 aliases: ["(TRIMMED) Level 563 - \"Endless Dreams\"", "trimmed:level-563"]
 ---

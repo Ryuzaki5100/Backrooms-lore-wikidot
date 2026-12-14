@@ -8,7 +8,7 @@ rating: 16
 revision: 26
 updated: "09 Jul 2026 15:32"
 level_class: "Class ?"
-word_count: 1131
+word_count: 1128
 image: "media/level-7-6/bookshelves.jpg"
 aliases: ["Level 7.6 - \"Evacuation\"", "level-7-6"]
 ---

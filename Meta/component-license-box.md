@@ -4,7 +4,7 @@ slug: "component:license-box"
 source_url: "https://backrooms-wiki.wikidot.com/component:license-box"
 type: "Meta"
 wiki_tags: ["_licensebox tag", "_no-ifs", "common-component", "component"]
-word_count: 1182
+word_count: 1181
 image: "media/component-license-box/guide1.png"
 aliases: ["License Box", "component:license-box"]
 ---
@@ -110,7 +110,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

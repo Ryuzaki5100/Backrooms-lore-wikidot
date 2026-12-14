@@ -63,7 +63,7 @@ Most Recently Written: [[level-130|Level 130 - "Wellborn Hospital"]] @ +29 (+29,
 >
 > (+35) (+35, -0)
 >
-> [[object-46|Object 46]]![[media/object-46/Silver%20Tongue.bin|Silver%20Tongue]]All Months are allowed to access this page with the exception of Mr. July. A leak of any information in this file to Mr. July would prove to be fatal and could trigger a "Say Ah" event. If anyone is found giving information pertaining to this file to Mr. July, they will be immediately excommunicated and subsequently terminated. If you don't know who you can talk to about this file, without compromising the information, just keep your mouth shut. - "Silver Tongue"
+> [[object-46|Object 46]]![[media/object-46/Silver%20Tongue.webp|Silver%20Tongue]]All Months are allowed to access this page with the exception of Mr. July. A leak of any information in this file to Mr. July would prove to be fatal and could trigger a "Say Ah" event. If anyone is found giving information pertaining to this file to Mr. July, they will be immediately excommunicated and subsequently terminated. If you don't know who you can talk to about this file, without compromising the information, just keep your mouth shut. - "Silver Tongue"
 >
 > (+22) (+22, -0)
 >
@@ -111,7 +111,7 @@ Most Recently Written: [[level-130|Level 130 - "Wellborn Hospital"]] @ +29 (+29,
 >
 > (+22) (+23, -1)
 >
-> [[object-46|Object 46]]![[media/object-46/Silver%20Tongue.bin|Silver%20Tongue]]All Months are allowed to access this page with the exception of Mr. July. A leak of any information in this file to Mr. July would prove to be fatal and could trigger a "Say Ah" event. If anyone is found giving information pertaining to this file to Mr. July, they will be immediately excommunicated and subsequently terminated. If you don't know who you can talk to about this file, without compromising the information, just keep your mouth shut. - "Silver Tongue"
+> [[object-46|Object 46]]![[media/object-46/Silver%20Tongue.webp|Silver%20Tongue]]All Months are allowed to access this page with the exception of Mr. July. A leak of any information in this file to Mr. July would prove to be fatal and could trigger a "Say Ah" event. If anyone is found giving information pertaining to this file to Mr. July, they will be immediately excommunicated and subsequently terminated. If you don't know who you can talk to about this file, without compromising the information, just keep your mouth shut. - "Silver Tongue"
 >
 > (+22) (+22, -0)
 >

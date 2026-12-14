@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "anthony-kelvin", "ariane-circle", "black-knig
 rating: 21
 revision: 9
 updated: "01 Jun 2025 12:37"
-word_count: 3026
+word_count: 3025
 image: "media/knights-gambit/snoogles"
 aliases: ["Knight’s Gambit", "knights-gambit"]
 ---
@@ -307,7 +307,6 @@ Name: Black’s Move
 *The two of them then shut their eyes, drifting off to sleep in the comfort of each other’s embrace.*
 
 ![[media/knights-gambit/snoogles]]
-
 
 Offsets
 

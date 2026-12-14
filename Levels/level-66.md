@@ -8,7 +8,7 @@ rating: 50
 revision: 25
 updated: "07 Oct 2026 18:25"
 level_class: "Class ?"
-word_count: 851
+word_count: 848
 image: "media/level-66/Level_66_dark_tunnel.jpg"
 aliases: ["Level 66 - \"Exhibit\"", "level-66"]
 ---
@@ -26,9 +26,9 @@ aliases: ["Level 66 - \"Exhibit\"", "level-66"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: unknown**
 >
-> - Psychological Hazard .
-> - Altering Environment .
-> - Undetermined Entities .
+> - Psychological Hazard.
+> - Altering Environment.
+> - Undetermined Entities.
 
 **Level 66** is the 67th level of The Backrooms. This level appears to resemble a large, walk-through aquarium with a constantly altering and psychologically straining environment.
 

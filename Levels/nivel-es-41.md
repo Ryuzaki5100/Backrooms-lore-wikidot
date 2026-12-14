@@ -8,7 +8,7 @@ rating: 21
 revision: 26
 updated: "08 Oct 2026 07:58"
 level_class: "Class 3"
-word_count: 752
+word_count: 749
 image: "media/nivel-es-41/Hallway.jpg"
 aliases: ["Level ES-41 - \"Dead Grassland\"", "nivel-es-41"]
 ---

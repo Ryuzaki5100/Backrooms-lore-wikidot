@@ -8,7 +8,7 @@ rating: 11
 revision: 19
 updated: "22 May 2026 14:24"
 level_class: "Class Other"
-word_count: 1023
+word_count: 1020
 image: "media/trimmed-level-143/143.jpg"
 aliases: ["(TRIMMED) Level 143 - \"The Hallowed Castle\"", "trimmed:level-143"]
 ---
@@ -35,9 +35,9 @@ aliases: ["(TRIMMED) Level 143 - \"The Hallowed Castle\"", "trimmed:level-143"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Hallowed**
 >
-> - Spiritual Presence .
-> - Highly Unsafe .
-> - High Entity Count .
+> - Spiritual Presence.
+> - Highly Unsafe.
+> - High Entity Count.
 ![[media/trimmed-level-143/143.jpg]]
 
 *A photo captured of the Hallowed Castle. Taken within The Hallowed Grounds.*

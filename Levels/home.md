@@ -8,7 +8,7 @@ rating: 68
 revision: 43
 updated: "02 Nov 2026 15:23"
 level_class: "Class ?"
-word_count: 1606
+word_count: 1603
 image: "media/home/backroomsrender3.jpg"
 aliases: ["Unnumbered Level - \"home\"", "home"]
 ---

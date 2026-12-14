@@ -8,7 +8,7 @@ rating: 90
 revision: 31
 updated: "08 Oct 2026 09:25"
 level_class: "Class 0"
-word_count: 1700
+word_count: 1697
 image: "media/level-146/level-146-image-2.png"
 aliases: ["Level 146 - \"The Tavern of Thanks\"", "level-146"]
 ---
@@ -35,9 +35,9 @@ aliases: ["Level 146 - \"The Tavern of Thanks\"", "level-146"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Safe .
-> - Secure .
-> - Friendly Entities .
+> - Safe.
+> - Secure.
+> - Friendly Entities.
 ![[media/level-146/level-146-image-2.png]]
 
 *A warm fire and a bowl of soup for everyone.*

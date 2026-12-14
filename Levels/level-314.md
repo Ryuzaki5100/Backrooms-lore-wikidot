@@ -8,7 +8,7 @@ rating: 25
 revision: 28
 updated: "16 Oct 2026 10:38"
 level_class: "Class Other"
-word_count: 469
+word_count: 466
 image: "media/level-314/2.png"
 aliases: ["Level 314 - \"The Eden Project\"", "level-314"]
 ---

@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 38
 updated: "02 Nov 2026 19:56"
-word_count: 875
+word_count: 872
 image: "media/fragment-the-hub-0/The-Hub-cc.jpeg-medium.jpg"
 aliases: ["The Hub 0", "fragment:the-hub-0"]
 ---

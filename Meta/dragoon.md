@@ -7,7 +7,7 @@ wiki_tags: ["author-page"]
 rating: 36
 revision: 81
 updated: "04 Aug 2025 04:21"
-word_count: 1300
+word_count: 1297
 image: "media/monster-9530/Untitled81_20221107115625.png"
 aliases: ["Red-eyes Dragoon", "dragoon"]
 ---
@@ -23,9 +23,9 @@ aliases: ["Red-eyes Dragoon", "dragoon"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Dragoon-Author**
 >
-> - Goofy Articles .
-> - Silly Shennanigans .
-> - Expanding Itself .
+> - Goofy Articles.
+> - Silly Shennanigans.
+> - Expanding Itself.
 ![[media/monster-9530/Untitled81_20221107115625.png]]
 
 *This was a commission made by Star Saphire 1 !! They're too Awesome.*
@@ -155,7 +155,7 @@ This section right here is a sneak peek description of my possible future articl
 <details>
 <summary>Neat lil fanarts</summary>
 
-![[media/start/Cuddlemares%20Fanart.bin]]
+![[media/start/Cuddlemares%20Fanart.webp]]
 
 *Fanart of Cuddlemares by JustaPika on Discord.*
 

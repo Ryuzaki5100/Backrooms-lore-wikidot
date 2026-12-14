@@ -8,7 +8,7 @@ rating: 58
 revision: 13
 updated: "08 Jul 2026 03:09"
 level_class: "Class ?"
-word_count: 504
+word_count: 501
 image: "media/backrooms-level6-2/neon3.jpg"
 aliases: ["Level 6.2 - \"The Neon Maze\"", "level-6-2"]
 ---

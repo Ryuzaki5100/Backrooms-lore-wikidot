@@ -8,7 +8,7 @@ rating: 75
 revision: 29
 updated: "18 Aug 2026 09:25"
 level_class: "Class Other"
-word_count: 1736
+word_count: 1733
 image: "media/ad-astra/log.png"
 aliases: ["Ad Astra", "ad-astra"]
 ---
@@ -44,9 +44,9 @@ Stop Broadcast
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Astral**
 >
-> - Cosmic Anomaly .
-> - Spacetime-Altering Properties .
-> - Potential for Celestial Lifeforms .
+> - Cosmic Anomaly.
+> - Spacetime-Altering Properties.
+> - Potential for Celestial Lifeforms.
 
 **Blip-03**, codenamed "Ad Astra" by M.E.G. researcher Dr. Hawkins for its relative proximity to multiple star clusters, is a distortion of space and time located within [[level-78|Level 78]]. It is expected to annihilate what remains of Level 78's space station following an energy wave's destruction of the station's devices on 01/19/22.
 

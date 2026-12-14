@@ -8,7 +8,7 @@ rating: 8
 revision: 9
 updated: "07 Oct 2026 14:13"
 level_class: "Class 0"
-word_count: 640
+word_count: 637
 image: "media/_external/i.imgur.com/4116039aa7-oHeAx0m.jpg"
 aliases: ["Level 17-ID - \"Balihud Hotel\"", "level-17-id"]
 ---

@@ -8,7 +8,7 @@ rating: 76
 revision: 59
 updated: "05 Aug 2026 21:10"
 level_class: "Class 2"
-word_count: 987
+word_count: 984
 image: "media/level-33/level33good.jpg"
 aliases: ["Level 33 - \"The Infinite Mall\"", "level-33"]
 ---

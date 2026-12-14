@@ -8,7 +8,7 @@ rating: 50
 revision: 27
 updated: "20 May 2026 19:30"
 level_class: "Class 2"
-word_count: 1073
+word_count: 1070
 image: "media/level-109/level109-medium.jpg"
 aliases: ["Level 109 - \"The Neon Hospital\"", "level-109"]
 ---

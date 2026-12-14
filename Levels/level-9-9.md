@@ -8,7 +8,7 @@ rating: 32
 revision: 14
 updated: "21 Aug 2026 19:52"
 level_class: "Class Other"
-word_count: 6149
+word_count: 6146
 image: "media/samedo07-3/Droneinsky.jpg"
 aliases: ["Level 9.9 - \"D-Day\"", "level-9-9"]
 ---
@@ -36,9 +36,9 @@ aliases: ["Level 9.9 - \"D-Day\"", "level-9-9"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Hunting Grounds**
 >
-> - Hostile oversight .
-> - Imminent danger at all times .
-> - Largely unfit for life .
+> - Hostile oversight.
+> - Imminent danger at all times.
+> - Largely unfit for life.
 > ### M.E.G. Notice
 >
 > ##### This sub-layer has been resurveyed due to major events; please read carefully.

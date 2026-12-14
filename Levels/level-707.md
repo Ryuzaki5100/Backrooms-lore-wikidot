@@ -8,7 +8,7 @@ rating: 55
 revision: 23
 updated: "14 Sep 2026 17:18"
 level_class: "Class 0"
-word_count: 1239
+word_count: 1236
 image: "media/pedder-original/rain-2666155_960_720.jpg"
 aliases: ["Level 707 - \"And the Rain Goes On\"", "level-707"]
 ---
@@ -24,8 +24,8 @@ aliases: ["Level 707 - \"And the Rain Goes On\"", "level-707"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Insecure .
-> - Non-interactive Entities .
+> - Insecure.
+> - Non-interactive Entities.
 
 **Level 707** is the 708th level of the Backrooms.
 

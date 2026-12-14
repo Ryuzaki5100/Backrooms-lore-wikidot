@@ -8,7 +8,7 @@ rating: 67
 revision: 37
 updated: "24 Feb 2026 06:59"
 word_count: 843
-image: "media/object-17/NewLiquidSilence"
+image: "media/object-17/NewLiquidSilence.jpg"
 aliases: ["Object 17 - \"Liquid Silence\"", "object-17"]
 ---
 
@@ -31,7 +31,7 @@ aliases: ["Object 17 - \"Liquid Silence\"", "object-17"]
 
 </details>
 
-![[media/object-17/NewLiquidSilence|A bottle of a black liquid with the lid open.]]
+![[media/object-17/NewLiquidSilence.jpg|A bottle of a black liquid with the lid open.]]
 
 *A vial of Liquid Silence recently taken out of the freezer in order to be used in silent rubber. It is already beginning to solidify.*
 
@@ -47,7 +47,7 @@ Crystal oscillators can cause a rapid pulsing electrical current that repeatedly
 
 Liquid Silence dries and becomes a black powdery material when its temperature rises above 0° Celsius. It bears a resemblance similar to charcoal powder, however it is grainier and tends to form in clumps. The powder form of Liquid Silence retains its sound absorbent properties.
 
-![[media/object-17/NewSolidSilence|A large container of black powder with some of it spilling out.]]
+![[media/object-17/NewSolidSilence.jpg|A large container of black powder with some of it spilling out.]]
 
 *The powdered form of Liquid Silence. Similar to charcoal powder, but much chunkier in nature.*
 

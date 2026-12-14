@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 15
 updated: "17 Oct 2026 12:56"
-word_count: 1273
+word_count: 1270
 image: "media/dr-andrew-pie-2/Entrance.jpg"
 aliases: ["Level 360 - \"Halls of Mercy?\"", "fragment:level-360-1"]
 ---
@@ -23,9 +23,9 @@ Level 360 - "Halls of Mercy?"
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Class Timebirth**
 >
-> - Hear .
-> - The .
-> - Truth .
+> - Hear.
+> - The.
+> - Truth.
 
 ---
 

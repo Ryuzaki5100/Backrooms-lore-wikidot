@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "_trim", "in-rewrite", "infinite", "
 rating: 35
 revision: 35
 updated: "01 Nov 2026 16:19"
-word_count: 2218
+word_count: 2214
 image: "media/level-262/Soap Bubbles With Blue Backlight.jpg"
 aliases: ["Level 262 - \"ʡ\"", "level-262"]
 ---
@@ -82,9 +82,9 @@ Hello? Is anyone there?
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Predictable .
-> - Consistent .
-> - Entity Infestation : Conceptual .
+> - Predictable.
+> - Consistent.
+> - Entity Infestation: Conceptual.
 
 ## **DESCRIPTION**
 

@@ -8,7 +8,7 @@ rating: 17
 revision: 17
 updated: "27 Aug 2026 20:41"
 level_class: "Class Deadzone"
-word_count: 1158
+word_count: 1155
 image: "media/level-607/267entrance1.jpg"
 aliases: ["Level 607 - \"Restricted Access\"", "level-607"]
 ---

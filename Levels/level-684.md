@@ -8,7 +8,7 @@ rating: 25
 revision: 12
 updated: "25 May 2025 18:20"
 level_class: "Class 0"
-word_count: 849
+word_count: 846
 image: "media/level-684/office.jpg"
 aliases: ["Level 684 - \"The Office\"", "level-684"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 684 - \"The Office\"", "level-684"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Guaranteed Exit(?) .
-> - No Environmental Hazards .
-> - No Hostile Entities .
+> - Guaranteed Exit(?).
+> - No Environmental Hazards.
+> - No Hostile Entities.
 
 The Office, more officially titled as Level 684, is a shell of its former self.
 

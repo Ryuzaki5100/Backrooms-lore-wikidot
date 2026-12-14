@@ -5,7 +5,7 @@ source_url: "https://backrooms-wiki.wikidot.com/component:level-class"
 type: "Meta"
 wiki_tags: ["class-component", "component"]
 level_class: "0"
-word_count: 437
+word_count: 428
 aliases: ["Level Class", "component:level-class"]
 ---
 
@@ -98,9 +98,9 @@ And this is how it looks like:
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: My Custom Class**
 >
-> - Maybe Safe .
-> - What .
-> - No it's NOT SAFE .
+> - Maybe Safe.
+> - What.
+> - No it's NOT SAFE.
 
 Additionally, use |white=enabled to make the text and symbol white. This would be very helpful if you choose a dark color.
 

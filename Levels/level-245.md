@@ -8,7 +8,7 @@ rating: 35
 revision: 13
 updated: "28 Feb 2026 14:58"
 level_class: "Class 2"
-word_count: 3704
+word_count: 3700
 image: "media/theme-archway-os/archway_new.png"
 aliases: ["Level 245 - \"The Sea of Shipwrecks\"", "level-245"]
 ---

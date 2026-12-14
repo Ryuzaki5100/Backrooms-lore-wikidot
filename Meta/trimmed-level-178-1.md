@@ -8,7 +8,7 @@ rating: 20
 revision: 50
 updated: "22 May 2026 14:25"
 level_class: "Class 3"
-word_count: 952
+word_count: 949
 aliases: ["(TRIMMED) Level 178.1 - \"Smaerd Otoyk\"", "trimmed:level-178-1"]
 ---
 

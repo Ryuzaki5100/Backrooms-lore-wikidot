@@ -8,7 +8,7 @@ rating: 30
 revision: 76
 updated: "18 Oct 2026 05:04"
 level_class: "Class Deadzone"
-word_count: 2738
+word_count: 2731
 image: "media/level-986/Level986.jpg"
 aliases: ["Level 986 - “Belphegor’s Nightmare”", "level-986"]
 ---
@@ -26,9 +26,9 @@ aliases: ["Level 986 - “Belphegor’s Nightmare”", "level-986"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Heaven**
 >
-> - Perfect .
-> - Safe .
-> - It’s a dream come true .
+> - Perfect.
+> - Safe.
+> - It’s a dream come true.
 
 ---
 
@@ -38,7 +38,7 @@ aliases: ["Level 986 - “Belphegor’s Nightmare”", "level-986"]
 
 
 
-FoldUnfold
+Fold
 
 Table of Contents
 
@@ -212,9 +212,9 @@ It’s all a lie. I’m going to die here. The exit swallowed Larry and revealed
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Psychological Hazard .
-> - Physical Safety Hazard .
-> - Severely Unstable .
+> - Psychological Hazard.
+> - Physical Safety Hazard.
+> - Severely Unstable.
 
 ---
 

@@ -8,7 +8,7 @@ rating: 74
 revision: 60
 updated: "09 Aug 2026 00:17"
 level_class: "Class ?"
-word_count: 2278
+word_count: 2275
 image: "media/level-666/level_666.webp"
 aliases: ["Level 666 - \"Welcome To Hell\"", "level-666"]
 ---

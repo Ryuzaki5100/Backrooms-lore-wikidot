@@ -8,7 +8,7 @@ rating: 37
 revision: 31
 updated: "07 Oct 2026 14:15"
 level_class: "Class 4"
-word_count: 2082
+word_count: 2079
 image: "media/level-218/entryway-medium.jpg"
 aliases: ["Level 218 - \"Dead Man's Mile\"", "level-218"]
 ---

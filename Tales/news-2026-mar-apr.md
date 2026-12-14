@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "news"]
 rating: 7
 revision: 11
 updated: "13 Aug 2026 18:34"
-word_count: 2261
+word_count: 2050
 image: "media/news-2025-05/banner_right.png"
 aliases: ["Mar & Apr 2026 Backrooms Report", "news-2026-mar-apr"]
 ---
@@ -16,7 +16,7 @@ aliases: ["Mar & Apr 2026 Backrooms Report", "news-2026-mar-apr"]
 
 > [!abstract] Mar & Apr 2026 Backrooms Report
 > **Type:** Tale · **Rating:** +7
-> Updated 13 Aug 2026 · rev 11 · 10 min read
+> Updated 13 Aug 2026 · rev 11 · 9 min read
 > **Tags:** `news`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/news-2026-mar-apr)
 
@@ -35,95 +35,11 @@ Rate
 
 Discussion
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-Fold
-
-Onward and Upward!
-
-[Robert Goerman](https://www.wikidot.com/user:info/robert-goerman) 19 May 2026 19:25
-
-I am so proud to be part of this amazing writing project.
-
----
-
-Your friend and colleague,
-Goerman
-[[goerman|http://backrooms-wiki.wikidot.com/goerman]]
-
-Last edited on 19 May 2026 19:29
-by [Robert Goerman](https://www.wikidot.com/user:info/robert-goerman)
-Show more
-
-**Reply**
-Options
-
-Unfold
-Onward and Upward! by [Robert Goerman](https://www.wikidot.com/user:info/robert-goerman), 19 May 2026 19:25
-
-Fold
-
-The operation done turned him into a cat
-
-[EX_xu](https://www.wikidot.com/user:info/ex-xu) 25 May 2026 08:11
-
-Enjoy your rest Preator ✌️
-
----
-
-Hey fellas watch me do this awesome backflip
-…
-I got nervous :(
-
-**Reply**
-Options
-
-Unfold
-The operation done turned him into a cat by [EX_xu](https://www.wikidot.com/user:info/ex-xu), 25 May 2026 08:11
-
-Fold
-
-Re: The operation done turned him into a cat
-
-[pnn wepm](https://www.wikidot.com/user:info/pnn-wepm) 25 May 2026 14:13
-
-He's always been a cat. Here's my proof: [https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-
-**Reply**
-Options
-
-Unfold
-Re: The operation done turned him into a cat by [pnn wepm](https://www.wikidot.com/user:info/pnn-wepm), 25 May 2026 14:13
-
-Fold
-
-Re: The operation done turned him into a cat
-
-[EX_xu](https://www.wikidot.com/user:info/ex-xu) 26 May 2026 07:42
-
-Sighhhhh, and so that ends my month streak 😞
-
----
-
-Hey fellas watch me do this awesome backflip
-…
-I got nervous :(
-
-**Reply**
-Options
-
-Unfold
-Re: The operation done turned him into a cat by [EX_xu](https://www.wikidot.com/user:info/ex-xu), 26 May 2026 07:42
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 > [!quote] Excerpt
 > Howdy again! [LaundryFan_04](https://www.wikidot.com/user:info/laundryfan-04) here with [pnn wepm](https://www.wikidot.com/user:info/pnn-wepm), and my cat who won't stop walking all over my keyboard unless I put baby sensory videos on my iPad here to deliver you the news on all the latest and greatest things that happened between March and April 2026! (and a bit of May news but shhh don't tell anyone.)

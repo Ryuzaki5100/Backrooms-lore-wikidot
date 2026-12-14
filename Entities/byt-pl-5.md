@@ -8,7 +8,7 @@ rating: 10
 revision: 10
 updated: "10 Dec 2026 15:22"
 word_count: 1098
-image: "media/byt-pl-5/bytpl5"
+image: "media/byt-pl-5/bytpl5.jpg"
 aliases: ["Entity PL-5 - \"Electric Fireflies\"", "byt-pl-5"]
 ---
 
@@ -24,7 +24,7 @@ aliases: ["Entity PL-5 - \"Electric Fireflies\"", "byt-pl-5"]
 
 #### Habitat(s): [Level PL-15](https://backrooms-wiki.wikidot.com/poziom-pl-15), [Level PL-36](https://backrooms-wiki.wikidot.com/poziom-pl-36) and other.
 
-![[media/byt-pl-5/bytpl5|Blue light in the dark.]]
+![[media/byt-pl-5/bytpl5.jpg|Blue light in the dark.]]
 
 *Photo of the Blue Electric Firefly taken by one of the P.S.C.B. members.*
 
@@ -106,7 +106,7 @@ Cite this page as:
 > **Filename:** bytpl5
 > **Author:** [LisMatis](https://www.wikidot.com/user:info/lismatis)
 > **License:** [CC BY-SA 3.0.](https://creativecommons.org/licenses/by-sa/3.0/deed.pl)
-> **Source:** [http://pl-backrooms-wiki.wikidot.com/local--files/byt-pl-5/bytpl5](media/byt-pl-5/bytpl5)
+> **Source:** [[media/byt-pl-5/bytpl5.jpg|http://pl-backrooms-wiki.wikidot.com/local--files/byt-pl-5/bytpl5]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

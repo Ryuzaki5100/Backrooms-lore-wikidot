@@ -8,7 +8,7 @@ rating: 56
 revision: 46
 updated: "02 Nov 2026 15:22"
 level_class: "Class Other"
-word_count: 1211
+word_count: 1208
 image: "media/level-400/m1nd.jpg"
 aliases: ["Level 400 - \"M1nd is s0ftwar3\"", "level-400"]
 ---
@@ -17,7 +17,7 @@ aliases: ["Level 400 - \"M1nd is s0ftwar3\"", "level-400"]
 
 > [!abstract] Level 400 - "M1nd is s0ftwar3"
 > **Type:** Level · **Class Other** · **Rating:** +56
-> Updated 02 Nov 2026 · rev 46 · 6 min read
+> Updated 02 Nov 2026 · rev 46 · 5 min read
 > **Tags:** `industrial` · `interior` · `level` · `mystery` · `to-rewrite`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-400)
 

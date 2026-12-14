@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 14
 updated: "01 Sep 2026 13:25"
-word_count: 3095
+word_count: 3091
 image: "media/fragment-level-106-1/logoplaceholder.jpg"
 aliases: ["Level 106 1", "fragment:level-106-1"]
 ---

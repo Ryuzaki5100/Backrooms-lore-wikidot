@@ -8,7 +8,7 @@ rating: 5
 revision: 59
 updated: "16 Jun 2026 05:59"
 level_class: "Class 3"
-word_count: 865
+word_count: 862
 image: "media/trimmed-level-77/interior-medium.jpg"
 aliases: ["(TRIMMED) Level 77 - \"The Underground Train\"", "trimmed:level-77"]
 ---

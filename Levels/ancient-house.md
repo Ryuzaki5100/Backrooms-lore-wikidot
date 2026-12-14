@@ -8,7 +8,7 @@ rating: 19
 revision: 34
 updated: "02 Nov 2026 15:26"
 level_class: "Class 2"
-word_count: 3916
+word_count: 3830
 image: "media/ancient-house/457px-Giovanni_Battista_Piranesi_-_Le_Carceri_d'Invenzione_-_Second_Edition_-_1761_-_03_-_The_Round_Tower_(cropped).jpg"
 aliases: ["Unnumbered Level RU - \"Ancient House\"", "ancient-house"]
 ---
@@ -17,29 +17,9 @@ aliases: ["Unnumbered Level RU - \"Ancient House\"", "ancient-house"]
 
 > [!abstract] Unnumbered Level RU - "Ancient House"
 > **Type:** Level · **Class 2** · **Rating:** +19
-> Updated 02 Nov 2026 · rev 34 · 18 min read
+> Updated 02 Nov 2026 · rev 34 · 17 min read
 > **Tags:** `a-ru` · `infinite` · `interior` · `level` · `mystery` · `surrealism` · `tragedy` · `translation`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/ancient-house)
-
-```
-.scp-image-block { margin-bottom: 4rem !important; }
-.scp-image-block > img { z-index: 2; position: relative; }
-.scp-image-block.block-right > .scp-image-caption {
-  position: absolute;
-  min-width: 300px;
-  transition: transform .2s var(--transition);
-  transition-delay: 1s;
-}
-.scp-image-block:has(img:hover) > .scp-image-caption {
-  transform: translateY(-5em);
-  transition: transform .75s var(--transition);
-}
-@media only screen and (max-width:499px;) {
-  .scp-image-block.block-right > .scp-image-caption {
-    min-width: 150px;
-  }
-}
-```
 
 > ## DISCLAIMER:
 >
@@ -52,9 +32,9 @@ aliases: ["Unnumbered Level RU - \"Ancient House\"", "ancient-house"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Unsafe .
-> - Unstable .
-> - No entities .
+> - Unsafe.
+> - Unstable.
+> - No entities.
 
 **The Ancient House** is a mysterious level within Cluster A of the Backrooms. It appears as a vast, opulent mansion composed of various halls, lobbies, and chambers designed in a Greco-Roman style. The scale of each room is enormous—its structures often exceed human height by dozens or even hundreds of times.
 

@@ -8,7 +8,7 @@ rating: 44
 revision: 61
 updated: "02 Nov 2026 15:19"
 level_class: "Class 1"
-word_count: 2999
+word_count: 2996
 image: "media/level-82/185empty.jpg"
 aliases: ["Level 82 - \"Self-Automated Trade\"", "level-82"]
 ---
@@ -24,7 +24,7 @@ aliases: ["Level 82 - \"Self-Automated Trade\"", "level-82"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - High Entity Count .
+> - High Entity Count.
 ![[media/level-82/185empty.jpg]]
 
 *Level 82 during its closing hours.*

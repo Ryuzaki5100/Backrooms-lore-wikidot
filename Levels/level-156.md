@@ -8,7 +8,7 @@ rating: 45
 revision: 28
 updated: "09 Aug 2026 22:56"
 level_class: "Class 2"
-word_count: 1967
+word_count: 1964
 image: "media/level-156/A big backstage.jpg"
 aliases: ["Level 156 - \"The Backstage\"", "level-156"]
 ---

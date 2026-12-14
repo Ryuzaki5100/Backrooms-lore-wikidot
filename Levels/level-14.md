@@ -8,7 +8,7 @@ rating: 247
 revision: 52
 updated: "07 Dec 2026 12:47"
 level_class: "Class 5"
-word_count: 710
+word_count: 707
 image: "media/level-14/paradise.jpg"
 aliases: ["Level 14 - \"Paradise\"", "level-14"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 14 - \"Paradise\"", "level-14"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Paradise**
 >
-> - Beautiful .
-> - Serene .
-> - Perfect .
+> - Beautiful.
+> - Serene.
+> - Perfect.
 ![[media/level-14/paradise.jpg]]
 
 *Isn't it pretty? You almost feel like you can reach through the photo and touch it.*

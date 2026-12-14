@@ -8,7 +8,7 @@ rating: 45
 revision: 43
 updated: "19 Nov 2026 16:45"
 level_class: "Class Psi"
-word_count: 728
+word_count: 725
 image: "media/level-74/stagefright.jpg"
 aliases: ["Level 74 - \"Stage Fright\"", "level-74"]
 ---
@@ -37,9 +37,9 @@ aliases: ["Level 74 - \"Stage Fright\"", "level-74"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Ψ**
 >
-> - Unsafe .
-> - Unsecure .
-> - Mental Hazard .
+> - Unsafe.
+> - Unsecure.
+> - Mental Hazard.
 ![[media/level-74/stagefright.jpg|stagefright.jpg]]
 
 *The stage of Level 74 when it's devoid of figures.*

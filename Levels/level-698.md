@@ -8,7 +8,7 @@ rating: 25
 revision: 45
 updated: "02 Nov 2026 19:56"
 level_class: "Class ?"
-word_count: 3525
+word_count: 3522
 image: "media/level-698/the stars above.png"
 aliases: ["Level 698 - \"The Expanse\"", "level-698"]
 ---

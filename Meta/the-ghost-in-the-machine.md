@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["author-page"]
 revision: 89
 updated: "07 Nov 2026 15:56"
-word_count: 3541
+word_count: 3537
 image: "media/the-ghost-in-the-machine/cbd.png"
 aliases: ["Level 6c75746579 - \"Hub of Mundanity\"", "the-ghost-in-the-machine"]
 ---

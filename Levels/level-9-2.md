@@ -8,7 +8,7 @@ rating: 50
 revision: 21
 updated: "08 Oct 2026 07:50"
 level_class: "Class 2"
-word_count: 960
+word_count: 957
 image: "media/noctilucian/BlackMarket2.jpg"
 aliases: ["Level 9.2 - \"Black Market\"", "level-9-2"]
 ---

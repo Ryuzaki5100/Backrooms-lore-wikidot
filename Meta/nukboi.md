@@ -98,7 +98,7 @@ well, I suppose I could show you some random pixel art I made and link some song
 <details>
 <summary>open image</summary>
 
-![[media/nukboi/Art8]]
+![[media/nukboi/Art8.gif]]
 
 *a horror gif I made because I felt like it. kinda sucks lmao.*
 

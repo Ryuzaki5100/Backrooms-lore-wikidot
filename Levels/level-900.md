@@ -8,7 +8,7 @@ rating: 56
 revision: 37
 updated: "08 Oct 2026 08:50"
 level_class: "Class 1"
-word_count: 1605
+word_count: 1602
 image: "media/gallery/bed1.png"
 aliases: ["Level 900 - \"Resting Grounds\"", "level-900"]
 ---

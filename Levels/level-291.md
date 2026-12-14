@@ -8,7 +8,7 @@ rating: 34
 revision: 20
 updated: "02 Nov 2026 15:35"
 level_class: "Class 2"
-word_count: 1490
+word_count: 1487
 image: "media/level-291/cargoship.jpg"
 aliases: ["Level 291 - \"Lost at Sea\"", "level-291"]
 ---
@@ -35,7 +35,7 @@ aliases: ["Level 291 - \"Lost at Sea\"", "level-291"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - No known entities .
+> - No known entities.
 ![[media/level-291/cargoship.jpg]]
 
 *An image of the cargo ship taken via a drone.*

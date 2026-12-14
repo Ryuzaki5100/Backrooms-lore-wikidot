@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 8
 updated: "02 Nov 2026 15:49"
-word_count: 307
+word_count: 306
 image: "media/fragment-inevitable-0/paradise.jpg"
 aliases: ["Inevitable 0", "fragment:inevitable-0"]
 ---
@@ -19,7 +19,6 @@ aliases: ["Inevitable 0", "fragment:inevitable-0"]
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/fragment:inevitable-0)
 
 ![[media/fragment-inevitable-0/paradise.jpg]]
-
 
 **We were in [[level-48|forty-eight]], having the time of our lives.**
 

@@ -8,7 +8,7 @@ rating: 51
 revision: 26
 updated: "16 Jul 2026 16:40"
 level_class: "Class 1"
-word_count: 1362
+word_count: 1359
 image: "media/archived-level-495/ferryman.jpg"
 aliases: ["(ARCHIVED) Level 495 - \"Trade in your coins for eyes.\"", "archived:level-495"]
 ---

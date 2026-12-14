@@ -8,7 +8,7 @@ rating: 71
 revision: 19
 updated: "02 Nov 2026 15:35"
 word_count: 101
-image: "media/curiosity-killed-the-cat-comic/Page 1"
+image: "media/curiosity-killed-the-cat-comic/Page 1.png"
 aliases: ["Curiosity Killed The Cat (Comic)", "curiosity-killed-the-cat-comic"]
 ---
 
@@ -20,7 +20,7 @@ aliases: ["Curiosity Killed The Cat (Comic)", "curiosity-killed-the-cat-comic"]
 > **Tags:** `action` · `featured` · `tale` · `wonder`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/curiosity-killed-the-cat-comic)
 
-![[media/curiosity-killed-the-cat-comic/Page%201|Page%201]]
+![[media/curiosity-killed-the-cat-comic/Page%201.png|Page%201]]
 
 page 1 of 41[2](https://backrooms-wiki.wikidot.com/curiosity-killed-the-cat-comic/p/2)[3](https://backrooms-wiki.wikidot.com/curiosity-killed-the-cat-comic/p/3)[4](https://backrooms-wiki.wikidot.com/curiosity-killed-the-cat-comic/p/4)[next »](https://backrooms-wiki.wikidot.com/curiosity-killed-the-cat-comic/p/2)
 

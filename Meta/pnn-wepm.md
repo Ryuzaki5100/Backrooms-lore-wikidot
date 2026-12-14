@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "author-page"]
 rating: 17
 revision: 46
 updated: "12 Dec 2026 15:02"
-word_count: 1997
+word_count: 1996
 image: "media/pnn-wepm/Ducks.jpg"
 aliases: ["The King of Ducks", "pnn-wepm"]
 ---
@@ -297,7 +297,6 @@ these are good, trust
 - [[the-jaws-of-emendation|The Jaws of Emendation]], write by [Spectre48](https://www.wikidot.com/user:info/spectre48) and [Schulzenreich](https://www.wikidot.com/user:info/schulzenreich)
 
 ![[media/pnn-wepm/Ducks.jpg|An army of ducks. They're everywhere.]]
-
 
 I'm surrounded by ducks!
 

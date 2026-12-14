@@ -8,7 +8,7 @@ rating: 37
 revision: 30
 updated: "02 Sep 2026 16:42"
 level_class: "Class Other"
-word_count: 9179
+word_count: 9176
 image: "media/level-222/222atrium.jpg"
 aliases: ["Level 222 - \"The Primary Source\"", "level-222"]
 ---
@@ -163,9 +163,9 @@ Date: 05/10/11
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Educational**
 >
-> - Safe & Secure .
-> - Constant Friendly Presence .
-> - Contained Threats .
+> - Safe & Secure.
+> - Constant Friendly Presence.
+> - Contained Threats.
 
 Level 222 is a small level, isolated from all others by conventional means and tucked into an insubstantial corner of the wider Backrooms multiverse. Once an art gallery owned by [[the-lost|the Lost]], it has spent centuries under the ownership of an immortal human and evolved into a flourishing museum.
 

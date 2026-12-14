@@ -8,7 +8,7 @@ rating: 70
 revision: 29
 updated: "02 Nov 2026 15:29"
 level_class: "Class Deadzone"
-word_count: 2246
+word_count: 2243
 image: "media/level-854/invitingroom.png"
 aliases: ["Level 854 - \"Home Sweet Home\"", "level-854"]
 ---
@@ -127,9 +127,9 @@ She wails again, a shrill, unintelligible noise. Her voice begins to distort as 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Severe Fire Hazard .
-> - Carcinogenic Atmosphere .
-> - Anomalous Entity .
+> - Severe Fire Hazard.
+> - Carcinogenic Atmosphere.
+> - Anomalous Entity.
 
 ## Description
 

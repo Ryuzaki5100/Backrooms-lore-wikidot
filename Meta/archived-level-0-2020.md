@@ -8,7 +8,7 @@ rating: 1133
 revision: 178
 updated: "07 Aug 2026 06:05"
 level_class: "Class 1"
-word_count: 865
+word_count: 862
 image: "media/level-0/OGLevel0.jpg"
 aliases: ["(ARCHIVED) Level 0 - \"Tutorial Level\"", "archived:level-0-2020"]
 ---

@@ -8,7 +8,7 @@ rating: 142
 revision: 22
 updated: "07 Aug 2026 06:08"
 level_class: "Class 5"
-word_count: 282
+word_count: 279
 image: "media/trimmed-level-909/null.png"
 aliases: ["(TRIMMED) Level 909 - \"SENSORY DEPRIVATION\"", "trimmed:level-909"]
 ---

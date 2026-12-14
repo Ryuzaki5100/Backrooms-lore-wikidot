@@ -8,7 +8,7 @@ rating: 6
 revision: 16
 updated: "10 Dec 2026 01:01"
 level_class: "Class 0"
-word_count: 749
+word_count: 746
 image: "media/cloudaswater/LC-C1 1.jpg"
 aliases: ["HOMESICK's Level C-1 Report - \"Byway\"", "level-c-1-chuckler"]
 ---

@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 6
 updated: "20 Feb 2025 20:34"
-word_count: 191
+word_count: 190
 image: "media/fragment-component-offset-timeline-2/database-fix.png"
 aliases: ["CSS Snippets", "fragment:component:offset-timeline-2"]
 ---
@@ -23,7 +23,7 @@ CSS Snippets
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Database Theme Fix  Always Uncollapsed |
+| Fold  Table of Contents  Database Theme Fix  Always Uncollapsed |
 
 
 Welcome to the super secret hideout of CSS Snippets for the component. Here you can find code made by other people to further customize this component. Good luck!

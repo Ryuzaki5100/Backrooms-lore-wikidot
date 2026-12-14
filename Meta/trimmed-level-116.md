@@ -8,7 +8,7 @@ rating: 12
 revision: 41
 updated: "22 May 2026 14:21"
 level_class: "Class 1"
-word_count: 1192
+word_count: 1189
 image: "media/trimmed-level-116/116-medium.jpg"
 aliases: ["(TRIMMED) Level 116", "trimmed:level-116"]
 ---

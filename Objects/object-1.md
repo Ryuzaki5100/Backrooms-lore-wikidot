@@ -331,7 +331,7 @@ Cite this page as:
 > **Name:** Iron bottle
 > **Author:** [XTheLock_](https://www.wikidot.com/user:info/xthelock)
 > **License:** CC BY-SA 4.0
-> **Source Link:** [https://backrooms-wiki.wikidot.com/local--files/object-1/Iron%20Bottle](media/object-1/Iron%20Bottle)
+> **Source Link:** [https://backrooms-wiki.wikidot.com/local--files/object-1/Iron%20Bottle](media/object-1/Iron%20Bottle.jpg)
 
 > **Name:** FDA Nutrition Facts Label 2016
 > **Author:** U.S. Food and Drug Administration

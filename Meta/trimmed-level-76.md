@@ -8,7 +8,7 @@ rating: 16
 revision: 45
 updated: "22 May 2026 14:34"
 level_class: "Class 4"
-word_count: 500
+word_count: 497
 image: "media/smith-machine/76.jpg"
 aliases: ["(TRIMMED) Level 76 - \"The Boundless Sewers\"", "trimmed:level-76"]
 ---

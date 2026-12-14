@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "consumable", "liquid", "object", "r
 rating: 33
 revision: 14
 updated: "10 Oct 2026 04:37"
-word_count: 2961
+word_count: 2959
 image: "media/component-class/Dülmen,_Alte_Brennerei_Löhning_--_2015_--_8677-81.jpg"
 aliases: ["Object 44 - \"Cashew Water\"", "object-44"]
 ---
@@ -41,8 +41,6 @@ UsefulnessDuration
 Majority
 
 LocationIntensity
-
-
 
 ---
 

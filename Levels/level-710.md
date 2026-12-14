@@ -8,7 +8,7 @@ rating: 78
 revision: 115
 updated: "19 May 2026 06:11"
 level_class: "Class ?"
-word_count: 2492
+word_count: 2489
 image: "media/level-710/AerialAnomaly-medium.jpg"
 aliases: ["Level 710 - \"Ring and Ruins\"", "level-710"]
 ---

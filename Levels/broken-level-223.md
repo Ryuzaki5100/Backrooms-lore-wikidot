@@ -8,7 +8,7 @@ rating: 44
 revision: 32
 updated: "22 Jul 2025 19:32"
 level_class: "Class 2"
-word_count: 1661
+word_count: 1658
 image: "media/level-223/slimyhand.jpeg"
 aliases: ["Level 223", "broken:level-223"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 223", "broken:level-223"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 𝟤**
 >
-> - Safe .
-> - Unsecure .
-> - Minimal Entity Count .
+> - Safe.
+> - Unsecure.
+> - Minimal Entity Count.
 
 ---
 

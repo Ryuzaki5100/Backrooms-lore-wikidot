@@ -8,7 +8,7 @@ rating: 11
 revision: 33
 updated: "22 May 2026 14:29"
 level_class: "Class Other"
-word_count: 1823
+word_count: 1820
 aliases: ["(TRIMMED) Level 296 - \"The SpaceScape\"", "trimmed:level-296"]
 ---
 

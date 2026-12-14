@@ -8,7 +8,7 @@ rating: 0
 revision: 9
 updated: "02 Nov 2026 15:47"
 word_count: 444
-image: "media/fragment-level-772-0/World-breacher"
+image: "media/fragment-level-772-0/World-breacher.png"
 aliases: ["World Breacher", "fragment:level-772-5"]
 ---
 
@@ -59,7 +59,7 @@ Bouuuuuh!
 >
 > ### Description
 >
-> ![[media/fragment-level-772-0/World-breacher]]
+> ![[media/fragment-level-772-0/World-breacher.png]]
 >
 > *Object 227-X*
 >

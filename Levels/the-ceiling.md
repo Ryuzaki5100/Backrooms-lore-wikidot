@@ -8,7 +8,7 @@ rating: 12
 revision: 18
 updated: "22 Nov 2026 01:10"
 level_class: "Class 0"
-word_count: 840
+word_count: 837
 image: "media/_external/s1.ax1x.com/6bffce7def-pSzI9kq.jpg"
 aliases: ["Enigmatic Level CN - \"The Ceiling\"", "the-ceiling"]
 ---

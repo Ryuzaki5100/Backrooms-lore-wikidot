@@ -8,7 +8,7 @@ rating: 20
 revision: 43
 updated: "09 May 2026 16:51"
 level_class: "Class 1"
-word_count: 2546
+word_count: 2543
 image: "media/gallery/wall1.jpg"
 aliases: ["Level 696 - \"The Infinity-Scraper\"", "level-696"]
 ---

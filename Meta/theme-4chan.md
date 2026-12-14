@@ -7,7 +7,7 @@ wiki_tags: ["_legacy_theme", "digital-theme", "theme"]
 rating: 40
 revision: 36
 updated: "02 Nov 2026 15:25"
-word_count: 2486
+word_count: 2485
 image: "media/fragment-4chan/line.png"
 aliases: ["4chan", "theme:4chan"]
 ---
@@ -78,7 +78,7 @@ To see page buttons (bottom of page), add to URL /norender/true/1.
 
 ---
 
-FoldUnfold
+Fold
 
 Table of Contents
 

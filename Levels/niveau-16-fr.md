@@ -8,7 +8,7 @@ rating: 15
 revision: 45
 updated: "02 Nov 2026 15:22"
 level_class: "Class 0"
-word_count: 1042
+word_count: 1039
 image: "media/niveau-16-fr/aquarium.avif-medium.jpg"
 aliases: ["Level 16-FR - \"Aero\"", "niveau-16-fr"]
 ---

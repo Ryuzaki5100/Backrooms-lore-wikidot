@@ -8,7 +8,7 @@ rating: 29
 revision: 37
 updated: "08 Dec 2026 19:47"
 level_class: "Class Variable"
-word_count: 3679
+word_count: 3676
 image: "media/level-135/CloudTexture08.jpg"
 aliases: ["Level 135 - \"Waking Dream\"", "level-135"]
 ---
@@ -33,9 +33,9 @@ aliases: ["Level 135 - \"Waking Dream\"", "level-135"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Variable**
 >
-> - Mysterious Properties .
-> - Scarce Information .
-> - Sudden Changes in Environment .
+> - Mysterious Properties.
+> - Scarce Information.
+> - Sudden Changes in Environment.
 
 #### **Description**
 
@@ -369,7 +369,7 @@ Cite this page as:
 > **Filename:** Dome.jpg
 > **Author:** [CutTheBirch](https://www.wikidot.com/user:info/cutthebirch)
 > **License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/mc-crafter-24-7/Dome.jpg](media/mc-crafter-24-7/Dome.jpg)
+> **Source Link:** [[media/mc-crafter-24-7/Dome.jpg|http://backrooms-sandbox-2.wikidot.com/local--files/mc-crafter-24-7/Dome.jpg]]
 > **Derivative of:** [[media/mc-crafter-24-7/MorningSky.jpg|MorningSky.jpg]] by [MC_Crafter_24_7](https://www.wikidot.com/user:info/mc-crafter-24-7) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)) and [Perlan (the Pearl) - Reykjavik, Iceland, on a late afternoon](https://www.flickr.com/photos/45713725@N00/3869089202) by O Palsson ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0))
 
 > **Filename:** InTheClouds.jpg

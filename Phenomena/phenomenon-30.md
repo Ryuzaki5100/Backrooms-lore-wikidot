@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "featured", "john-rhineh
 rating: 31
 revision: 37
 updated: "09 Dec 2026 19:41"
-word_count: 1448
+word_count: 1446
 image: "media/phenomenon-30/DSC00148.JPG"
 aliases: ["Phenomenon 30 - \"Orbs\"", "phenomenon-30"]
 ---
@@ -38,8 +38,6 @@ Varies
 
 
 Variable
-
-
 
 
 #### A Mysterious Death

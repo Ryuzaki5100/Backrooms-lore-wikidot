@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 20
 updated: "02 Nov 2026 15:34"
-word_count: 1029
+word_count: 1026
 image: "media/fragment-collab-pogsitive-0/799px-R'as_Al-matn_pine_forest-Lebanon.jpg"
 aliases: ["M.E.G. Section", "fragment:level-807-0"]
 ---

@@ -8,7 +8,7 @@ rating: 7
 revision: 44
 updated: "07 Aug 2026 13:21"
 level_class: "Class 1"
-word_count: 592
+word_count: 589
 image: "media/gallery/Hallway2.jpg"
 aliases: ["(TRIMMED) Level 356 - \"Twisted Halls\"", "trimmed:level-356"]
 ---

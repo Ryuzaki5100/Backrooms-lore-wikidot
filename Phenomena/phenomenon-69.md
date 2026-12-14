@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "comedy", "phenomenon"]
 rating: 35
 revision: 38
 updated: "20 Aug 2026 22:37"
-word_count: 1265
+word_count: 1263
 image: "media/phenomenon-69/toilet.jpg"
 aliases: ["Phenomenon 69 - \"Plumbing\"", "phenomenon-69"]
 ---
@@ -33,8 +33,6 @@ Seconds
 
 
 Nil
-
-
 
 
 ![[media/phenomenon-69/toilet.jpg|Cool toilet]]

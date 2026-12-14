@@ -8,7 +8,7 @@ rating: 33
 revision: 31
 updated: "17 May 2026 11:47"
 level_class: "Class 3"
-word_count: 1252
+word_count: 1249
 image: "media/level-252/mirror-observatory.jpg"
 aliases: ["Level 252 - \"Totally Symmetrical\"", "level-252"]
 ---
@@ -144,7 +144,7 @@ Cite this page as:
 > **Name:** mirror observatory
 > **Author:** [Pytho](https://www.wikidot.com/user:info/pytho)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-252/mirror-observatory.jpg](media/level-252/mirror-observatory.jpg)
+> **Source Link:** [[media/level-252/mirror-observatory.jpg|https://backrooms-wiki.wdfiles.com/local--files/level-252/mirror-observatory.jpg]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

@@ -8,7 +8,7 @@ rating: 42
 revision: 59
 updated: "24 Oct 2026 17:08"
 level_class: "Class 4"
-word_count: 2173
+word_count: 2170
 image: "media/level-129/Forest-medium.jpg"
 aliases: ["Level 129 - \"The White Forest\"", "level-129"]
 ---

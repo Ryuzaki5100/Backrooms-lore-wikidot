@@ -79,7 +79,7 @@ aliases: ["(TRIMMED) The Society of Mad Lads, Gamer Chads, and Him-Bros", "trimm
 
 ## **Description**
 
-![[media/kai4christ/Mad%20Lads.png]]
+![[media/kai4christ/Mad%20Lads.jpg]]
 
 *Society Members (from left to right) Tad, Brad and Jad pose for a photo.*
 
@@ -112,7 +112,7 @@ Though the M.E.G. (which they erroneously refer to as "the Mega Force") has offe
 
 ## **Origin**
 
-![[media/kai4christ/Mad%20Lad%20Sofa.png]]
+![[media/kai4christ/Mad%20Lad%20Sofa.jpg]]
 
 *The Society's infamous sofa, photographed in their home on Level 11.*
 

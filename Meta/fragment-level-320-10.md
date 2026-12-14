@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: []
 revision: 19
 updated: "02 Nov 2026 15:35"
-word_count: 8115
+word_count: 8112
 image: "media/fragment-level-320-10/smolmeod.png"
 aliases: ["fragment:level-320-10"]
 ---
@@ -123,9 +123,9 @@ Level 320 - "Entertainland"
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Inhabited**
 >
-> - Safe .
-> - Sustained Economy .
-> - No Harmful Entities .
+> - Safe.
+> - Sustained Economy.
+> - No Harmful Entities.
 
 ## Description
 

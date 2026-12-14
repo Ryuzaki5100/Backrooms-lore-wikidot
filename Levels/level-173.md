@@ -8,7 +8,7 @@ rating: 24
 revision: 43
 updated: "23 Jan 2026 13:07"
 level_class: "Class 4"
-word_count: 789
+word_count: 786
 image: "media/level-173/cavecc.jpg"
 aliases: ["Level 173 - \"Watery Grave Caves\"", "level-173"]
 ---

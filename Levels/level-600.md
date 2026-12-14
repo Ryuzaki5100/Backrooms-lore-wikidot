@@ -8,7 +8,7 @@ rating: 48
 revision: 68
 updated: "05 Oct 2026 11:36"
 level_class: "Class Other"
-word_count: 1200
+word_count: 1197
 image: "media/level-600/Parcheggio.png"
 aliases: ["Level 600 - \"Blank Space\"", "level-600"]
 ---

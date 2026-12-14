@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 0
 revision: 22
 updated: "02 Nov 2026 15:33"
-word_count: 1248
+word_count: 1245
 image: "media/_external/live.staticflickr.com/99f65bb2e9-49680513421_6d203b0082_b.jpg"
 aliases: ["Level 171 - \"A Grand Illusion\"", "fragment:level-171-0"]
 ---

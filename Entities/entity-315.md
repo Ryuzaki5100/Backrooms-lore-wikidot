@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "animalistic", "bittersw
 rating: 22
 revision: 26
 updated: "26 Jul 2026 23:54"
-word_count: 1262
+word_count: 1114
 image: "media/entity-315/sweet-summer.png"
 aliases: ["Entity 315 - \"Hearseflies\"", "entity-315"]
 ---
@@ -16,60 +16,9 @@ aliases: ["Entity 315 - \"Hearseflies\"", "entity-315"]
 
 > [!abstract] Entity 315 - "Hearseflies"
 > **Type:** Entitie · **Rating:** +22
-> Updated 26 Jul 2026 · rev 26 · 6 min read
+> Updated 26 Jul 2026 · rev 26 · 5 min read
 > **Tags:** `animalistic` · `bittersweet` · `entity` · `featured` · `friendly` · `m.e.g.`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/entity-315)
-
-<details>
-<summary>+ Theme Code</summary>
-
-```
-:root {
-    /*=== S-CSS-P ===*/
-    --theme-base: "black-highlighter";
-    --theme-id: "nuterminal";
-    --theme-name: "NuTerminal Theme";
-
-    /*=== Colors ===*/
-
-    --swatch-background: var(--black-monochrome);
-    --swatch-primary: var(--light-gray-monochrome);
-    --swatch-primary-darker: var(--dark-gray-monochrome);
-    --swatch-primary-darkest: var(--dark-gray-monochrome);
-    --swatch-border-color: var(--white-monochrome);
-
-    --swatch-text-dark: var(--black-monochrome);
-    --swatch-text-light: var(--white-monochrome);
-    --swatch-text-general: var(--swatch-text-light);
-    --swatch-important-text: var(--pale-accent);
-
-    --swatch-menubg-color: var(--dark-gray-monochrome);
-    --swatch-menubg-light-color: var(--light-gray-monochrome);
-    --swatch-menubg-medium-color: var(--gray-monochrome);
-    --swatch-menubg-medium-dark-color: var(--gray-monochrome);
-    --swatch-menubg-dark-color: var(--dark-gray-monochrome);
-    --swatch-menubg-black-color: var(--black-monochrome);
-    --swatch-menubg-hover-color: var(--gray-monochrome);
-
-    --swatch-menutxt-dark-color: var(--black-monochrome);
-    --swatch-menutxt-light-color: var(--white-monochrome);
-    --swatch-menutxt-general-color: var(--swatch-menutxt-light-color);
-    --sideblock-heading-text-color: var(--swatch-menutxt-general-color);
-
-    --swatch-secondary-color: var(--gray-monochrome);
-    --swatch-tertiary-color: var(--pale-gray-monochrome);
-    --swatch-alternate-color: var(--gray-monochrome);
-
-    --swatch-text-secondary-color: var(--white-monochrome);
-    --swatch-text-tertiary-color: var(--white-monochrome);
-}
-
-#page-content .licensebox .collapsible-block-link {
-  color: rgb(255, 255, 255);
-}
-```
-
-</details>
 
 ---
 
@@ -120,7 +69,6 @@ The first recorded documentation of hearseflies comes from the UEC raid on MEG b
 […] I must have sat with them for a while.
 
 ![[media/entity-315/hello-willow.png]]
-
 
 Raid ended at midday. The others burned out minutes prior.
 

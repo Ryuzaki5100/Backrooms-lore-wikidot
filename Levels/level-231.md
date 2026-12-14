@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "b.b.a.r.",
 rating: 43
 revision: 29
 updated: "24 Aug 2026 12:39"
-word_count: 1836
+word_count: 1833
 image: "media/collab-univ-wise-explorer-6/5.jpg"
 aliases: ["Level 231 - \"The City of Resources\"", "level-231"]
 ---
@@ -37,9 +37,9 @@ aliases: ["Level 231 - \"The City of Resources\"", "level-231"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Under Construction**
 >
-> - Safe .
-> - Restricted .
-> - Renovation in process .
+> - Safe.
+> - Restricted.
+> - Renovation in process.
 ![[media/collab-univ-wise-explorer-6/5.jpg]]
 
 *A picture of Level 231 upon its initial discovery and colonization.*

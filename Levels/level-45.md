@@ -8,7 +8,7 @@ rating: 41
 revision: 34
 updated: "19 May 2026 05:45"
 level_class: "Class 1"
-word_count: 653
+word_count: 650
 image: "media/level-45/FC_render2.jpg"
 aliases: ["Level 45 - \"Abyss Inc.\"", "level-45"]
 ---

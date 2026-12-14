@@ -8,7 +8,7 @@ rating: 61
 revision: 62
 updated: "06 Sep 2026 11:27"
 level_class: "Class ?"
-word_count: 1352
+word_count: 1349
 image: "media/level-227/Light.jpg"
 aliases: ["Level 227 - \"Megaflora\"", "level-227"]
 ---

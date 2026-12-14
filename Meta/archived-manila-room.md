@@ -8,7 +8,7 @@ rating: 112
 revision: 32
 updated: "09 Aug 2026 03:59"
 level_class: "Class 0"
-word_count: 1018
+word_count: 1015
 image: "media/archived-manila-room/ManilaRoom.jpg"
 aliases: ["(ARCHIVED) The Manila Room", "archived:manila-room"]
 ---
@@ -36,7 +36,7 @@ aliases: ["(ARCHIVED) The Manila Room", "archived:manila-room"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 0**
 >
-> - Devoid of Hostile Entities .
+> - Devoid of Hostile Entities.
 ![[media/archived-manila-room/ManilaRoom.jpg]]
 
 *An image of The Manila Room .*

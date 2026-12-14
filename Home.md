@@ -4,7 +4,7 @@
 
 ### A wanderer's field guide to the places between reality
 
-**3,305 pages** · **5,531,415 words** · **9,645 images and files**
+**3,305 pages** · **5,062,693 words** · **9,593 images and files**
 
 </div>
 
@@ -45,7 +45,16 @@
 
 ## Canon trails
 
-*Canon pages will appear after the crawl.*
+- [[black-knights|Black Knights]]
+- [[cov-canon-hub|Cov Canon Hub]]
+- [[decay-canon-hub|Decay Canon Hub]]
+- [[desolation-canon-hub|Desolation Canon Hub]]
+- [[frontrooms-canon|Frontrooms Canon]]
+- [[industrialization-canon-hub|INDUSTRIALIZATION CANON]]
+- [[multiverse-canon|Multiverse Canon]]
+- [[origins|Origins]]
+- [[pantheon-hub|Pantheon Hub]]
+- [[simulation-canon|Simulation Canon]]
 
 ## A note on names
 

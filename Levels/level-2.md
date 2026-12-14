@@ -8,7 +8,7 @@ rating: 56
 revision: 93
 updated: "18 Oct 2026 05:03"
 level_class: "Class 3"
-word_count: 8547
+word_count: 8544
 image: "media/level-2/2first.jpg"
 aliases: ["Level 2 - \"Abandoned Utility Halls\"", "level-2"]
 ---

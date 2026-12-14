@@ -7,7 +7,7 @@ wiki_tags: ["_licensebox tag", "aesthetic-theme", "theme"]
 rating: 27
 revision: 9
 updated: "03 Jan 2025 10:27"
-word_count: 8943
+word_count: 8941
 image: "media/theme-reyday-deep-sea/Twix.jpg"
 aliases: ["Deep Sea", "theme:deep-sea"]
 ---
@@ -22,7 +22,7 @@ aliases: ["Deep Sea", "theme:deep-sea"]
 
 |  |
 | --- |
-| FoldUnfold  Table of Contents  Pacifico  Header  Header  Header  Header  Header  Header  Component Base:  How to Use the License Box  Step 1:  Step 1.5 (optional):  Step 2  Step 3 (optional):  Handling Derivatives  Derivatives in the Licensebox  Example  What if I didn't add anything?  This is the actual component, ignore it: |
+| Fold  Table of Contents  Pacifico  Header  Header  Header  Header  Header  Header  Component Base:  How to Use the License Box  Step 1:  Step 1.5 (optional):  Step 2  Step 3 (optional):  Handling Derivatives  Derivatives in the Licensebox  Example  What if I didn't add anything?  This is the actual component, ignore it: |
 
 --dull-accent
 67, 85, 128
@@ -842,7 +842,6 @@ You can also use this handy box-ify-er to make the process simpler:
 - Do not copy or move the ===== elements. Only have one pair, and place that pair below and above the includes.
 
 ![[media/component-license-box/guide1.png|Comparison between two licenceboxes with licenses given for two images. The first has a blank space separating the two with a green tick next to it and the word "right". The second has five equals separating the two with a red x next to it and the word "wrong".]]
-
 
 ### **Step 2**
 

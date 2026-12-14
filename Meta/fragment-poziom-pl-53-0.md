@@ -6,7 +6,7 @@ type: "Meta"
 wiki_tags: ["fragment"]
 revision: 4
 updated: "15 Nov 2025 18:01"
-word_count: 1031
+word_count: 1028
 image: "media/_external/i.imgur.com/9ec1de7991-QlaRd7E.jpeg"
 aliases: ["Poziom Pl 53 0", "fragment:poziom-pl-53-0"]
 ---

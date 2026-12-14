@@ -8,7 +8,7 @@ rating: 43
 revision: 62
 updated: "02 Nov 2026 15:19"
 level_class: "Class 1"
-word_count: 840
+word_count: 837
 image: "media/trimmed-level-108/complex.jpg"
 aliases: ["(TRIMMED) Level 108 - \"Spire Complex\"", "trimmed:level-108"]
 ---

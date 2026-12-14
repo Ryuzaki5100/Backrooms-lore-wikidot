@@ -8,7 +8,7 @@ rating: 25
 revision: 35
 updated: "22 May 2026 14:25"
 level_class: "Class 2"
-word_count: 768
+word_count: 765
 image: "media/_external/i.imgur.com/a0f46157d2-oszfaFo.jpg"
 aliases: ["(TRIMMED) Level 183 - \"Clean Sewers\"", "trimmed:level-183"]
 ---

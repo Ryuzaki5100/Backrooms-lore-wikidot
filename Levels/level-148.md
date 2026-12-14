@@ -8,7 +8,7 @@ rating: 92
 revision: 85
 updated: "18 Oct 2026 05:03"
 level_class: "Class Other"
-word_count: 4572
+word_count: 4569
 image: "media/level-148/Decs. Photo"
 aliases: ["Level 148 - \"The Living Level\"", "level-148"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 148 - \"The Living Level\"", "level-148"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 5b**
 >
-> - Unsafe .
-> - Unsecure .
-> - Environmental Dangers .
+> - Unsafe.
+> - Unsecure.
+> - Environmental Dangers.
 
 **Level 148** is the 149th level of the Backrooms.
 
@@ -56,7 +56,7 @@ It can also manifest trick escapes in the form of [[entity-400|Mimics]], which i
 
 ### The Flood
 
-![[media/gallery/water1]]
+![[media/gallery/water1.png]]
 
 *A photo of Outcome #1 before the photographer's demise.*
 
@@ -64,7 +64,7 @@ The Flood has 2 possible outcomes. In the first, a flood seems to engulf whateve
 
 ### The Squeeze
 
-![[media/level-148/Squeeze]]
+![[media/level-148/Squeeze.png]]
 
 *A photo taken during a Squeeze.*
 

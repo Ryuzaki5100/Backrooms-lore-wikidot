@@ -8,7 +8,7 @@ rating: 46
 revision: 29
 updated: "20 Nov 2026 11:24"
 level_class: "Class Other"
-word_count: 2133
+word_count: 2130
 image: "media/level-36-1/cabin-medium.jpg"
 aliases: ["Level 36.1 - \"Astral Airplane\"", "level-36-1"]
 ---
@@ -39,9 +39,9 @@ aliases: ["Level 36.1 - \"Astral Airplane\"", "level-36-1"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Aleph**
 >
-> - Safe .
-> - Virtual Existence .
-> - Extreme Time Dilation .
+> - Safe.
+> - Virtual Existence.
+> - Extreme Time Dilation.
 
 ## Boarding
 

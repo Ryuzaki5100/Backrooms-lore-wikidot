@@ -8,7 +8,7 @@ rating: 37
 revision: 35
 updated: "02 Nov 2026 19:57"
 level_class: "Class 2"
-word_count: 1572
+word_count: 1569
 image: "media/level-251/Level251b-medium.jpg"
 aliases: ["Level 251 - \"Love Ride\"", "level-251"]
 ---
@@ -136,7 +136,7 @@ The theme "Forevermore" was made by [TrailmixNCocoa](https://www.wikidot.com/use
 
 « [[level-250|Level 250]] | Level 251 | [[level-252|Level 252]] »
 
-![[media/level-251/Entity251a|Entity251a]]
+![[media/level-251/Entity251a.jpg|Entity251a]]
 
 
 

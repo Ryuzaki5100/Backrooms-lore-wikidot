@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 1
 revision: 7
 updated: "24 Jul 2026 17:34"
-word_count: 1267
+word_count: 1265
 image: "media/oneiroscape/Laurelhurst_Neighborhood,_Portland_-_DPLA_-_2ea3d0d827f8b34db91ae8d75794d856.jpg"
 aliases: ["Oneiroscape 1", "fragment:oneiroscape-1"]
 ---
@@ -29,10 +29,7 @@ Oneiroscape's main feature is its plane of existence. Indeed, the entire level e
 Oneiric Form
 The Oneiric Form corresponds to the dream in which Morpheus has evolved since time immemorial. The level appears reminiscent of a town from the last century, surrounded by possibly endless green hills. The sky is blue every day, never giving way to bad weather. The Oneiric Form is not reachable by any means, because it is now an immaterial place, existing outside of reality itself. As the inhabitants of this city are extensions of Ra'ev's will, they possess no will of their own and act more link mindless onlookers, similar to individuals in a human dream. All of them show an everlasting joy, always being kind and happy, with no ounce of anger or sadness existing within them. The only truly living, conscious being is Morpheus, who has inhabited the dream version of the level for an unknown period of time, but which may well be centuries old. Indeed, time doesn't move as slow as in the rest of the Backrooms. Morpheus reported in found documents that he perceived human evolution as extremely slow, compared to the time he spent into the dream.
 
-![[media/oneiroscape/Laurelhurst_Neighborhood,_Portland_-_DPLA_-_2ea3d0d827f8b34db91ae8d75794d856.jpg|A bright neighborhood with green grass and clear sky]]
-
-
-![[media/fragment-oneiroscape-1/-medium.jpg]]
+![[media/oneiroscape/Laurelhurst_Neighborhood,_Portland_-_DPLA_-_2ea3d0d827f8b34db91ae8d75794d856.jpg|A bright neighborhood with green grass and clear sky]]![[media/fragment-oneiroscape-1/-medium.jpg]]
 
 For centuries, Morpheus evolved in the dream without any memory of his past life, believing the level to be real. Although many red flags could exist, just as in a classic dream, he apparently took no notice of them. It was only after what is supposed to be several centuries of living and interacting with the same people that, as Morpheus became more prominent in the city through his voluntary work, the "central figure" began to realize that something was wrong. Over the course of several months, a series of symptoms developed, including :
 
@@ -49,7 +46,6 @@ Even when Morpheus became conscious, the dream continued uninterrupted. The nota
 Former Form
 
 ![[media/oneiroscape/Capture%20d%E2%80%99%C3%A9cran%202026-07-20%20202908.png|A monochrome picture of a desolate landscape]]
-
 
 Little is known about the Former Form of Oneiroscape. It is certain, however, that the level took the form of a desolate land, harboring almost no life and perpetually in a polluted state, with clouds of dust almost permanently obscuring natural light. The town of the dream is also there, but in a destroyed form, with most building being demolished. The only structure with any semblance of life was a small house bordered by a tiny garden, in which Morpheus lived with his cat.
 

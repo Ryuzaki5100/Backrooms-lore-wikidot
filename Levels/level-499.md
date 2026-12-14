@@ -8,7 +8,7 @@ rating: 42
 revision: 28
 updated: "19 May 2026 14:50"
 level_class: "Class 1"
-word_count: 1719
+word_count: 1716
 image: "media/level-499/level-499.jpg"
 aliases: ["Level 499 - \"Terrestrial Paradise\"", "level-499"]
 ---

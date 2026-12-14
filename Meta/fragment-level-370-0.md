@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 rating: 2
 revision: 43
 updated: "02 Nov 2026 15:23"
-word_count: 3910
+word_count: 3907
 image: "media/fragment-level-370-0/307table.jpg"
 aliases: ["Level 370 0", "fragment:level-370-0"]
 ---

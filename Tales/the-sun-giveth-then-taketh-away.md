@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "bittersweet", "blackout-canon", "
 rating: 17
 revision: 8
 updated: "01 Jan 2025 01:51"
-word_count: 1997
+word_count: 1996
 image: "media/start/The sun giveth, then taketh away.webp"
 aliases: ["The sun giveth then taketh away", "the-sun-giveth-then-taketh-away"]
 ---
@@ -22,8 +22,7 @@ aliases: ["The sun giveth then taketh away", "the-sun-giveth-then-taketh-away"]
 
 > [!quote] Excerpt
 > **The Sun Gives**
-![[media/start/The%20sun%20giveth,%20then%20taketh%20away.bin]]
-
+![[media/start/The%20sun%20giveth,%20then%20taketh%20away.webp]]
 
 Before everything occurred-before I even fell into the Backrooms-I often watched the stars
 

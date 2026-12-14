@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "anamnêsis", "bittersweet", "featured", "surr
 rating: 27
 revision: 14
 updated: "13 Aug 2026 18:27"
-word_count: 1191
+word_count: 722
 image: "media/putrid/url-medium.jpg"
 aliases: ["PUTRID", "putrid"]
 ---
@@ -16,7 +16,7 @@ aliases: ["PUTRID", "putrid"]
 
 > [!abstract] PUTRID
 > **Type:** Tale · **Rating:** +27
-> Updated 13 Aug 2026 · rev 14 · 5 min read
+> Updated 13 Aug 2026 · rev 14 · 3 min read
 > **Tags:** `anamnêsis` · `bittersweet` · `featured` · `surrealism` · `tale` · `tragedy`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/putrid)
 
@@ -35,137 +35,11 @@ Rate
 
 Discussion
 
-Show Comments
-
 Hide All Comments
 Unfold All
 Fold All
 
-Fold
-
-[BitterVault](https://www.wikidot.com/user:info/bittervault) 07 May 2026 13:20
-
-Hey
-
-**Reply**
-Options
-
-Unfold
- by [BitterVault](https://www.wikidot.com/user:info/bittervault), 07 May 2026 13:20
-
-Fold
-
-+1
-
-[Light_Nate](https://www.wikidot.com/user:info/light-nate) 07 May 2026 13:56
-
-But I don’t know how I feel about the big text.
-
-**Reply**
-Options
-
-Unfold
-+1 by [Light_Nate](https://www.wikidot.com/user:info/light-nate), 07 May 2026 13:56
-
-Fold
-
-+1
-
-[Wynths](https://www.wikidot.com/user:info/wynths) 07 May 2026 21:20
-
-definitely prefer this one over byte — while I felt that byte indulged too much in surrealist language to the detriment of expressing a difficult-to-communicate idea (which I view as the main appeal of surrealism, corruption of meaning through corruption of semiotics), I think this piece does a much better job just being an exercise in surrealist prose while also including a story at the end through the handwritten note and the introduction of our character's non-altered voice.
-
-it really makes you wonder what the fuck happened in the forest (nothing good that's for sure) that would make Melanie so hurt mentally. who is "he", and does he have relation to the speaker in the surrealist section and the allusions to Christ-esque omniscience (particularly the parallelism between Jeremiah 1:5 and the 2nd/3rd paragraphs of the piece.) much better job with the second entry into this informal series, and I will be looking forward to new content.
-
-**Reply**
-Options
-
-Unfold
-+1 by [Wynths](https://www.wikidot.com/user:info/wynths), 07 May 2026 21:20
-
-Fold
-
-Re: +1
-
-![[media/_external/www.wikidot.com/060b62ba97-a16.png]](account deleted) 08 May 2026 13:23
-
-thank u sm for the meaningful critique. it means a lot truly, and thank u for the honesty ill try to replicate the feel of this page with my next as well
-
----
-
-stan red velvet
-
-**Reply**
-Options
-
-Unfold
-Re: +1 by ![[media/_external/www.wikidot.com/060b62ba97-a16.png]](account deleted), 08 May 2026 13:23
-
-Fold
-
-[Pearbranch](https://www.wikidot.com/user:info/pearbranch) 13 May 2026 07:25
-
-서로 좋아 죽는 바보 - The fools that die because they love each other
-
----
-
-@pearbranch14823
-
-**Reply**
-Options
-
-Unfold
- by [Pearbranch](https://www.wikidot.com/user:info/pearbranch), 13 May 2026 07:25
-
-Fold
-
-Oh yeah
-
-[VivamusLudio](https://www.wikidot.com/user:info/vivamusludio) 04 Jun 2026 17:10
-
-I can't pretend to fully understand what is actually going on here (love that). There are mysteries, there are questions, and there are connections that I can't quite make yet. Once again, the atmosphere was great and I liked how you built the dread progressively and just never stopped. I also really liked a lot of the wording chosen and the language used in general, might steal some of it for myself lol. Everything really comes together in service of the #themes. So yeah, safe to say, I'll be awaiting whatever comes next. +1
-
-**Reply**
-Options
-
-Unfold
-Oh yeah by [VivamusLudio](https://www.wikidot.com/user:info/vivamusludio), 04 Jun 2026 17:10
-
-Fold
-
-[AgentGalactic](https://www.wikidot.com/user:info/agentgalactic) 06 Jul 2026 19:43
-
-hello
-
-**Reply**
-Options
-
-Unfold
- by [AgentGalactic](https://www.wikidot.com/user:info/agentgalactic), 06 Jul 2026 19:43
-
-Fold
-
-hello
-
-![[media/_external/www.wikidot.com/060b62ba97-a16.png]](account deleted) 07 Jul 2026 00:26
-
-hello
-
----
-
-stan red velvet
-
-**Reply**
-Options
-
-Unfold
-hello by ![[media/_external/www.wikidot.com/060b62ba97-a16.png]](account deleted), 07 Jul 2026 00:26
-
 Add a New Comment
-
-Permanent Link
-Edit
-Delete
 
 ###### [[byte|서로 좋아 죽는 바보]]
 

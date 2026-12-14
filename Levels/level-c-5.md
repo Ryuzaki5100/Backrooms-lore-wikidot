@@ -8,7 +8,7 @@ rating: 13
 revision: 12
 updated: "08 Oct 2026 07:57"
 level_class: "Class 0"
-word_count: 732
+word_count: 726
 image: "media/level-c-5/IMG_20220129_175821.jpg"
 aliases: ["Level C-5 - \"Vibrant Colors\"", "level-c-5"]
 ---

@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "behaviour-affecting", "folklorecon2
 rating: 28
 revision: 9
 updated: "21 May 2026 07:22"
-word_count: 138
+word_count: 136
 image: "media/_external/commons.wikimedia.org/87decdac52-File-Asesinato_de_Andreina_Farías_1.png"
 aliases: ["Phenomenon 71 - \"The Counting Plague\"", "phenomenon-71"]
 ---
@@ -33,10 +33,6 @@ No Results Found.
 No Results Found.
 
 ## **SEARCH RESULTS:** Phenomenon 71
-
-0c708fb290cb70cec770c9e5094a3e60_1797185592
-
-014a997b8aa01c02ba6fc3fc8ae6b200_1797185592
 
 <details>
 <summary>Login</summary>

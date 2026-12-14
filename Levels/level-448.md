@@ -8,7 +8,7 @@ rating: 51
 revision: 15
 updated: "02 Jun 2026 21:31"
 level_class: "Class 0"
-word_count: 1274
+word_count: 1271
 image: "media/level-448/penitentiary.jpg"
 aliases: ["Level 448 - \"Penitentiary\"", "level-448"]
 ---

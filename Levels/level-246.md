@@ -8,7 +8,7 @@ rating: 55
 revision: 104
 updated: "09 Dec 2026 20:01"
 level_class: "Class Other"
-word_count: 3875
+word_count: 3872
 image: "media/level-246/LevelMap.jpg"
 aliases: ["Level 246 - \"Dinosaur Alley\"", "level-246"]
 ---
@@ -40,9 +40,9 @@ aliases: ["Level 246 - \"Dinosaur Alley\"", "level-246"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: omega**
 >
-> - Hidden Information .
-> - Temporal Anomalies .
-> - Mysterious Properties .
+> - Hidden Information.
+> - Temporal Anomalies.
+> - Mysterious Properties.
 
 #### **Description**
 
@@ -242,7 +242,7 @@ The **One** of the Divine Path switched forms as easily as changing channels on 
 
 Jimmy Stewart appeared on the silver screen as the illusion morphed into an outdoor drive-in movie theater at night. Anne immediately recognized the "drafty old house" at 320 Sycamore Street in Bedford Falls, New York. Stewart's character, George Bailey, from the 1946 film *It's a Wonderful Life*, needed no introduction. Bailey was the iconic epitome of honesty and sacrifice. In a dream come true, Anne Dunne's favorite character from her favorite movie smiled and told her, "You are here to learn about the Backrooms, about me, and about you."
 
-![[media/level-246/Replacement.png]]
+![[media/level-246/Replacement.jpg]]
 
 *Divine Path ( Artist Interpretation ) M.E.G. Archives*
 

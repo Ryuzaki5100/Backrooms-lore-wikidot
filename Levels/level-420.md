@@ -8,7 +8,7 @@ rating: 91
 revision: 43
 updated: "02 Nov 2026 15:23"
 level_class: "Class Other"
-word_count: 2301
+word_count: 2298
 image: "media/level-420/zone.jpg"
 aliases: ["Level 420 - \"The Frozen Lake\"", "level-420"]
 ---

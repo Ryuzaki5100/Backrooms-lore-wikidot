@@ -8,7 +8,7 @@ rating: 18
 revision: 23
 updated: "22 May 2026 14:22"
 level_class: "Class ?"
-word_count: 1564
+word_count: 1561
 image: "media/trimmed-level-123/haunted-house.jpg"
 aliases: ["(TRIMMED) Level 123 - \"Haunted House\"", "trimmed:level-123"]
 ---

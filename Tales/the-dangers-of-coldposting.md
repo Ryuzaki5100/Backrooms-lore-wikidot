@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "comedy", "eyes-of-argos", "joke-entry", "leve
 rating: 21
 revision: 7
 updated: "13 Oct 2026 18:09"
-word_count: 2146
+word_count: 2143
 image: "media/eyesofargos/image (1).png"
 aliases: ["Didn't your parents ever teach you about the dangers of coldposting?", "the-dangers-of-coldposting"]
 ---
@@ -43,9 +43,9 @@ To read this page, you must agree to have:
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: deadzone**
 >
-> - Pitch black .
-> - Inhabitable but habitable anyway .
-> - Smiles everywhere .
+> - Pitch black.
+> - Inhabitable but habitable anyway.
+> - Smiles everywhere.
 
 ## **Description:**
 

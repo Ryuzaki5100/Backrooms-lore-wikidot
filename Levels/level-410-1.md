@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "featured",
 rating: 26
 revision: 33
 updated: "07 Oct 2026 18:16"
-word_count: 1535
+word_count: 1385
 image: "media/level-410-1/basement.jpg"
 aliases: ["Level 410.1 - \"A Perfectly Abnormal Basement\"", "level-410-1"]
 ---
@@ -16,67 +16,16 @@ aliases: ["Level 410.1 - \"A Perfectly Abnormal Basement\"", "level-410-1"]
 
 > [!abstract] Level 410.1 - "A Perfectly Abnormal Basement"
 > **Type:** Level · **Rating:** +26
-> Updated 07 Oct 2026 · rev 33 · 7 min read
+> Updated 07 Oct 2026 · rev 33 · 6 min read
 > **Tags:** `featured` · `homelike` · `level` · `slcon2024`
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/level-410-1)
-
-<details>
-<summary>+ Theme Code</summary>
-
-```
-:root {
-    /*=== S-CSS-P ===*/
-    --theme-base: "black-highlighter";
-    --theme-id: "nuterminal";
-    --theme-name: "NuTerminal Theme";
-
-    /*=== Colors ===*/
-
-    --swatch-background: var(--black-monochrome);
-    --swatch-primary: var(--light-gray-monochrome);
-    --swatch-primary-darker: var(--dark-gray-monochrome);
-    --swatch-primary-darkest: var(--dark-gray-monochrome);
-    --swatch-border-color: var(--white-monochrome);
-
-    --swatch-text-dark: var(--black-monochrome);
-    --swatch-text-light: var(--white-monochrome);
-    --swatch-text-general: var(--swatch-text-light);
-    --swatch-important-text: var(--pale-accent);
-
-    --swatch-menubg-color: var(--dark-gray-monochrome);
-    --swatch-menubg-light-color: var(--light-gray-monochrome);
-    --swatch-menubg-medium-color: var(--gray-monochrome);
-    --swatch-menubg-medium-dark-color: var(--gray-monochrome);
-    --swatch-menubg-dark-color: var(--dark-gray-monochrome);
-    --swatch-menubg-black-color: var(--black-monochrome);
-    --swatch-menubg-hover-color: var(--gray-monochrome);
-
-    --swatch-menutxt-dark-color: var(--black-monochrome);
-    --swatch-menutxt-light-color: var(--white-monochrome);
-    --swatch-menutxt-general-color: var(--swatch-menutxt-light-color);
-    --sideblock-heading-text-color: var(--swatch-menutxt-general-color);
-
-    --swatch-secondary-color: var(--gray-monochrome);
-    --swatch-tertiary-color: var(--pale-gray-monochrome);
-    --swatch-alternate-color: var(--gray-monochrome);
-
-    --swatch-text-secondary-color: var(--white-monochrome);
-    --swatch-text-tertiary-color: var(--white-monochrome);
-}
-
-#page-content .licensebox .collapsible-block-link {
-  color: rgb(255, 255, 255);
-}
-```
-
-</details>
 
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - No Entity Presence .
-> - Moderate Phenomenal Risks .
-> - Very Difficult to Exit .
+> - No Entity Presence.
+> - Moderate Phenomenal Risks.
+> - Very Difficult to Exit.
 
 ## **Description:**
 

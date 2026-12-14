@@ -8,7 +8,7 @@ rating: 67
 revision: 69
 updated: "20 May 2026 12:07"
 level_class: "Class Other"
-word_count: 1156
+word_count: 1153
 image: "media/level-486/Level.jpg"
 aliases: ["Level 486 - \"Irradiated Mining Town\"", "level-486"]
 ---
@@ -198,9 +198,9 @@ Ground 486
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: peccatum**
 >
-> - Corrupted .
-> - Extremely dangerous .
-> - High creature count .
+> - Corrupted.
+> - Extremely dangerous.
+> - High creature count.
 ![[media/level-486/IMG_20200223_102646_1.jpg]]
 
 *The city of Ground 486.*
@@ -272,7 +272,7 @@ Cite this page as:
 > **Name:** image0.jpg
 > **Author:** [Dr Bierre](https://www.wikidot.com/user:info/dr-bierre)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-486/image0.jpg](media/level-486/image0.jpg)
+> **Source Link:** [[media/level-486/image0.jpg|https://backrooms-wiki.wdfiles.com/local--files/level-486/image0.jpg]]
 
 > **Name:** IMG_20200223_102646_1.jpg
 > **Author:** @Hellpipoopes (Discord)

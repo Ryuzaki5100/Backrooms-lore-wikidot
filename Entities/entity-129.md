@@ -137,7 +137,7 @@ Cite this page as:
 > **Name:** Untitled
 > **Author:** [sn*wflake](https://www.wikidot.com/user:info/sn-wflake)
 > **License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-> **Source Link:** [http://backrooms-sandbox-2.wdfiles.com/local--files/drbobtail/Untitledyes.jpg](media/drbobtail/Untitledyes.jpg)
+> **Source Link:** [[media/drbobtail/Untitledyes.jpg|http://backrooms-sandbox-2.wdfiles.com/local--files/drbobtail/Untitledyes.jpg]]
 
 > **Filename:** blue.jpg
 > **Name:** I might have to wait, I'll never give up

@@ -8,7 +8,7 @@ rating: 27
 revision: 42
 updated: "27 Aug 2026 08:40"
 level_class: "Class Other"
-word_count: 1323
+word_count: 1320
 image: "media/level-442/Replacement-medium.jpg"
 aliases: ["Level 442 - \"Forget Me Not\"", "level-442"]
 ---
@@ -24,9 +24,9 @@ aliases: ["Level 442 - \"Forget Me Not\"", "level-442"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: T-1**
 >
-> - Unknown Safety .
-> - Unsecure .
-> - Extreme memory hazards .
+> - Unknown Safety.
+> - Unsecure.
+> - Extreme memory hazards.
 ![[media/level-442/Replacement-medium.jpg]]
 
 *Photo taken by an anonymous wanderer, the whereabouts of them are currently unknown.*

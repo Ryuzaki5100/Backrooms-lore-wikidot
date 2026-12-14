@@ -8,7 +8,7 @@ rating: 32
 revision: 31
 updated: "16 Aug 2026 23:45"
 level_class: "Class 2"
-word_count: 1730
+word_count: 1727
 image: "media/level-0-7/Basement.jpg"
 aliases: ["Level 0.7 - \"The Reminiscence District\"", "level-0-7"]
 ---

@@ -8,7 +8,7 @@ rating: 66
 revision: 24
 updated: "02 Jun 2026 21:30"
 level_class: "Class 0"
-word_count: 869
+word_count: 866
 image: "media/daviiid/image-1.jpg"
 aliases: ["Level 500 - \"Subcarrier\"", "level-500"]
 ---

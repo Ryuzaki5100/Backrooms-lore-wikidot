@@ -8,7 +8,7 @@ rating: 110
 revision: 71
 updated: "25 Nov 2026 07:17"
 level_class: "Class ?"
-word_count: 3679
+word_count: 3676
 image: "media/level-1-5/Level-1.5.jpg"
 aliases: ["Level 1.5 - \"Inverted\"", "level-1-5"]
 ---

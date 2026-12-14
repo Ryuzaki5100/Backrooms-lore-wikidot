@@ -8,7 +8,7 @@ rating: 35
 revision: 39
 updated: "16 Jul 2026 16:06"
 level_class: "Class 1"
-word_count: 822
+word_count: 819
 image: "media/archived-level-240/7528408214_9555491ff7_b.jpg"
 aliases: ["(ARCHIVED) Level 240 - \"Lotka Lake\"", "archived:level-240"]
 ---

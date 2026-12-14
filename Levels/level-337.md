@@ -8,7 +8,7 @@ rating: 22
 revision: 17
 updated: "15 Aug 2026 13:52"
 level_class: "Class 2"
-word_count: 2533
+word_count: 2530
 image: "media/trajcr/The Tightrooms.jpg"
 aliases: ["Level 337 - \"The Tightrooms\"", "level-337"]
 ---
@@ -26,9 +26,9 @@ aliases: ["Level 337 - \"The Tightrooms\"", "level-337"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - Devoid of Entities .
+> - Devoid of Entities.
 
-![[media/trajcr/The%20Tightrooms.jfif|A lit tight hallway with wall mounted lights reflecting a soft yellow with doors.]]
+![[media/trajcr/The%20Tightrooms.jpg|A lit tight hallway with wall mounted lights reflecting a soft yellow with doors.]]
 
 *A hallway in The Tightrooms.*
 
@@ -40,7 +40,7 @@ The ceilings are flat, low and smooth, showing no visible damage. In deeper area
 
 The doors scattered along the corridors are painted white, though the tone varies slightly, often fading into a gray color. Most of them are numbered, yet the sequence makes no sense. Some numbers are missing, while others repeat endlessly. Most doors stay open. A few can be locked.[^2]
 
-![[media/trajcr/The%20Tightrooms%20Doors.jfif|At the end of a hallway are shown the many doors that can be found in level 337, with warm yellow lights around.]]
+![[media/trajcr/The%20Tightrooms%20Doors.jpg|At the end of a hallway are shown the many doors that can be found in level 337, with warm yellow lights around.]]
 
 *The many doors in The Tightrooms.*
 
@@ -275,12 +275,12 @@ Cite this page as:
 > **Filename:** The Tighrooms Doors.jfif
 > **Author:** [eggsyl](https://www.wikidot.com/user:info/eggsyl)
 > **License:** CC-BY-3.0
-> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/trajcr/The%20Tightrooms%20Doors.jfif](media/trajcr/The%20Tightrooms%20Doors.jfif)
+> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/trajcr/The%20Tightrooms%20Doors.jfif](media/trajcr/The%20Tightrooms%20Doors.jpg)
 
 > **Filename:** The Tighrooms.jfif
 > **Author:** [eggsyl](https://www.wikidot.com/user:info/eggsyl)
 > **License:** CC-BY-3.0
-> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/trajcr/The%20Tightrooms.jfif](media/trajcr/The%20Tightrooms.jfif)
+> **Source Link:** [http://backrooms-sandbox-2.wikidot.com/local--files/trajcr/The%20Tightrooms.jfif](media/trajcr/The%20Tightrooms.jpg)
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

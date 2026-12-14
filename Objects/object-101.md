@@ -28,11 +28,11 @@ In simple terms, Frvyo Jades (Object 101) are entity-detecting and danger-limiti
 
 *A Frvyo ring variant; manufactured with a golden alloy by the Eternal Repository.*
 
-![[media/object-101/Ring%20Image%202]]
+![[media/object-101/Ring%20Image%202.jpg]]
 
 *A Frvyo ring variant; manufactured with a steel alloy by the Eternal Repository.*
 
-![[media/object-101/Nephtyde%20Jade%20Image%201]]
+![[media/object-101/Nephtyde%20Jade%20Image%201.jpg]]
 
 *A Frvyo jade extracted from a Repository resource mine, weighing 4.5 kg (9.9 lbs).*
 

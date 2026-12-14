@@ -8,7 +8,7 @@ rating: 41
 revision: 46
 updated: "22 May 2026 14:33"
 level_class: "Class 4"
-word_count: 685
+word_count: 682
 image: "media/trimmed-level-700/Mandelbrot-medium.jpg"
 aliases: ["(TRIMMED) Level 700 - \"Flibbity Jibber-Jabber\"", "trimmed:level-700"]
 ---
@@ -35,9 +35,9 @@ aliases: ["(TRIMMED) Level 700 - \"Flibbity Jibber-Jabber\"", "trimmed:level-700
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 4E - Environmental**
 >
-> - Unsafe .
-> - Unsecure .
-> - Moderate Non-entity Hazards .
+> - Unsafe.
+> - Unsecure.
+> - Moderate Non-entity Hazards.
 ![[media/trimmed-level-700/Mandelbrot-medium.jpg]]
 
 *Image of a simulated Mandelbrot fractal. This is not a photo from Level 700.*

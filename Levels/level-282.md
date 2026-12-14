@@ -8,7 +8,7 @@ rating: 25
 revision: 21
 updated: "18 Aug 2026 09:40"
 level_class: "Class Other"
-word_count: 4644
+word_count: 4641
 aliases: ["Level 282 - \"The Mariner\"", "level-282"]
 ---
 
@@ -36,9 +36,9 @@ More information after the initial discovery of this level has been cataloged by
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Expanding**
 >
-> - Boundaries Expanding .
-> - Building Security .
-> - Increasing Entity Count .
+> - Boundaries Expanding.
+> - Building Security.
+> - Increasing Entity Count.
 
 ## **Description:**
 

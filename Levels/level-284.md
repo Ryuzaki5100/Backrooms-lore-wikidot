@@ -8,7 +8,7 @@ rating: 30
 revision: 13
 updated: "09 Jul 2026 15:36"
 level_class: "Class Pending"
-word_count: 2314
+word_count: 2311
 image: "media/monthlies/284.jpg"
 aliases: ["Level 284 - \"Where I Want You\"", "level-284"]
 ---

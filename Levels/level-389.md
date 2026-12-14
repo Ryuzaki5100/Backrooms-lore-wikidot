@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_title", "entertaining", "level", "rewritten"
 rating: 27
 revision: 33
 updated: "29 Jun 2026 19:59"
-word_count: 1356
+word_count: 1353
 image: "media/level-389/8098572022_7d129c67ed_c.jpg"
 aliases: ["Level 389 - \"The Gaming Hall\"", "level-389"]
 ---
@@ -232,7 +232,7 @@ Cite this page as:
 > **Name:** Doors
 > **Author:** [BUBBLINGBEACH](https://www.wikidot.com/user:info/bubblingbeach)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [https://backrooms-wiki.wdfiles.com/local--files/level-389/Doors.png](media/level-389/Doors.png)
+> **Source Link:** [[media/level-389/Doors.png|https://backrooms-wiki.wdfiles.com/local--files/level-389/Doors.png]]
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

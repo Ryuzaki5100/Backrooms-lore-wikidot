@@ -8,7 +8,7 @@ rating: 29
 revision: 12
 updated: "28 May 2026 21:43"
 level_class: "Class Deadzone"
-word_count: 821
+word_count: 818
 aliases: ["(TRIMMED) Level 501 - \"Impaired Vision\"", "trimmed:level-501"]
 ---
 

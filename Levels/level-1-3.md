@@ -7,7 +7,7 @@ wiki_tags: ["_cc", "_licensebox", "_metatag", "_title", "_wikiwalk", "annual-fea
 rating: 129
 revision: 35
 updated: "02 Nov 2026 15:25"
-word_count: 2575
+word_count: 2572
 image: "media/level-1-3/halls.png"
 aliases: ["Level 1.3 - \"Malignance\"", "level-1-3"]
 ---

@@ -8,7 +8,7 @@ rating: 232
 revision: 51
 updated: "07 Nov 2026 08:23"
 level_class: "Class 1"
-word_count: 2243
+word_count: 2240
 image: "media/level-0/OGLevel0.jpg"
 aliases: ["Level 0 - \"Threshold\"", "level-0"]
 ---
@@ -30,9 +30,9 @@ aliases: ["Level 0 - \"Threshold\"", "level-0"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 1**
 >
-> - Safe .
-> - Secure .
-> - Unconfirmed Entities .
+> - Safe.
+> - Secure.
+> - Unconfirmed Entities.
 
 Often nicknamed "The Yellow Hell", **Level 0** presents itself as a labyrinth resembling the back rooms commonly found in offices or retail outlets. It has earned its moniker from the sickly color of the wallpaper and mildew-ridden carpets that decorate the level.
 

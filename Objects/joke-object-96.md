@@ -8,7 +8,7 @@ rating: 25
 revision: 12
 updated: "30 Oct 2026 14:52"
 word_count: 4297
-image: "media/joke-object-96/blilk.jpg"
+image: "media/joke-object-96/cube.jpg"
 aliases: ["Joke Object 96 - \"A Completely Normal Drinking Glass, Formerly Filled With The True Face Of God (Blilk 3)\"", "joke-object-96"]
 ---
 
@@ -21,8 +21,6 @@ aliases: ["Joke Object 96 - \"A Completely Normal Drinking Glass, Formerly Fille
 > **Source:** [wikidot](https://backrooms-wiki.wikidot.com/joke-object-96)
 
 > *Sorry For Party Rocking, or: The Inevitable Rise And Liberation Of Steve Harwell!*
-
-![[media/joke-object-96/blilk.jpg|blilk.jpg]]
 
 A Completely Normal Drinking Glass, Formerly Filled With The True Face Of God (Blilk 3: Sorry For Party Rocking, or: The Inevitable Rise And Liberation Of Steve Harwell!)
 

@@ -8,7 +8,7 @@ rating: 174
 revision: 42
 updated: "15 Aug 2026 14:33"
 level_class: "Class 0"
-word_count: 998
+word_count: 995
 image: "media/fragment-the-hub-0/The-Hub-cc.jpeg-medium.jpg"
 aliases: ["Unnumbered Level - \"The Hub\"", "the-hub"]
 ---

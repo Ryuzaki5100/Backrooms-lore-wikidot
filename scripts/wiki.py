@@ -124,8 +124,10 @@ def resolve_target(target: str, known: set[str] | None) -> str:
 
 def classify(tags: list[str], slug: str) -> str:
     t = set(tags)
-    if re.match(r"^(archived|trimmed|fragment|theme|component|tag-metadata|art|author):", slug):
+    if re.match(r"^(archived|trimmed|fragment|theme|component|tag-metadata|art|author|system):", slug):
         return "Meta"
+    if "canon" in t:
+        return "Canons"
     if "hub" in t and not re.match(r"^(level|entity|object|phenomenon)-\d", slug):
         return "Hubs"
     for tag, folder in CLASSIFY:
@@ -152,6 +154,20 @@ def parse_int_rating(text: str | None) -> int | None:
 
 def _preprocess_content(content) -> None:
     """Turn Wikidot JS widgets into portable HTML (details, figures, footnotes)."""
+    # Drop content that the live page hides with display:none, but keep
+    # collapsible bodies and tab panes (they are hidden until opened).
+    for el in list(content.iter()):
+        if not isinstance(el.tag, str):
+            continue
+        style = (el.get("style") or "").replace(" ", "").lower()
+        if "display:none" not in style:
+            continue
+        cls = (el.get("class") or "").lower()
+        if "collapsible-block" in cls or el.xpath('ancestor::*[contains(@class,"collapsible-block")]'):
+            continue
+        if (el.get("id") or "").startswith("wiki-tab") or el.xpath('ancestor::*[contains(@class,"yui-content")]'):
+            continue
+        _drop(el)
     # Collapsibles -> <details>
     for _ in range(4):
         blocks = content.xpath(

@@ -102,7 +102,7 @@ Included below are the archived test logs of the failed experiments and the prev
 
 [Embedded media](https://backrooms-wiki.wikidot.com/fragment:entity-126-0/html/9401009bfaf8e3a6a32a12c0a81518a62d9bc185-1049598438518776261)
 
-![[media/fragment-entity-126-0/Field]]
+![[media/fragment-entity-126-0/Field.jpg]]
 
 *dont look*
 
@@ -158,7 +158,7 @@ Cite this page as:
 > **Name:** The Scarecrows.
 > **Author:** [DISTURB](https://www.wikidot.com/user:info/disturb)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [http://backrooms-wiki.wikidot.com/local--files/fragment:entity-126-1/The%20Scarecrows](media/fragment-entity-126-1/The%20Scarecrows)
+> **Source Link:** [http://backrooms-wiki.wikidot.com/local--files/fragment:entity-126-1/The%20Scarecrows](media/fragment-entity-126-1/The%20Scarecrows.png)
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

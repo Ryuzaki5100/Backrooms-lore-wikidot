@@ -8,7 +8,7 @@ rating: 38
 revision: 23
 updated: "08 Oct 2026 13:26"
 level_class: "Class Other"
-word_count: 731
+word_count: 728
 image: "media/noctilucian/Platform Sunset.jpg"
 aliases: ["Level 261 - \"The Platform\"", "level-261"]
 ---
@@ -35,9 +35,9 @@ aliases: ["Level 261 - \"The Platform\"", "level-261"]
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: Argos**
 >
-> - Unsafe .
-> - Unsecure .
-> - Eyes of Argos Presence .
+> - Unsafe.
+> - Unsecure.
+> - Eyes of Argos Presence.
 ![[media/noctilucian/Platform%20Sunset.jpg]]
 
 *The Platform enables the Eyes to pursue targets in oceanic environments like Level 48.*

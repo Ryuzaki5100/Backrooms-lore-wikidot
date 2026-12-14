@@ -8,7 +8,7 @@ rating: 105
 revision: 24
 updated: "25 Oct 2025 10:20"
 level_class: "Class 2"
-word_count: 1323
+word_count: 1320
 image: "media/level-101/field.jpg"
 aliases: ["Level 101 - \"Your Dream Shall Never Dawn Again\"", "level-101"]
 ---
@@ -28,7 +28,7 @@ How was it so quiet? The wind and the sea rushed and howled, but it was so seren
 > [!danger] Survival Difficulty
 > **SURVIVAL DIFFICULTY: 2**
 >
-> - High Entity Count .
+> - High Entity Count.
 
 I hear footsteps from behind, tiny feet crunching on the sand and shells of the ground beneath. I turn, and there she is— my daughter, my little girl.
 
