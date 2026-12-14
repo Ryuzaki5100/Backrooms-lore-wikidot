@@ -8,7 +8,7 @@ rating: 17
 revision: 8
 updated: "01 Jan 2025 01:51"
 word_count: 1997
-image: "media/start/The sun giveth, then taketh away.bin"
+image: "media/start/The sun giveth, then taketh away.webp"
 aliases: ["The sun giveth then taketh away", "the-sun-giveth-then-taketh-away"]
 ---
 

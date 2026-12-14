@@ -8,7 +8,7 @@ rating: 36
 revision: 27
 updated: "10 Oct 2026 04:25"
 word_count: 1142
-image: "media/collab-object-67-chocobytes/ChocoBytes!-Original Flavor!.bin"
+image: "media/collab-object-67-chocobytes/ChocoBytes!-Original Flavor!.webp"
 aliases: ["Object 67 - \"ChocoBytes!\"", "object-67"]
 ---
 

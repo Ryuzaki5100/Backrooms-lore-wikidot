@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 revision: 7
 updated: "02 Nov 2026 15:50"
 word_count: 792
-image: "media/object-94/mickael-whitman.jfif"
+image: "media/object-94/mickael-whitman.jpg"
 aliases: ["The \"Liminal Echo\" Theory", "fragment:object-94-6"]
 ---
 
@@ -37,7 +37,7 @@ However, it is important to emphasize that the information below is purely specu
 
 ---
 
-![[media/object-94/mickael-whitman.jfif|mickael-whitman.jfif]]
+![[media/object-94/mickael-whitman.jpg|mickael-whitman.jfif]]
 
 ##### Subject: Back OS and the Backrooms' origins
 

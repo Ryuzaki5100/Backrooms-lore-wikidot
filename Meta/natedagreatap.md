@@ -837,7 +837,7 @@ Eden and River hugging by [doctrinator](https://www.wikidot.com/user:info/doctri
 
 Pixel art of Level 3 and Level 5.1 by [Hikarinu](https://www.wikidot.com/user:info/hikarinu)
 
-![[media/storage-unit-3/5.1gif|5.1gif]]
+![[media/storage-unit-3/5.gif|5.1gif]]
 
 ![[media/storage-unit-3/Casino1.png|Casino1]]
 

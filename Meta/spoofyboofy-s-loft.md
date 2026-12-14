@@ -8,7 +8,7 @@ rating: 23
 revision: 58
 updated: "02 Nov 2026 15:20"
 word_count: 1473
-image: "media/_external/live.staticflickr.com/8ccbd620dc-51148416459_6995f72c8c_k.jpg-"
+image: "media/_external/live.staticflickr.com/8ccbd620dc-51148416459_6995f72c8c_k.jpg"
 aliases: ["Spoofyboofy's Loft", "spoofyboofy-s-loft"]
 ---
 
@@ -27,13 +27,13 @@ aliases: ["Spoofyboofy's Loft", "spoofyboofy-s-loft"]
 
 ---
 
-![[media/_external/live.staticflickr.com/8ccbd620dc-51148416459_6995f72c8c_k.jpg-|51148416459_6995f72c8c_k.jpg"]]
+![[media/_external/live.staticflickr.com/8ccbd620dc-51148416459_6995f72c8c_k.jpg|51148416459_6995f72c8c_k.jpg"]]
 
 Oh, don't worry, you didn't startle me *too* much. I'm just super flattered that you decided to take the time to pay my author page a little visit…so yeah, thanks!
 
 Anyhoo, I'm Spoofyboofy! But you can also call me Spoofy, Boofy, or Spiffy. I'm a 23-year-old Canadian who loves hiking, tea, doodling, board games, card games, and chemistry! I also go by she/her as well.
 
-![[media/_external/live.staticflickr.com/0e05ed0944-51148563501_973ee2a276_k.jpg-|51148563501_973ee2a276_k.jpg"]]
+![[media/_external/live.staticflickr.com/0e05ed0944-51148563501_973ee2a276_k.jpg|51148563501_973ee2a276_k.jpg"]]
 
 I initially joined this site in April 2021 to write stuff in hopes that other people may enjoy it. However, I quickly became much more involved once I joined the Backrooms Discord Server where I spend my time critiquing, green-lighting, discussing ideas, and hosting Jackbox games! I'd highly recommend joining in on the fun if you're up for it!
 

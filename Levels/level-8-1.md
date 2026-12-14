@@ -9,7 +9,7 @@ revision: 29
 updated: "08 Oct 2026 07:37"
 level_class: "Class 4"
 word_count: 1582
-image: "media/level-8-1/Level8.1"
+image: "media/level-8-1/Level8.jpg"
 aliases: ["Level 8.1 - \"The Dead Caverns\"", "level-8-1"]
 ---
 
@@ -54,7 +54,7 @@ Level 8.1 was a conglomerate sublayer of [[level-8|Level 8]]. This level was oft
 
 Dissimilar to other sublayers within the Backrooms that are seemingly located in discrete dimensions with no correlation to their parent level: Level 8.1 has shown certain anomalies that suggest an indefinite interrelationship between [[level-8|Level 8]]. Certain passageways of this sublayer that connect to the cave systems of Level 8 are frequently witnessed during specific occasions but are often reported to be subtle. Due to the contrasting properties of both spatial dimensions of Level 8 and Level 8.1, it is theorized that the two spaces are partially fused, causing visual and auditory distortions to appear in certain areas on Level 8 and Level 8.1. It is advised to avoid all exploration of these spatial and auditory distortions as tangible and intangible interactions with them have shown to cause fatal consequences.
 
-![[media/level-8-1/Level8.1]]
+![[media/level-8-1/Level8.jpg]]
 
 *Continuous hallway. Photo taken: July 28, 2010*
 

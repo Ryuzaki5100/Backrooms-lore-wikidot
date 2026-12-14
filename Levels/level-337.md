@@ -9,7 +9,7 @@ revision: 17
 updated: "15 Aug 2026 13:52"
 level_class: "Class 2"
 word_count: 2533
-image: "media/trajcr/The Tightrooms.jfif"
+image: "media/trajcr/The Tightrooms.jpg"
 aliases: ["Level 337 - \"The Tightrooms\"", "level-337"]
 ---
 

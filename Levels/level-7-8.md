@@ -8,7 +8,7 @@ rating: 52
 revision: 39
 updated: "17 May 2026 12:33"
 word_count: 3395
-image: "media/light-nate-2/Stilt Houses 2.0"
+image: "media/light-nate-2/Stilt Houses 2.png"
 aliases: ["Level 7.8 - \"Impaled Ocean\"", "level-7-8"]
 ---
 

@@ -48,7 +48,7 @@ But whilst you were following their path, they had abandoned you. Flickering out
 
 In your state, you paid no mind to your surroundings—even as they began to grow on you. It first started with small, feeble bits of vines making their way up your arm; they curled around your wrist with no apprehension, as if you were just another piece of nature. But as more time passed, your form was completely obscured by the vegetation and small insects began to take shelter within your body, treating it as their home. The bugs speak to you, whispering tales of the very same stars that you yearned for.
 
-![[media/pinsky/Crotalus_cerastes_mesquite_springs_CA-2.jpge]]
+![[media/pinsky/Crotalus_cerastes_mesquite_springs_CA-2.jpg]]
 
 *The serpent.*
 

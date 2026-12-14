@@ -157,7 +157,7 @@ The plural of Mur is Mur. They were created in another realm long before our uni
 
 Vrags are common on many worlds and realities across the multiverse, thanks to relentless exploration and martial occupation. Although they can stand fully erect at an average of 243 centimeters (8 feet), their posture betrays their stature. They are astute and ferocious warriors, while their fur provides the best non-technical camouflage in existence. Most of the Vrags imprisoned here are war criminals.
 
-![[media/level-234/Demon.dante]]
+![[media/level-234/Demon.jpg]]
 
 *Demon M.E.G. Archives*
 

@@ -73,7 +73,7 @@ aliases: ["Operation Yellow Wire: \"Holy Code\"", "fragment:object-94-4"]
 
 ###### **Data Diggers:** Agent "Perseus"
 
-![[media/object-94/level-400.jfif]]
+![[media/object-94/level-400.jpg]]
 
 *(fig 1.0) Level 400 .*
 

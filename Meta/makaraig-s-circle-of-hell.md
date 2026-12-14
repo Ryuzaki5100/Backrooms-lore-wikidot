@@ -22,11 +22,11 @@ aliases: ["Makaraig's Circle Of Hell", "makaraig-s-circle-of-hell"]
 
 ![[media/makaraig-s-circle-of-hell/makaraigphoto1.png|makaraigphoto1.png]]
 
-![[media/_external/64.media.tumblr.com/b1e0d099f6-a8ab8db6276aa35467a22f494a546983ac81615d.gifv|a8ab8db6276aa35467a22f494a546983ac81615d.gifv]]
+![[media/_external/64.media.tumblr.com/b1e0d099f6-a8ab8db6276aa35467a22f494a546983ac81615d.gif|a8ab8db6276aa35467a22f494a546983ac81615d.gifv]]
 
 HELLO PLEASE READ THE END OF THE PAGE IF YOU EVER USE OR NEED MY STUFF ON THIS SITE FOR ANYTHING.
 
-![[media/_external/64.media.tumblr.com/b1e0d099f6-a8ab8db6276aa35467a22f494a546983ac81615d.gifv|a8ab8db6276aa35467a22f494a546983ac81615d.gifv]]
+![[media/_external/64.media.tumblr.com/b1e0d099f6-a8ab8db6276aa35467a22f494a546983ac81615d.gif|a8ab8db6276aa35467a22f494a546983ac81615d.gifv]]
 
 all of my work as a backrooms author (cringe)
 

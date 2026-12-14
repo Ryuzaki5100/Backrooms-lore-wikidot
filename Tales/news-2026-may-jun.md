@@ -446,7 +446,7 @@ Cite this page as:
 > **Name:** little.chickadee-1
 > **Author:** little.chickadee
 > **License:** CC BY-SA 3.0
-> **Source Link:** [[media/fragment-featured-art-archive-3/little.chickadee-1|https://backrooms-wiki.wdfiles.com/local--files/fragment%3Afeatured-art-archive-3/little.chickadee-1]]
+> **Source Link:** [[media/fragment-featured-art-archive-3/little.png|https://backrooms-wiki.wdfiles.com/local--files/fragment%3Afeatured-art-archive-3/little.chickadee-1]]
 
 > **Name:** aceside-1
 > **Author:** [aces1de](https://www.wikidot.com/user:info/aces1de)

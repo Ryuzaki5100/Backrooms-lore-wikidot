@@ -7,7 +7,7 @@ wiki_tags: []
 revision: 9
 updated: "16 Oct 2026 10:36"
 word_count: 852
-image: "media/level-314/8.bin"
+image: "media/level-314/8.webp"
 aliases: ["fragment:level-314-1"]
 ---
 
@@ -24,7 +24,7 @@ aliases: ["fragment:level-314-1"]
 > - Safe .
 > - Devoid of Harmful Entities .
 > - Established Human Presence .
-![[media/level-314/8.bin|staircase]]
+![[media/level-314/8.webp|staircase]]
 
 *Staircase in the first floor*
 
@@ -67,13 +67,13 @@ Too lazy to share a floor with others? You're in luck because Category 4 flats a
 <details>
 <summary>Level 4 Entrance</summary>
 
-![[media/level-314/10.bin|10]]
+![[media/level-314/10.webp|10]]
 
 </details>
 <details>
 <summary>Corridor</summary>
 
-![[media/level-314/7.bin|7]]
+![[media/level-314/7.webp|7]]
 
 </details>
 <details>

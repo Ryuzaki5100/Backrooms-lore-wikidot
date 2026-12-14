@@ -9,7 +9,7 @@ revision: 19
 updated: "25 Oct 2026 09:12"
 level_class: "Class 1"
 word_count: 2087
-image: "media/fileholder/acheronn.bin"
+image: "media/fileholder/acheronn.webp"
 aliases: ["Level 495 - \"Everything and Grey in Your Wake\"", "level-495"]
 ---
 
@@ -23,7 +23,7 @@ aliases: ["Level 495 - \"Everything and Grey in Your Wake\"", "level-495"]
 
 > *Just open your eyes, you dead ones (all ashes on the floor).*
 
-![[media/fileholder/acheronn.bin]]
+![[media/fileholder/acheronn.webp]]
 
 *Limbo.*
 
@@ -37,7 +37,7 @@ Originally written by [CutTheBirch](https://www.wikidot.com/user:info/cutthebirc
 
 Level 495
 
-![[media/fileholder/acheronn.bin|A black-and-white picture of rolling sand dunes as the supposed depiction of Level 495.]]
+![[media/fileholder/acheronn.webp|A black-and-white picture of rolling sand dunes as the supposed depiction of Level 495.]]
 
 *acheronn, past shade and shadowshade, from swerve of greyver shore to bend of blackribboning from nulliferous vicus of recircularmandible back to Locus Nonagesimal and Fivequarters.*
 
@@ -78,7 +78,7 @@ everybody has to go one day
 
 why would you be frightened of dying?
 
-![[media/fileholder/letdown.bin|letdown]]
+![[media/fileholder/letdown.webp|letdown]]
 
 *I never said I was frightened of dying.*
 
@@ -226,7 +226,7 @@ She starts walking. Behind her, the lantern dips and answers twice again, for so
 
 She will spend what is left of her endless days in the truest kind of grief there is — the kind that is, impossibly, also the only happiness she has left to spend: that somewhere on a far bank she will never see, in a place she will never visit, someone small enough to have once curled his fist into her collar gets, because of this, to keep going.
 
-![[media/fileholder/beloved.bin|A black-and-white picture of a woman in motion blur.]]
+![[media/fileholder/beloved.webp|A black-and-white picture of a woman in motion blur.]]
 
 *And she will hold onto that for as long as the river allows her to.*
 

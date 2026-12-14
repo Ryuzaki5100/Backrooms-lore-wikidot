@@ -8,7 +8,7 @@ rating: 31
 revision: 17
 updated: "19 Mar 2024 19:52"
 word_count: 4381
-image: "media/no-laughing-matter/cover.bin"
+image: "media/no-laughing-matter/cover.webp"
 aliases: ["No Laughing Matter", "no-laughing-matter"]
 ---
 
@@ -890,7 +890,7 @@ input.button:hover {
 > The suspects? Members of the Terror Hotel staff.
 > My goal? Resolving this case, so as to save my own life.
 
-![[media/no-laughing-matter/cover.bin|cover]]
+![[media/no-laughing-matter/cover.webp|cover]]
 
 ## The Characters
 
@@ -898,7 +898,7 @@ input.button:hover {
 
 ## The Detective - Kaya Watson
 
-![[media/no-laughing-matter/kaya-photo.bin|kaya-photo]]
+![[media/no-laughing-matter/kaya-photo.webp|kaya-photo]]
 
 In all those years investigating the mysteries of this world, I got to hear and read plenty of logs from operatives, joking about the dangers they were subjecting themselves to. Ironically, all those people would have done a far better job.
 

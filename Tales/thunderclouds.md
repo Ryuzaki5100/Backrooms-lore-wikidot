@@ -252,7 +252,7 @@ Grant rejected.
 
 .
 
-![[media/brimstone-inc/The_New_York_Times_Logo.svg.png|The_New_York_Times_Logo.svg.png]]![[media/thunderclouds/Crack.bin|Crack]]
+![[media/brimstone-inc/The_New_York_Times_Logo.svg.png|The_New_York_Times_Logo.svg.png]]![[media/thunderclouds/Crack.webp|Crack]]
 More than $110,000 worth of narcotics was seized.
 
 ### Nobel Laureate Behind Revolutionary Paralysis Treatment Arrested Following Drug Raid

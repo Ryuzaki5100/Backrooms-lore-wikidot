@@ -103,7 +103,7 @@ There are no known bases, outposts, or communities on this level.
 <details>
 <summary>+ Accept the proposal</summary>
 
-![[media/level-281/Scarecrow.2|Scarecrow.2]]
+![[media/level-281/Scarecrow.png|Scarecrow.2]]
 
 ***You have met with a terrible fate.***
 

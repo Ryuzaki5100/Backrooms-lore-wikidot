@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 revision: 6
 updated: "02 Nov 2026 15:51"
 word_count: 687
-image: "media/object-94/regina-lancelot.jfif"
+image: "media/object-94/regina-lancelot.jpg"
 aliases: ["Operation Yellow Wire: \"Matrix\"", "fragment:object-94-3"]
 ---
 
@@ -26,7 +26,7 @@ Therefore, by accessing **The Backrooms Robotic Database**, your data is being c
 
 Close
 
-![[media/object-94/regina-lancelot.jfif|regina-lancelot.jfif]]
+![[media/object-94/regina-lancelot.jpg|regina-lancelot.jfif]]
 
 SUBJECT: RE:Sub-Operation Matrix
 FROM: r.lancelot@ariane-circle.net
@@ -55,7 +55,7 @@ REGINA LANCELOT
 
 VETERAN OF THE COUNCIL
 
-![[media/object-94/antonio-fonzi.jfif|antonio-fonzi.jfif]]
+![[media/object-94/antonio-fonzi.jpg|antonio-fonzi.jfif]]
 
 SUBJECT: Sub-Operation Matrix
 FROM: ceo@bkr.net
@@ -83,7 +83,7 @@ ANTONIO FONZI
 
 CHIEF EXECUTIVE OFFICER
 
-![[media/object-94/regina-lancelot.jfif|regina-lancelot.jfif]]
+![[media/object-94/regina-lancelot.jpg|regina-lancelot.jfif]]
 
 SUBJECT: RE:Sub-Operation Matrix
 FROM: r.lancelot@ariane-circle.net
@@ -140,7 +140,7 @@ CHIEF OF OPERATIONS
 >
 > ## Operation Details
 >
-> ![[media/object-94/level-12-model.jfif]]
+> ![[media/object-94/level-12-model.jpg]]
 >
 > *A representation of Level 12 hallways made with our brand new " Liminal 3D " software.*
 >
@@ -158,7 +158,7 @@ CHIEF OF OPERATIONS
 
   You have (1) unread mail from "Antonio Fonzi"ㅤ
 
-  ![[media/object-94/antonio-fonzi-deceased.jfif|antonio-fonzi-deceased.jfif]]
+  ![[media/object-94/antonio-fonzi-deceased.jpg|antonio-fonzi-deceased.jfif]]
 
   SUBJECT: Status Update
   FROM: ceo@bkr.net

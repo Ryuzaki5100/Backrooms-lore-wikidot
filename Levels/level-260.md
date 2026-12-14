@@ -9,7 +9,7 @@ revision: 28
 updated: "13 Jan 2026 08:29"
 level_class: "Class 0"
 word_count: 2199
-image: "media/theantarctic4/level260.a"
+image: "media/theantarctic4/level260.jpg"
 aliases: ["Level 260 - \"Aurora Liminalis\"", "level-260"]
 ---
 
@@ -50,7 +50,7 @@ aliases: ["Level 260 - \"Aurora Liminalis\"", "level-260"]
 
 ## « Description »
 
-![[media/theantarctic4/level260.a]]
+![[media/theantarctic4/level260.jpg]]
 
 *Fig. 1 — Level 260 and the Aurora Liminalis*
 
@@ -71,7 +71,7 @@ The **Aurora Liminalis** also appears to heal all organisms present in **Level 2
 
 ## « Discovery & History »
 
-![[media/theantarctic4/level260.b]]
+![[media/theantarctic4/level260.jpg]]
 
 *Fig. 2 — First Photograph of Level 260.*
 

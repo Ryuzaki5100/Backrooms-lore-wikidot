@@ -8,7 +8,7 @@ rating: 23
 revision: 11
 updated: "31 Oct 2026 07:29"
 word_count: 845
-image: "media/_external/thumb.wikimedia.org/f4cc657da7-lossy-page1-1920px-INTERIOR_VIEW_OF_DALTON_HOUSE_KITCHEN._-_Peter_Dalton_Ranch,_Dalton_House,_9005_South_Virginia_Street,_Reno,_Washoe_Count"
+image: "media/_external/thumb.wikimedia.org/f4cc657da7-lossy-page1-1920px-INTERIOR_VIEW_OF_DALTON_HOUSE_KITCHEN.jpg"
 aliases: ["Level 198 - \"follow me into the storm\"", "level-198"]
 ---
 
@@ -32,7 +32,7 @@ needles of water landed on our flesh as we trekked into the mud, not a care in t
 
 the house we awoke in echoed with the songs of our forsaken mother, her voice the same measure as that of a lyrebird. the house glowed with a warmth of affection, an affection that only came after forgiveness. i liked that place, i wanted to stay forever, but you did not. no matter how many times you were warned—no matter how many times *i* was warned; *you* would always go outside, and *i* would always follow.
 
-![[media/_external/thumb.wikimedia.org/f4cc657da7-lossy-page1-1920px-INTERIOR_VIEW_OF_DALTON_HOUSE_KITCHEN._-_Peter_Dalton_Ranch,_Dalton_House,_9005_South_Virginia_Street,_Reno,_Washoe_Count|A ruined black and white kitchen]]
+![[media/_external/thumb.wikimedia.org/f4cc657da7-lossy-page1-1920px-INTERIOR_VIEW_OF_DALTON_HOUSE_KITCHEN.jpg|A ruined black and white kitchen]]
 
 
 outside was a wall of wind, thick with dust and splintered branches. the current wailed around the house, THE EYE OF A GREAT STORM. the storm had given us a chance of reconciliation, we would surely not waste it, scrunch it up, tear it to pieces and throw it away, i thought.

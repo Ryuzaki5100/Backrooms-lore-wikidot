@@ -8,7 +8,7 @@ rating: 28
 revision: 14
 updated: "02 Nov 2026 15:41"
 word_count: 2289
-image: "media/anomalousmicrowave2/B.B.A.R E"
+image: "media/anomalousmicrowave2/B.B.A.jpg"
 aliases: ["Backrooms Bureau of Administration and Research", "b-b-a-r"]
 ---
 

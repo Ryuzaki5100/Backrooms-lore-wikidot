@@ -7,7 +7,7 @@ wiki_tags: ["fragment"]
 revision: 14
 updated: "23 Mar 2024 19:56"
 word_count: 2270
-image: "media/fragment-object-67-chocobytes-1/ChocoBytes-Original Flavor.bin"
+image: "media/fragment-object-67-chocobytes-1/ChocoBytes-Original Flavor.webp"
 aliases: ["Object 67 - \"ChocoBytes\"", "fragment:object-67-1"]
 ---
 

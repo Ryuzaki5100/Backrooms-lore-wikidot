@@ -369,7 +369,7 @@ Currently, they are the fourth world power behind China.
 <details>
 <summary>THE MAJOR EXPLORER GROUP</summary>
 
-![[media/brimstone-inc/M.E.G|M.E.G.]]
+![[media/brimstone-inc/M.E.png|M.E.G.]]
 
 
 

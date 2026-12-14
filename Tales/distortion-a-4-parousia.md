@@ -8,7 +8,7 @@ rating: 12
 revision: 33
 updated: "01 Sep 2026 05:41"
 word_count: 5677
-image: "media/distortion-a-4-parousia/Drawing.3"
+image: "media/distortion-a-4-parousia/Drawing.png"
 aliases: ["Distortion A-4 — «Parousia»", "distortion-a-4-parousia"]
 ---
 
@@ -142,7 +142,7 @@ At present, its effect on the human body has not been reliably studied. The infl
 
 ---
 
-![[media/distortion-a-4-parousia/Drawing.3]]
+![[media/distortion-a-4-parousia/Drawing.png]]
 
 *Visualized image by Kornilov.*
 
@@ -162,7 +162,7 @@ You think, you think about it, you think so much that your vision begins to dark
 
 ---
 
-![[media/distortion-a-4-parousia/Drawing.2]]
+![[media/distortion-a-4-parousia/Drawing.png]]
 
 *Drawing by Novikov.*
 
@@ -315,12 +315,12 @@ Cite this page as:
 > **Name:** Drawing.2
 > **Author:** [XTheLock_](https://www.wikidot.com/user:info/xthelock)
 > **License:** CC BY-SA 3.0
-> **Source Link:** [[media/distortion-a-4-parousia/Drawing.2|http://backrooms-wiki.wikidot.com/local--files/distortion-a-4-parousia/Drawing.2]]
+> **Source Link:** [[media/distortion-a-4-parousia/Drawing.png|http://backrooms-wiki.wikidot.com/local--files/distortion-a-4-parousia/Drawing.2]]
 
 > **Name:** Drawing.3
 > **Author:**Van Gogh, Remember, OliBac, edited by [XTheLock_](https://www.wikidot.com/user:info/xthelock)
 > **License:** Public Domain, CC BY 2.0, CC BY-SA 4.0
-> **Source Link:** [[media/distortion-a-4-parousia/Drawing.3|http://backrooms-wiki.wikidot.com/local--files/distortion-a-4-parousia/Drawing.3]] [https://commons.wikimedia.org/wiki/File:Rock_with_white_veins_at_Imperia_in_Italy.jpg](media/_external/commons.wikimedia.org/1c8247e3bc-File-Rock_with_white_veins_at_Imperia_in_Italy.jpg) [https://commons.wikimedia.org/wiki/File:Showing_eyes_post_vitrectomy.jpg](media/_external/commons.wikimedia.org/170fe63aee-File-Showing_eyes_post_vitrectomy.jpg) [https://commons.wikimedia.org/wiki/File:Schedel_-_s0128V1962_-_Van_Gogh_Museum.jpg](media/_external/commons.wikimedia.org/93df8d5be6-File-Schedel_-_s0128V1962_-_Van_Gogh_Museum.jpg)
+> **Source Link:** [[media/distortion-a-4-parousia/Drawing.png|http://backrooms-wiki.wikidot.com/local--files/distortion-a-4-parousia/Drawing.3]] [https://commons.wikimedia.org/wiki/File:Rock_with_white_veins_at_Imperia_in_Italy.jpg](media/_external/commons.wikimedia.org/1c8247e3bc-File-Rock_with_white_veins_at_Imperia_in_Italy.jpg) [https://commons.wikimedia.org/wiki/File:Showing_eyes_post_vitrectomy.jpg](media/_external/commons.wikimedia.org/170fe63aee-File-Showing_eyes_post_vitrectomy.jpg) [https://commons.wikimedia.org/wiki/File:Schedel_-_s0128V1962_-_Van_Gogh_Museum.jpg](media/_external/commons.wikimedia.org/93df8d5be6-File-Schedel_-_s0128V1962_-_Van_Gogh_Museum.jpg)
 
 For more information about on-wiki content, visit the [[licensing-master-list|Licensing Master List]].
 

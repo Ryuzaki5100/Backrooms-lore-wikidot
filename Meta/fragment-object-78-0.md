@@ -140,7 +140,7 @@ Date: 2018/12/8
 
 Yesterday, the B.N.T.G. announced Boveta as the winner of the Euclid Device Auction. This led many Backrooms citizens to worry that Boveta would take over the Backrooms with the device. However, Unbound investigators have insisted that the transaction is actually a sign of Boveta's collapse.
 
-![[media/level-314/8.bin|a spiral staircase with sunlight]]
+![[media/level-314/8.webp|a spiral staircase with sunlight]]
 Level 314 remains the only successful project done with the Euclid Device.
 
 The Euclid Device has long been worked on by the B.N.T.G., achieving feats such as the construction of [[level-314|Level 314]]. Despite initial successes, the development is riddled by technical difficulties from start to finish, the primary one being the difficulty of achieving high levels of accuracy due to the immense power demands of the particle accelerator. The device's development team has been in debt since last year, and the auction was expected by many for quite a long time.

@@ -379,12 +379,12 @@ The CRN Archives
 Operation Yellow Wire: "Matrix"
 
 
-![[media/object-94/level-12-model.jfif|level-12-model.jfif]]
+![[media/object-94/level-12-model.jpg|level-12-model.jfif]]
 
 Operation Yellow Wire: "Holy Code"
 
 
-![[media/object-94/level-400.jfif|level-400.jfif]]
+![[media/object-94/level-400.jpg|level-400.jfif]]
 
 Operation Yellow Wire: "The Smiling Virus"
 

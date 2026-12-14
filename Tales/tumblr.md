@@ -44,7 +44,7 @@ Thank you **Alfarex** for the video! [Check them out here.](https://youtube.com/
 
 [23 hours ago](https://thebackroomswikidot.tumblr.com/post/835822210653569024)
 
-![[media/_external/64.media.tumblr.com/b4b273aea6-609d384e56488985a250e1d6f440808bfc19d142.pnj]][maybefaithwillsetmefree](https://maybefaithwillsetmefree.tumblr.com/post/835599859641942016)
+![[media/_external/64.media.tumblr.com/b4b273aea6-609d384e56488985a250e1d6f440808bfc19d142.jpg]][maybefaithwillsetmefree](https://maybefaithwillsetmefree.tumblr.com/post/835599859641942016)
 
 I just wanted to draw spec's thumbnail that's attached to his description as a POI at the backrooms wikidot
 
@@ -82,7 +82,7 @@ Oooooo
 
 [3 days ago](https://thebackroomswikidot.tumblr.com/post/835550489250824192)
 
-![[media/_external/64.media.tumblr.com/3c774902ab-541302310b5cf2024c2d1f33f3db4d441f04b239.pnj]][ballooncatz](https://ballooncatz.tumblr.com/post/835403531963056128)
+![[media/_external/64.media.tumblr.com/3c774902ab-541302310b5cf2024c2d1f33f3db4d441f04b239.jpg]][ballooncatz](https://ballooncatz.tumblr.com/post/835403531963056128)
 
 ![[media/_external/64.media.tumblr.com/68e247085f-b1677840709a6f6c1ba1fb1fa08ea6c6e1db7195.jpg]]
 
@@ -92,7 +92,7 @@ Backrooms Princess 👑
 
 [4 days ago](https://thebackroomswikidot.tumblr.com/post/835459748064280576)
 
-![[media/_external/64.media.tumblr.com/e41313fb22-63a420581aae62793153f41b8e762f5fd6a83317.pnj]][lillys-artsy](https://lillys-artsy.tumblr.com/post/835375780747935744)
+![[media/_external/64.media.tumblr.com/e41313fb22-63a420581aae62793153f41b8e762f5fd6a83317.jpg]][lillys-artsy](https://lillys-artsy.tumblr.com/post/835375780747935744)
 
 ![[media/_external/64.media.tumblr.com/d79516abce-b9afa0f9768ca210c8913ba9d2d34a628fbf038c.png]]
 
@@ -102,7 +102,7 @@ Final Project: Self Portrait. Backrooms Self Portrait. Done on December 4th
 
 [1 week ago](https://thebackroomswikidot.tumblr.com/post/835187970563883008)
 
-![[media/_external/64.media.tumblr.com/69989a8142-1635a947d544ce8c424ab8901d1cf75cd6e3159d.pnj]][wh1msicles](https://wh1msicles.tumblr.com/post/834659378583961600)
+![[media/_external/64.media.tumblr.com/69989a8142-1635a947d544ce8c424ab8901d1cf75cd6e3159d.jpg]][wh1msicles](https://wh1msicles.tumblr.com/post/834659378583961600)
 
 ![[media/_external/64.media.tumblr.com/1c97692eb2-dd149bb2cfcb596c161e4568515aa20afc7c5904.jpg]]
 
@@ -110,7 +110,7 @@ Final Project: Self Portrait. Backrooms Self Portrait. Done on December 4th
 
 [1 week ago](https://thebackroomswikidot.tumblr.com/post/835097451281235968)
 
-![[media/_external/64.media.tumblr.com/e77320f484-521a686dd8a55bb2fc49cc917df721d2313d63d2.pnj]][lookitsryuu](https://lookitsryuu.tumblr.com/post/834684250512146432)
+![[media/_external/64.media.tumblr.com/e77320f484-521a686dd8a55bb2fc49cc917df721d2313d63d2.jpg]][lookitsryuu](https://lookitsryuu.tumblr.com/post/834684250512146432)
 
 ![[media/_external/64.media.tumblr.com/9906aabd43-01bc7189e4626c4c268cdbcd6f641b715254c371.png]]
 
@@ -130,7 +130,7 @@ I have been getting into the backrooms recently, which lead to me doing “chara
 
 [1 week ago](https://thebackroomswikidot.tumblr.com/post/834916222920507392)
 
-![[media/_external/64.media.tumblr.com/76a91283ec-e1df69ee1e910e0a5e4f3e2d15c60e4187412755.pnj]][kitty-draws19](https://kitty-draws19.tumblr.com/post/834124155163148288)
+![[media/_external/64.media.tumblr.com/76a91283ec-e1df69ee1e910e0a5e4f3e2d15c60e4187412755.jpg]][kitty-draws19](https://kitty-draws19.tumblr.com/post/834124155163148288)
 
 Drawing my ocs in the backrooms! (Doodle editions cause I’m trying to draw all of them and I have like 150+ ocs)
 

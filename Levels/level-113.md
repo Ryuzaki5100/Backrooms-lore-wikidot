@@ -9,7 +9,7 @@ revision: 33
 updated: "17 May 2026 12:33"
 level_class: "Class Other"
 word_count: 2294
-image: "media/theantarctic7/level113.a"
+image: "media/theantarctic7/level113.jpg"
 aliases: ["Level 113 - \"Verum Terra Machinis\"", "level-113"]
 ---
 
@@ -50,7 +50,7 @@ aliases: ["Level 113 - \"Verum Terra Machinis\"", "level-113"]
 
 ### « Description »
 
-![[media/theantarctic7/level113.a]]
+![[media/theantarctic7/level113.jpg]]
 
 *Fig. 1 — Region א from Region ב*
 
@@ -60,7 +60,7 @@ aliases: ["Level 113 - \"Verum Terra Machinis\"", "level-113"]
 
 ***Region ב*** is an urban environment to the likes of a large U.S. city. composed purely of metallic materials such as aluminum, iron, cobalt, and copper. ***Region ב*** has the highest quantity of entities within its limits and can usually be located on ***Region ב***’s avenues and the ground floor of most buildings in ***ב***. The buildings are designated as anomalous phenomena, sometimes described as an overlooked entity species in **Level 113**; they are designated as such because they have demonstrated primitive intelligence through ‘playing dead’ when a possible harmful stimulus is nearby. The buildings are mostly empty except for two: the Fortress and the Power Station (see ***Region א***). The Fortress in ***Region ב*** appears similar to a heavily fortified bunker in the centre of ***ב***. It is encased in around 25 plates of pure tungsten, giving the bunker great resistance against may weaponry of many types. The King of **Level 113** is known to reside in this location along with most **Royal-Grade Machinarum**.
 
-![[media/theantarctic7/level113.b]]
+![[media/theantarctic7/level113.jpg]]
 
 *Fig. 2 — Entity 35’s common behaviours in Level 113*
 
@@ -154,7 +154,7 @@ The ***Royal-Type Servant Unit*** is the only other variant of automaton in the 
 
 ### « Discovery & History »
 
-![[media/theantarctic7/level113.c]]
+![[media/theantarctic7/level113.jpg]]
 
 *Fig. 3 — High-Definition Screenshot of Level 113, taken by Kara H. Thanatos*
 

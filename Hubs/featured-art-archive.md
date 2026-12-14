@@ -135,7 +135,7 @@ smores1000
 
 [LotL_Sol](https://www.wikidot.com/user:info/lotl-sol)
 
-![[media/fragment-featured-art-archive-3/little.chickadee-1|little.chickadee-1]]
+![[media/fragment-featured-art-archive-3/little.png|little.chickadee-1]]
 
 little.chickadee
 

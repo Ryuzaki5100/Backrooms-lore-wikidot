@@ -406,7 +406,7 @@ form#edit-page-form .edit-page-bottomtable tr > td:nth-of-type(1) > div:nth-of-t
 
 ## **The Lake**
 
-![[media/level-595/Lake.bin|"A photo of a white moon reflecting off a lake without an end at night."]]
+![[media/level-595/Lake.webp|"A photo of a white moon reflecting off a lake without an end at night."]]
 
 *A photo taken from the lakeshore depicting a part of the lake that is devoid of islands.*
 

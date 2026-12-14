@@ -9,7 +9,7 @@ revision: 12
 updated: "05 Aug 2026 18:07"
 level_class: "Class 3"
 word_count: 4176
-image: "media/penutbuteraples2/2.1pba2"
+image: "media/penutbuteraples2/2.jpg"
 aliases: ["Level 2.1 - \"Locked\"", "level-2-1"]
 ---
 
@@ -30,7 +30,7 @@ aliases: ["Level 2.1 - \"Locked\"", "level-2-1"]
 
 **Level 2.1** resembles a myriad of complex but Euclidean halls, similar to its parent level, but differs in terms of architectural recency. Tunneling patterns in the area are far more lenient compared to its main level, with junctions being less organized. **Level 2.1** appears to serve a storage role for its parent, containing janitorial supplies and standard work equipment throughout its chambers.
 
-![[media/penutbuteraples2/2.1pba2|A dirty white room with various metal lockers lining the walls, lit by fluorescent lights. Atop a row of dark brown lockers is a set of messily placed boxes. A doorway to the left leads to a restroom, and a doorway straight forward leads to another similar room with brown wooden walls through a checkered hallway.]]
+![[media/penutbuteraples2/2.jpg|A dirty white room with various metal lockers lining the walls, lit by fluorescent lights. Atop a row of dark brown lockers is a set of messily placed boxes. A doorway to the left leads to a restroom, and a doorway straight forward leads to another similar room with brown wooden walls through a checkered hallway.]]
 
 *An image of Level 2.1 prior to June 2020.*
 
@@ -45,7 +45,7 @@ Room "types" vary significantly throughout the sublevel, holding lounge areas an
 <details>
 <summary>The Halls</summary>
 
-![[media/penutbuteraples2/2.1pba1|A brightly lit white hallway with rows of exposed pipes lining its ceiling, viewed through a set of pushable wooden doors under an exit sign. Down the hallway, more wooden doors can be seen on the sides, as well as a locker and blue crates before a "DANGER" label at a door at the end of the hallway.]]
+![[media/penutbuteraples2/2.jpg|A brightly lit white hallway with rows of exposed pipes lining its ceiling, viewed through a set of pushable wooden doors under an exit sign. Down the hallway, more wooden doors can be seen on the sides, as well as a locker and blue crates before a "DANGER" label at a door at the end of the hallway.]]
 
 *An image of "The Halls."*
 
@@ -55,7 +55,7 @@ The Halls are the main area of **Level 2.1**, taking up approximately 99.8% of t
 <details>
 <summary>The Edges</summary>
 
-![[media/penutbuteraples2/2.1pba|A large, cavernous, subterranean hallway with exposed rock on the left, and white brick walls on the right. Exposed pipes and periodic fluorescent lights hang overhead. Lining the right edge are multiple windows and doors opened outwards to the view, along with other electrical machinery, red signs, and occasional columns of exposed rock.]]
+![[media/penutbuteraples2/2.jpg|A large, cavernous, subterranean hallway with exposed rock on the left, and white brick walls on the right. Exposed pipes and periodic fluorescent lights hang overhead. Lining the right edge are multiple windows and doors opened outwards to the view, along with other electrical machinery, red signs, and occasional columns of exposed rock.]]
 
 *An image of "The Edges."*
 
@@ -381,7 +381,7 @@ I'm having conversations with the voices in my head. They're not very good compa
 
 The next 26 pages are filled with sketches of room layouts and hallway structures located within **Level 2.1**.
 
-![[media/penutbuteraples2/2.1pba3|A folded sheet of paper containing a hand-drawn map, with several hallways, rooms, and utilities labeled in pencil. It is titled "Alef Layout."]]
+![[media/penutbuteraples2/2.jpg|A folded sheet of paper containing a hand-drawn map, with several hallways, rooms, and utilities labeled in pencil. It is titled "Alef Layout."]]
 
 *A map of Base Alef and its surrounding architecture, found within Banks's bag.*
 
